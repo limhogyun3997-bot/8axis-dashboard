@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-09T02:27:44.469234+00:00",
+  "last_updated": "2026-11-16T02:36:20.241871+00:00",
   "period_start": "2021-01-04",
-  "period_end": "2026-11-09",
-  "total_points": 277,
+  "period_end": "2026-11-16",
+  "total_points": 278,
   "results": [
     {
       "date": "2021-01-04",
@@ -5817,6 +5817,27 @@
       "ret_3m": 4.7,
       "ret_6m": 8.18,
       "sp500": 7109.14
+    },
+    {
+      "date": "2026-04-27",
+      "ratings": {
+        "interest": "중립",
+        "flow": "중립",
+        "employment": "중립",
+        "consumption": "중립",
+        "dollar": "중립",
+        "vix": "긍정"
+      },
+      "positive": 1,
+      "neutral": 5,
+      "negative": 0,
+      "none": 0,
+      "score": 1,
+      "phase": "강세 우위",
+      "ret_1m": 4.83,
+      "ret_3m": 3.34,
+      "ret_6m": 7.01,
+      "sp500": 7173.91
     }
   ],
   "stats": {
@@ -5846,7 +5867,7 @@
         "avg_6m": NaN,
         "std_3m": NaN,
         "hit_3m_positive": 71.4,
-        "pct": 20.2
+        "pct": 20.1
       },
       "bear_lean": {
         "count": 35,
@@ -5868,7 +5889,7 @@
       }
     },
     "overall": {
-      "total_points": 277,
+      "total_points": 278,
       "bull_hit_3m": 69.8,
       "bear_hit_3m": 28.6,
       "avg_score": 0.61,
@@ -5876,13 +5897,13 @@
     },
     "strategy": {
       "description": "신호 기반 포지션 조정: 강세4+ 100%, 강세3 75%, 균형 50%, 약세3 25%, 약세4+ 0%",
-      "portfolio_total_return": 42.61,
-      "bnh_total_return": 103.59,
-      "portfolio_sharpe_annualized": 1.625,
-      "bnh_sharpe_annualized": 1.943,
+      "portfolio_total_return": 43.41,
+      "bnh_total_return": 105.86,
+      "portfolio_sharpe_annualized": 1.645,
+      "bnh_sharpe_annualized": 1.967,
       "portfolio_max_drawdown": 15.55,
       "bnh_max_drawdown": 18.61,
-      "outperformance": -60.98
+      "outperformance": -62.45
     },
     "equity_curve": [
       {
@@ -7269,6 +7290,11 @@
         "date": "2026-04-20",
         "portfolio": 142.61,
         "bnh": 203.59
+      },
+      {
+        "date": "2026-04-27",
+        "portfolio": 143.41,
+        "bnh": 205.86
       }
     ],
     "out_of_sample": {
@@ -7283,12 +7309,12 @@
       },
       "out_of_sample (2024-)": {
         "period": "2024-01 ~ 현재",
-        "total_points": 121,
+        "total_points": 122,
         "bull_count": 5,
         "bear_count": 1,
         "bull_hit_3m": 80.0,
         "bear_hit_3m": 0.0,
-        "avg_score": 0.46
+        "avg_score": 0.47
       }
     },
     "rolling_hit_rate_6m": [

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T02:01:54.523384+00:00",
-  "last_updated_kst": "2026-12-18 11:01 KST",
+  "last_updated": "2026-12-19T01:59:43.501276+00:00",
+  "last_updated_kst": "2026-12-19 10:59 KST",
   "version": "scores-1.0",
   "basis": "yfinance 펀더멘털 · 자산네제곱 2·3·6단계 채점 · 해자/변곡점은 프록시(★)",
   "scoring": {
@@ -16,18 +16,18 @@
     {
       "ticker": "MU",
       "name": "Micron Technology",
-      "score": 100,
+      "score": 99,
       "fin": 25,
       "val": 15,
       "grw": 20,
       "moat": 15,
       "inf": 10,
       "cons": 10,
-      "tim": 5,
+      "tim": 4,
       "verdict": "강력매수",
-      "price": 859.81,
-      "upside": 62.2,
-      "pe": 11.6
+      "price": 806.37,
+      "upside": 67.8,
+      "pe": 7.3
     },
     {
       "ticker": "WDC",
@@ -41,57 +41,25 @@
       "cons": 10,
       "tim": 2,
       "verdict": "강력매수",
-      "price": 380.03,
-      "upside": 49.9,
-      "pe": 13.4
+      "price": 365.1,
+      "upside": 56.0,
+      "pe": 12.8
     },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
-      "score": 92,
+      "score": 91,
       "fin": 25,
-      "val": 15,
+      "val": 14,
       "grw": 20,
       "moat": 15,
       "inf": 7,
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 137.77,
-      "upside": 68.4,
-      "pe": 14.8
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms",
-      "score": 90,
-      "fin": 22,
-      "val": 8,
-      "grw": 20,
-      "moat": 15,
-      "inf": 10,
-      "cons": 10,
-      "tim": 5,
-      "verdict": "강력매수",
-      "price": 703.8,
-      "upside": 19.5,
-      "pe": 24.0
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies",
-      "score": 90,
-      "fin": 25,
-      "val": 5,
-      "grw": 20,
-      "moat": 15,
-      "inf": 10,
-      "cons": 10,
-      "tim": 5,
-      "verdict": "강력매수",
-      "price": 194.8,
-      "upside": 14.3,
-      "pe": 128.2
+      "price": 141.22,
+      "upside": 64.3,
+      "pe": 15.2
     },
     {
       "ticker": "TSM",
@@ -105,9 +73,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 357.07,
-      "upside": 65.8,
-      "pe": 23.1
+      "price": 355.06,
+      "upside": 66.8,
+      "pe": 23.0
     },
     {
       "ticker": "AVGO",
@@ -121,25 +89,25 @@
       "cons": 10,
       "tim": 4,
       "verdict": "강력매수",
-      "price": 389.05,
-      "upside": 29.0,
-      "pe": 41.6
+      "price": 391.05,
+      "upside": 28.4,
+      "pe": 41.8
     },
     {
-      "ticker": "RDDT",
-      "name": "Reddit",
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
       "score": 89,
       "fin": 25,
-      "val": 13,
+      "val": 4,
       "grw": 20,
       "moat": 15,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
       "verdict": "강력매수",
-      "price": 100.53,
-      "upside": 40.4,
-      "pe": 20.5
+      "price": 204.26,
+      "upside": 9.0,
+      "pe": 134.4
     },
     {
       "ticker": "SNDK",
@@ -153,9 +121,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 96.55,
-      "upside": 131.0,
-      "pe": 6.2
+      "price": 92.32,
+      "upside": 141.6,
+      "pe": 5.9
     },
     {
       "ticker": "EME",
@@ -169,9 +137,57 @@
       "cons": 9,
       "tim": 2,
       "verdict": "강력매수",
-      "price": 681.35,
-      "upside": 26.0,
-      "pe": 19.8
+      "price": 687.22,
+      "upside": 25.0,
+      "pe": 20.0
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "score": 88,
+      "fin": 22,
+      "val": 6,
+      "grw": 20,
+      "moat": 15,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "강력매수",
+      "price": 712.46,
+      "upside": 18.1,
+      "pe": 24.3
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "score": 88,
+      "fin": 24,
+      "val": 12,
+      "grw": 18,
+      "moat": 15,
+      "inf": 7,
+      "cons": 10,
+      "tim": 2,
+      "verdict": "강력매수",
+      "price": 452.15,
+      "upside": 40.4,
+      "pe": 23.6
+    },
+    {
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "score": 87,
+      "fin": 25,
+      "val": 11,
+      "grw": 20,
+      "moat": 15,
+      "inf": 7,
+      "cons": 9,
+      "tim": 0,
+      "verdict": "강력매수",
+      "price": 107.84,
+      "upside": 29.9,
+      "pe": 22.0
     },
     {
       "ticker": "ANET",
@@ -185,25 +201,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 219.67,
-      "upside": 13.6,
-      "pe": 58.9
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "score": 86,
-      "fin": 24,
-      "val": 12,
-      "grw": 18,
-      "moat": 15,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
-      "verdict": "강력매수",
-      "price": 439.2,
-      "upside": 44.5,
-      "pe": 22.9
+      "price": 226.2,
+      "upside": 10.4,
+      "pe": 60.6
     },
     {
       "ticker": "NEM",
@@ -217,9 +217,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 104.71,
-      "upside": 26.0,
-      "pe": 12.1
+      "price": 106.12,
+      "upside": 24.4,
+      "pe": 12.3
     },
     {
       "ticker": "STX",
@@ -233,9 +233,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "강력매수",
-      "price": 630.78,
-      "upside": 54.7,
-      "pe": 33.1
+      "price": 613.57,
+      "upside": 59.0,
+      "pe": 32.2
     },
     {
       "ticker": "LRCX",
@@ -249,9 +249,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 199.65,
-      "upside": 67.7,
-      "pe": 29.8
+      "price": 197.18,
+      "upside": 69.8,
+      "pe": 29.4
+    },
+    {
+      "ticker": "APH",
+      "name": "Amphenol",
+      "score": 84,
+      "fin": 18,
+      "val": 8,
+      "grw": 20,
+      "moat": 13,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "강력매수",
+      "price": 78.62,
+      "upside": 33.7,
+      "pe": 34.2
     },
     {
       "ticker": "APA",
@@ -265,9 +281,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 39.14,
-      "upside": 25.8,
-      "pe": 6.4
+      "price": 40.28,
+      "upside": 22.2,
+      "pe": 6.5
     },
     {
       "ticker": "APP",
@@ -281,9 +297,9 @@
       "cons": 10,
       "tim": 4,
       "verdict": "강력매수",
-      "price": 450.08,
-      "upside": 8.2,
-      "pe": 30.3
+      "price": 491.71,
+      "upside": -0.9,
+      "pe": 33.1
     },
     {
       "ticker": "FIX",
@@ -297,9 +313,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 1209.93,
-      "upside": 36.8,
-      "pe": 26.1
+      "price": 1217.38,
+      "upside": 35.9,
+      "pe": 26.3
     },
     {
       "ticker": "GEV",
@@ -313,25 +329,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 805.2,
-      "upside": 38.1,
-      "pe": 21.1
+      "price": 817.66,
+      "upside": 36.0,
+      "pe": 21.5
     },
     {
-      "ticker": "ASML",
-      "name": "ASML",
+      "ticker": "RMD",
+      "name": "ResMed",
       "score": 84,
       "fin": 25,
-      "val": 7,
-      "grw": 20,
-      "moat": 15,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
+      "val": 8,
+      "grw": 14,
+      "moat": 13,
+      "inf": 10,
+      "cons": 9,
+      "tim": 5,
       "verdict": "강력매수",
-      "price": 1396.2,
-      "upside": 41.8,
-      "pe": 34.5
+      "price": 240.82,
+      "upside": 10.0,
+      "pe": 21.9
     },
     {
       "ticker": "AMAT",
@@ -345,9 +361,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 326.57,
-      "upside": 66.3,
-      "pe": 25.9
+      "price": 328.26,
+      "upside": 65.5,
+      "pe": 26.0
     },
     {
       "ticker": "FOXA",
@@ -361,8 +377,8 @@
       "cons": 10,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 68.48,
-      "upside": 18.0,
+      "price": 68.42,
+      "upside": 17.9,
       "pe": 14.6
     },
     {
@@ -377,9 +393,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 255.2,
-      "upside": 47.7,
-      "pe": 29.3
+      "price": 245.48,
+      "upside": 53.5,
+      "pe": 28.2
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML",
+      "score": 83,
+      "fin": 25,
+      "val": 6,
+      "grw": 20,
+      "moat": 15,
+      "inf": 7,
+      "cons": 10,
+      "tim": 0,
+      "verdict": "강력매수",
+      "price": 1434.43,
+      "upside": 37.2,
+      "pe": 35.4
     },
     {
       "ticker": "ABNB",
@@ -393,9 +425,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 182.45,
-      "upside": 14.2,
-      "pe": 34.2
+      "price": 184.37,
+      "upside": 13.0,
+      "pe": 34.6
     },
     {
       "ticker": "CBOE",
@@ -409,25 +441,25 @@
       "cons": 5,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 364.22,
-      "upside": 2.6,
-      "pe": 25.9
+      "price": 370.69,
+      "upside": 0.8,
+      "pe": 26.4
     },
     {
-      "ticker": "COP",
-      "name": "ConocoPhillips",
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
       "score": 82,
-      "fin": 22,
+      "fin": 23,
       "val": 13,
       "grw": 20,
-      "moat": 9,
+      "moat": 7,
       "inf": 7,
-      "cons": 9,
+      "cons": 10,
       "tim": 2,
       "verdict": "강력매수",
-      "price": 127.07,
-      "upside": 21.4,
-      "pe": 13.4
+      "price": 200.57,
+      "upside": 20.4,
+      "pe": 14.7
     },
     {
       "ticker": "EOG",
@@ -441,9 +473,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 138.6,
-      "upside": 19.0,
-      "pe": 8.9
+      "price": 141.44,
+      "upside": 16.6,
+      "pe": 9.1
     },
     {
       "ticker": "FTNT",
@@ -457,25 +489,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 179.48,
-      "upside": -16.2,
-      "pe": 57.5
-    },
-    {
-      "ticker": "PODD",
-      "name": "Insulet Corporation",
-      "score": 82,
-      "fin": 21,
-      "val": 11,
-      "grw": 18,
-      "moat": 13,
-      "inf": 10,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "강력매수",
-      "price": 143.25,
-      "upside": 20.6,
-      "pe": 22.8
+      "price": 189.82,
+      "upside": -20.8,
+      "pe": 62.0
     },
     {
       "ticker": "NFLX",
@@ -489,9 +505,25 @@
       "cons": 9,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 60.48,
-      "upside": 37.6,
-      "pe": 17.5
+      "price": 61.53,
+      "upside": 35.3,
+      "pe": 17.8
+    },
+    {
+      "ticker": "RL",
+      "name": "Ralph Lauren Corporation",
+      "score": 82,
+      "fin": 19,
+      "val": 9,
+      "grw": 14,
+      "moat": 15,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "강력매수",
+      "price": 391.35,
+      "upside": 14.4,
+      "pe": 22.5
     },
     {
       "ticker": "VRT",
@@ -505,9 +537,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "강력매수",
-      "price": 190.33,
-      "upside": 62.4,
-      "pe": 36.0
+      "price": 191.81,
+      "upside": 60.0,
+      "pe": 36.3
     },
     {
       "ticker": "AFRM",
@@ -521,9 +553,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 68.5,
-      "upside": 40.3,
-      "pe": 11.9
+      "price": 68.31,
+      "upside": 40.7,
+      "pe": 11.8
     },
     {
       "ticker": "AMD",
@@ -537,9 +569,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 507.18,
-      "upside": 26.8,
-      "pe": 108.4
+      "price": 512.84,
+      "upside": 25.4,
+      "pe": 109.6
     },
     {
       "ticker": "CSCO",
@@ -553,9 +585,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 125.22,
-      "upside": 3.1,
-      "pe": 33.3
+      "price": 130.97,
+      "upside": -1.5,
+      "pe": 34.8
     },
     {
       "ticker": "FOX",
@@ -569,25 +601,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 60.95,
+      "price": 61.15,
       "upside": null,
       "pe": 13.0
-    },
-    {
-      "ticker": "HAS",
-      "name": "Hasbro",
-      "score": 81,
-      "fin": 14,
-      "val": 9,
-      "grw": 18,
-      "moat": 15,
-      "inf": 10,
-      "cons": 10,
-      "tim": 5,
-      "verdict": "강력매수",
-      "price": 115.15,
-      "upside": 11.6,
-      "pe": 17.4
     },
     {
       "ticker": "HWM",
@@ -601,9 +617,25 @@
       "cons": 10,
       "tim": 2,
       "verdict": "강력매수",
-      "price": 240.92,
-      "upside": 23.2,
-      "pe": 47.0
+      "price": 240.38,
+      "upside": 23.5,
+      "pe": 46.9
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation",
+      "score": 81,
+      "fin": 20,
+      "val": 4,
+      "grw": 20,
+      "moat": 15,
+      "inf": 10,
+      "cons": 10,
+      "tim": 2,
+      "verdict": "강력매수",
+      "price": 152.82,
+      "upside": 36.1,
+      "pe": 38.3
     },
     {
       "ticker": "PSX",
@@ -617,9 +649,9 @@
       "cons": 9,
       "tim": 2,
       "verdict": "강력매수",
-      "price": 241.44,
-      "upside": 17.0,
-      "pe": 7.7
+      "price": 246.47,
+      "upside": 14.6,
+      "pe": 7.9
     },
     {
       "ticker": "SN",
@@ -633,25 +665,25 @@
       "cons": 10,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 248.44,
-      "upside": 5.9,
-      "pe": 41.7
+      "price": 253.02,
+      "upside": 3.9,
+      "pe": 42.5
     },
     {
-      "ticker": "CVX",
-      "name": "Chevron Corporation",
+      "ticker": "COP",
+      "name": "ConocoPhillips",
       "score": 80,
-      "fin": 23,
-      "val": 13,
+      "fin": 22,
+      "val": 11,
       "grw": 20,
-      "moat": 7,
+      "moat": 9,
       "inf": 7,
-      "cons": 10,
-      "tim": 0,
+      "cons": 9,
+      "tim": 2,
       "verdict": "강력매수",
-      "price": 196.74,
-      "upside": 22.8,
-      "pe": 14.4
+      "price": 129.81,
+      "upside": 18.9,
+      "pe": 13.7
     },
     {
       "ticker": "KEYS",
@@ -665,9 +697,9 @@
       "cons": 10,
       "tim": 4,
       "verdict": "강력매수",
-      "price": 330.58,
-      "upside": 15.8,
-      "pe": 37.2
+      "price": 332.78,
+      "upside": 15.0,
+      "pe": 37.4
     },
     {
       "ticker": "MPWR",
@@ -681,9 +713,25 @@
       "cons": 7,
       "tim": 4,
       "verdict": "강력매수",
-      "price": 1539.97,
-      "upside": 18.9,
-      "pe": 84.9
+      "price": 1537.67,
+      "upside": 19.1,
+      "pe": 84.3
+    },
+    {
+      "ticker": "NUE",
+      "name": "Nucor",
+      "score": 80,
+      "fin": 21,
+      "val": 5,
+      "grw": 20,
+      "moat": 9,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "강력매수",
+      "price": 266.66,
+      "upside": 14.8,
+      "pe": 17.2
     },
     {
       "ticker": "NXPI",
@@ -697,25 +745,9 @@
       "cons": 9,
       "tim": 4,
       "verdict": "강력매수",
-      "price": 272.76,
-      "upside": 10.4,
+      "price": 273.59,
+      "upside": 10.1,
       "pe": 21.5
-    },
-    {
-      "ticker": "OXY",
-      "name": "Occidental Petroleum",
-      "score": 80,
-      "fin": 24,
-      "val": 15,
-      "grw": 18,
-      "moat": 9,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "강력매수",
-      "price": 49.24,
-      "upside": 41.2,
-      "pe": 11.0
     },
     {
       "ticker": "REGN",
@@ -729,9 +761,25 @@
       "cons": 10,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 1023.72,
-      "upside": 0.6,
-      "pe": 22.6
+      "price": 1029.9,
+      "upside": 0.0,
+      "pe": 22.8
+    },
+    {
+      "ticker": "TEL",
+      "name": "TE Connectivity",
+      "score": 80,
+      "fin": 21,
+      "val": 7,
+      "grw": 16,
+      "moat": 11,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "강력매수",
+      "price": 214.4,
+      "upside": 18.6,
+      "pe": 19.5
     },
     {
       "ticker": "TXN",
@@ -745,25 +793,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "강력매수",
-      "price": 290.88,
-      "upside": 17.4,
-      "pe": 37.7
-    },
-    {
-      "ticker": "PDD",
-      "name": "PDD/Temu",
-      "score": 80,
-      "fin": 24,
-      "val": 14,
-      "grw": 9,
-      "moat": 13,
-      "inf": 10,
-      "cons": 8,
-      "tim": 2,
-      "verdict": "강력매수",
-      "price": 86.29,
-      "upside": 31.6,
-      "pe": 9.5
+      "price": 299.9,
+      "upside": 13.9,
+      "pe": 38.9
     },
     {
       "ticker": "CVNA",
@@ -777,9 +809,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "매수",
-      "price": 77.37,
-      "upside": 6.0,
-      "pe": 37.2
+      "price": 79.66,
+      "upside": 3.5,
+      "pe": 38.3
     },
     {
       "ticker": "INTU",
@@ -793,9 +825,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 274.02,
-      "upside": 30.0,
-      "pe": 15.6
+      "price": 277.76,
+      "upside": 28.2,
+      "pe": 15.8
     },
     {
       "ticker": "LITE",
@@ -809,25 +841,41 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 699.42,
-      "upside": 46.8,
+      "price": 691.19,
+      "upside": 48.6,
       "pe": null
     },
     {
-      "ticker": "RMD",
-      "name": "ResMed",
+      "ticker": "NTAP",
+      "name": "NetApp",
       "score": 79,
-      "fin": 25,
-      "val": 9,
-      "grw": 14,
-      "moat": 13,
-      "inf": 7,
-      "cons": 9,
-      "tim": 2,
+      "fin": 19,
+      "val": 3,
+      "grw": 20,
+      "moat": 15,
+      "inf": 10,
+      "cons": 7,
+      "tim": 5,
       "verdict": "매수",
-      "price": 237.1,
-      "upside": 11.7,
-      "pe": 21.6
+      "price": 198.07,
+      "upside": 3.9,
+      "pe": 25.3
+    },
+    {
+      "ticker": "OXY",
+      "name": "Occidental Petroleum",
+      "score": 79,
+      "fin": 24,
+      "val": 14,
+      "grw": 18,
+      "moat": 9,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 50.14,
+      "upside": 38.7,
+      "pe": 11.2
     },
     {
       "ticker": "VLO",
@@ -841,9 +889,25 @@
       "cons": 7,
       "tim": 2,
       "verdict": "매수",
-      "price": 347.49,
-      "upside": 14.6,
-      "pe": 7.9
+      "price": 357.36,
+      "upside": 11.4,
+      "pe": 8.1
+    },
+    {
+      "ticker": "PDD",
+      "name": "PDD/Temu",
+      "score": 79,
+      "fin": 24,
+      "val": 13,
+      "grw": 9,
+      "moat": 13,
+      "inf": 10,
+      "cons": 8,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 87.51,
+      "upside": 29.9,
+      "pe": 9.6
     },
     {
       "ticker": "SE",
@@ -857,9 +921,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 71.93,
-      "upside": 78.6,
-      "pe": 25.9
+      "price": 74.94,
+      "upside": 71.4,
+      "pe": 27.0
     },
     {
       "ticker": "SAP",
@@ -873,25 +937,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 196.03,
-      "upside": 44.7,
-      "pe": 24.4
-    },
-    {
-      "ticker": "APH",
-      "name": "Amphenol",
-      "score": 78,
-      "fin": 18,
-      "val": 8,
-      "grw": 20,
-      "moat": 13,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 77.4,
-      "upside": 35.8,
-      "pe": 33.5
+      "price": 199.82,
+      "upside": 42.0,
+      "pe": 24.9
     },
     {
       "ticker": "DECK",
@@ -905,25 +953,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 74.42,
-      "upside": 27.9,
-      "pe": 9.9
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA Corporation",
-      "score": 78,
-      "fin": 20,
-      "val": 6,
-      "grw": 20,
-      "moat": 15,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 151.3,
-      "upside": 37.4,
-      "pe": 37.9
+      "price": 75.7,
+      "upside": 25.8,
+      "pe": 10.0
     },
     {
       "ticker": "V",
@@ -937,9 +969,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 423.64,
-      "upside": 8.2,
-      "pe": 34.4
+      "price": 428.21,
+      "upside": 7.0,
+      "pe": 34.8
     },
     {
       "ticker": "SHOP",
@@ -953,25 +985,41 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 166.63,
-      "upside": 6.7,
-      "pe": 102.2
+      "price": 165.71,
+      "upside": 7.2,
+      "pe": 101.7
     },
     {
-      "ticker": "FANG",
-      "name": "Diamondback Energy",
+      "ticker": "SCHW",
+      "name": "Charles Schwab Corporation",
+      "score": 77,
+      "fin": 12,
+      "val": 12,
+      "grw": 18,
+      "moat": 13,
+      "inf": 10,
+      "cons": 10,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 92.78,
+      "upside": 25.1,
+      "pe": 15.9
+    },
+    {
+      "ticker": "PODD",
+      "name": "Insulet Corporation",
       "score": 77,
       "fin": 21,
-      "val": 13,
-      "grw": 20,
-      "moat": 6,
+      "val": 11,
+      "grw": 18,
+      "moat": 13,
       "inf": 7,
-      "cons": 10,
+      "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 166.49,
-      "upside": 40.3,
-      "pe": 22.4
+      "price": 137.76,
+      "upside": 25.4,
+      "pe": 22.0
     },
     {
       "ticker": "LLY",
@@ -985,9 +1033,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 1325.0,
-      "upside": 15.3,
-      "pe": 43.0
+      "price": 1315.0,
+      "upside": 16.2,
+      "pe": 42.7
     },
     {
       "ticker": "MPC",
@@ -1001,9 +1049,25 @@
       "cons": 7,
       "tim": 2,
       "verdict": "매수",
-      "price": 353.0,
-      "upside": 20.0,
-      "pe": 7.0
+      "price": 359.81,
+      "upside": 17.7,
+      "pe": 7.1
+    },
+    {
+      "ticker": "TPL",
+      "name": "Texas Pacific Land Corporation",
+      "score": 77,
+      "fin": 25,
+      "val": 3,
+      "grw": 20,
+      "moat": 15,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 272.98,
+      "upside": 16.9,
+      "pe": 32.1
     },
     {
       "ticker": "TWLO",
@@ -1017,9 +1081,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 177.18,
-      "upside": 48.1,
-      "pe": 21.5
+      "price": 168.91,
+      "upside": 55.3,
+      "pe": 20.5
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "score": 77,
+      "fin": 11,
+      "val": 11,
+      "grw": 20,
+      "moat": 13,
+      "inf": 10,
+      "cons": 10,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 139.86,
+      "upside": 41.6,
+      "pe": 18.9
     },
     {
       "ticker": "CF",
@@ -1033,9 +1113,25 @@
       "cons": 5,
       "tim": 0,
       "verdict": "매수",
-      "price": 107.07,
-      "upside": 22.8,
-      "pe": 7.7
+      "price": 108.95,
+      "upside": 20.7,
+      "pe": 7.8
+    },
+    {
+      "ticker": "FANG",
+      "name": "Diamondback Energy",
+      "score": 76,
+      "fin": 21,
+      "val": 12,
+      "grw": 20,
+      "moat": 6,
+      "inf": 7,
+      "cons": 10,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 169.85,
+      "upside": 36.7,
+      "pe": 22.9
     },
     {
       "ticker": "P",
@@ -1049,9 +1145,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 127.02,
-      "upside": 18.7,
-      "pe": 130.9
+      "price": 133.66,
+      "upside": 12.8,
+      "pe": 155.4
     },
     {
       "ticker": "EXPD",
@@ -1065,25 +1161,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "매수",
-      "price": 199.37,
-      "upside": 3.6,
+      "price": 199.45,
+      "upside": 3.5,
       "pe": 25.3
-    },
-    {
-      "ticker": "XOM",
-      "name": "ExxonMobil",
-      "score": 76,
-      "fin": 21,
-      "val": 12,
-      "grw": 20,
-      "moat": 9,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 150.13,
-      "upside": 22.1,
-      "pe": 15.4
     },
     {
       "ticker": "JBL",
@@ -1097,41 +1177,9 @@
       "cons": 10,
       "tim": 4,
       "verdict": "매수",
-      "price": 308.0,
-      "upside": 28.9,
-      "pe": 25.1
-    },
-    {
-      "ticker": "NUE",
-      "name": "Nucor",
-      "score": 76,
-      "fin": 21,
-      "val": 7,
-      "grw": 20,
-      "moat": 9,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 253.73,
-      "upside": 20.6,
-      "pe": 16.3
-    },
-    {
-      "ticker": "RL",
-      "name": "Ralph Lauren Corporation",
-      "score": 76,
-      "fin": 19,
-      "val": 9,
-      "grw": 14,
-      "moat": 15,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 375.99,
-      "upside": 19.1,
-      "pe": 21.6
+      "price": 312.96,
+      "upside": 28.2,
+      "pe": 25.5
     },
     {
       "ticker": "SMCI",
@@ -1145,9 +1193,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 25.44,
-      "upside": 71.4,
-      "pe": 5.5
+      "price": 26.06,
+      "upside": 67.3,
+      "pe": 5.7
     },
     {
       "ticker": "TT",
@@ -1161,9 +1209,25 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 389.8,
-      "upside": 28.6,
-      "pe": 27.1
+      "price": 396.3,
+      "upside": 26.5,
+      "pe": 27.5
+    },
+    {
+      "ticker": "URI",
+      "name": "United Rentals",
+      "score": 76,
+      "fin": 12,
+      "val": 8,
+      "grw": 18,
+      "moat": 13,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 1103.7,
+      "upside": 17.6,
+      "pe": 24.5
     },
     {
       "ticker": "ADI",
@@ -1177,25 +1241,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 362.86,
-      "upside": 21.7,
-      "pe": 35.5
-    },
-    {
-      "ticker": "BLK",
-      "name": "BlackRock",
-      "score": 75,
-      "fin": 25,
-      "val": 6,
-      "grw": 18,
-      "moat": 7,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 1093.04,
-      "upside": 25.6,
-      "pe": 24.9
+      "price": 367.15,
+      "upside": 20.3,
+      "pe": 36.0
     },
     {
       "ticker": "CDNS",
@@ -1209,9 +1257,9 @@
       "cons": 8,
       "tim": 2,
       "verdict": "매수",
-      "price": 322.16,
-      "upside": 27.0,
-      "pe": 64.0
+      "price": 324.33,
+      "upside": 26.2,
+      "pe": 64.5
     },
     {
       "ticker": "DVN",
@@ -1225,25 +1273,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 39.88,
-      "upside": 45.4,
-      "pe": 9.3
+      "price": 40.93,
+      "upside": 41.7,
+      "pe": 9.6
     },
     {
-      "ticker": "EXPE",
-      "name": "Expedia Group",
+      "ticker": "HAS",
+      "name": "Hasbro",
       "score": 75,
-      "fin": 17,
-      "val": 15,
-      "grw": 16,
+      "fin": 14,
+      "val": 9,
+      "grw": 18,
       "moat": 15,
       "inf": 7,
-      "cons": 5,
-      "tim": 0,
+      "cons": 10,
+      "tim": 2,
       "verdict": "매수",
-      "price": 233.66,
-      "upside": 40.7,
-      "pe": 13.7
+      "price": 112.37,
+      "upside": 14.3,
+      "pe": 17.0
     },
     {
       "ticker": "JKHY",
@@ -1257,9 +1305,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 149.49,
-      "upside": 33.0,
-      "pe": 20.5
+      "price": 152.39,
+      "upside": 30.5,
+      "pe": 20.9
     },
     {
       "ticker": "MA",
@@ -1273,25 +1321,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 645.77,
-      "upside": 13.6,
-      "pe": 33.8
-    },
-    {
-      "ticker": "NTAP",
-      "name": "NetApp",
-      "score": 75,
-      "fin": 19,
-      "val": 5,
-      "grw": 20,
-      "moat": 15,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 190.74,
-      "upside": 7.9,
-      "pe": 24.3
+      "price": 654.8,
+      "upside": 12.0,
+      "pe": 34.3
     },
     {
       "ticker": "NRG",
@@ -1305,9 +1337,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 106.11,
-      "upside": 44.2,
-      "pe": 18.6
+      "price": 107.15,
+      "upside": 42.8,
+      "pe": 18.7
     },
     {
       "ticker": "STE",
@@ -1321,41 +1353,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 247.18,
-      "upside": 13.9,
-      "pe": 29.3
-    },
-    {
-      "ticker": "TPL",
-      "name": "Texas Pacific Land Corporation",
-      "score": 75,
-      "fin": 25,
-      "val": 3,
-      "grw": 20,
-      "moat": 15,
-      "inf": 7,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 274.58,
-      "upside": 16.2,
-      "pe": 32.3
-    },
-    {
-      "ticker": "ADSK",
-      "name": "Autodesk",
-      "score": 74,
-      "fin": 16,
-      "val": 8,
-      "grw": 18,
-      "moat": 15,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 218.53,
-      "upside": 40.5,
-      "pe": 24.8
+      "price": 248.74,
+      "upside": 13.1,
+      "pe": 29.5
     },
     {
       "ticker": "CTAS",
@@ -1369,9 +1369,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 225.39,
-      "upside": -1.6,
-      "pe": 44.8
+      "price": 224.49,
+      "upside": 2.5,
+      "pe": 44.6
     },
     {
       "ticker": "CME",
@@ -1385,25 +1385,57 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 306.66,
-      "upside": 5.4,
-      "pe": 25.1
+      "price": 312.28,
+      "upside": 3.5,
+      "pe": 25.6
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
+      "ticker": "CEG",
+      "name": "Constellation Energy",
       "score": 74,
-      "fin": 12,
-      "val": 4,
-      "grw": 18,
-      "moat": 15,
+      "fin": 10,
+      "val": 11,
+      "grw": 20,
+      "moat": 9,
       "inf": 10,
       "cons": 10,
-      "tim": 5,
+      "tim": 4,
       "verdict": "매수",
-      "price": 462.51,
-      "upside": 10.9,
-      "pe": 25.4
+      "price": 273.67,
+      "upside": 21.8,
+      "pe": 22.0
+    },
+    {
+      "ticker": "EXPE",
+      "name": "Expedia Group",
+      "score": 74,
+      "fin": 17,
+      "val": 14,
+      "grw": 16,
+      "moat": 15,
+      "inf": 7,
+      "cons": 5,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 234.95,
+      "upside": 39.9,
+      "pe": 13.8
+    },
+    {
+      "ticker": "XOM",
+      "name": "ExxonMobil",
+      "score": 74,
+      "fin": 21,
+      "val": 10,
+      "grw": 20,
+      "moat": 9,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 154.31,
+      "upside": 18.8,
+      "pe": 15.9
     },
     {
       "ticker": "GE",
@@ -1417,9 +1449,9 @@
       "cons": 8,
       "tim": 4,
       "verdict": "매수",
-      "price": 331.85,
-      "upside": 13.7,
-      "pe": 37.9
+      "price": 339.44,
+      "upside": 11.2,
+      "pe": 38.8
     },
     {
       "ticker": "IR",
@@ -1433,9 +1465,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 82.73,
-      "upside": 17.7,
-      "pe": 23.4
+      "price": 83.48,
+      "upside": 16.6,
+      "pe": 23.6
     },
     {
       "ticker": "TPR",
@@ -1449,9 +1481,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 118.81,
-      "upside": 38.0,
-      "pe": 15.3
+      "price": 121.13,
+      "upside": 35.4,
+      "pe": 15.6
     },
     {
       "ticker": "TRGP",
@@ -1465,25 +1497,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 298.92,
-      "upside": 14.5,
-      "pe": 26.5
-    },
-    {
-      "ticker": "TEL",
-      "name": "TE Connectivity",
-      "score": 74,
-      "fin": 21,
-      "val": 9,
-      "grw": 16,
-      "moat": 11,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 209.45,
-      "upside": 21.4,
-      "pe": 19.0
+      "price": 305.66,
+      "upside": 11.9,
+      "pe": 27.0
     },
     {
       "ticker": "GWW",
@@ -1497,9 +1513,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "매수",
-      "price": 1401.25,
-      "upside": 6.6,
-      "pe": 30.8
+      "price": 1427.24,
+      "upside": 4.6,
+      "pe": 31.4
     },
     {
       "ticker": "DIS",
@@ -1513,25 +1529,41 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 126.37,
-      "upside": 9.5,
-      "pe": 22.4
+      "price": 129.12,
+      "upside": 7.2,
+      "pe": 22.9
     },
     {
-      "ticker": "GOOG",
-      "name": "Alphabet Inc. (Class C)",
+      "ticker": "BLK",
+      "name": "BlackRock",
       "score": 73,
-      "fin": 20,
-      "val": 15,
-      "grw": 13,
-      "moat": 15,
-      "inf": 5,
-      "cons": 5,
-      "tim": 0,
+      "fin": 25,
+      "val": 4,
+      "grw": 18,
+      "moat": 7,
+      "inf": 7,
+      "cons": 10,
+      "tim": 2,
       "verdict": "매수",
-      "price": 275.29,
-      "upside": 41.2,
-      "pe": 14.4
+      "price": 1106.31,
+      "upside": 24.1,
+      "pe": 25.2
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "score": 73,
+      "fin": 12,
+      "val": 3,
+      "grw": 18,
+      "moat": 15,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 471.49,
+      "upside": 8.8,
+      "pe": 25.9
     },
     {
       "ticker": "DELL",
@@ -1545,9 +1577,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 349.76,
-      "upside": 35.7,
-      "pe": 14.4
+      "price": 354.25,
+      "upside": 34.0,
+      "pe": 13.8
     },
     {
       "ticker": "FSLR",
@@ -1561,8 +1593,8 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 148.21,
-      "upside": 61.6,
+      "price": 149.51,
+      "upside": 60.2,
       "pe": 8.6
     },
     {
@@ -1577,9 +1609,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 706.9,
-      "upside": 2.5,
-      "pe": 47.6
+      "price": 710.73,
+      "upside": 2.0,
+      "pe": 47.9
     },
     {
       "ticker": "OKTA",
@@ -1593,9 +1625,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 212.77,
-      "upside": 6.6,
-      "pe": 95.0
+      "price": 223.88,
+      "upside": 1.3,
+      "pe": 99.9
     },
     {
       "ticker": "PFG",
@@ -1609,25 +1641,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "매수",
-      "price": 94.64,
-      "upside": 15.0,
-      "pe": 10.6
-    },
-    {
-      "ticker": "VEEV",
-      "name": "Veeva Systems",
-      "score": 73,
-      "fin": 25,
-      "val": 3,
-      "grw": 18,
-      "moat": 9,
-      "inf": 7,
-      "cons": 9,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 265.42,
-      "upside": 20.4,
-      "pe": 41.0
+      "price": 95.77,
+      "upside": 13.7,
+      "pe": 10.7
     },
     {
       "ticker": "ALLE",
@@ -1641,9 +1657,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "매수",
-      "price": 180.08,
-      "upside": 11.2,
-      "pe": 22.4
+      "price": 181.35,
+      "upside": 10.4,
+      "pe": 22.6
     },
     {
       "ticker": "GOOGL",
@@ -1657,9 +1673,25 @@
       "cons": 5,
       "tim": 0,
       "verdict": "매수",
-      "price": 279.92,
-      "upside": 39.8,
-      "pe": 14.6
+      "price": 282.49,
+      "upside": 38.6,
+      "pe": 14.8
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc. (Class C)",
+      "score": 72,
+      "fin": 20,
+      "val": 14,
+      "grw": 13,
+      "moat": 15,
+      "inf": 5,
+      "cons": 5,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 278.61,
+      "upside": 39.5,
+      "pe": 14.5
     },
     {
       "ticker": "CHRW",
@@ -1673,57 +1705,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 145.69,
-      "upside": 23.3,
-      "pe": 26.2
-    },
-    {
-      "ticker": "SCHW",
-      "name": "Charles Schwab Corporation",
-      "score": 72,
-      "fin": 12,
-      "val": 12,
-      "grw": 18,
-      "moat": 13,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 91.96,
-      "upside": 26.2,
-      "pe": 15.7
-    },
-    {
-      "ticker": "CTSH",
-      "name": "Cognizant",
-      "score": 72,
-      "fin": 23,
-      "val": 12,
-      "grw": 12,
-      "moat": 9,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 58.14,
-      "upside": 20.7,
-      "pe": 10.9
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy",
-      "score": 72,
-      "fin": 10,
-      "val": 11,
-      "grw": 20,
-      "moat": 9,
-      "inf": 10,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 268.03,
-      "upside": 24.4,
-      "pe": 21.5
+      "price": 143.14,
+      "upside": 25.5,
+      "pe": 25.7
     },
     {
       "ticker": "CMI",
@@ -1737,25 +1721,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 435.25,
-      "upside": 37.7,
-      "pe": 18.2
-    },
-    {
-      "ticker": "GRMN",
-      "name": "Garmin",
-      "score": 72,
-      "fin": 25,
-      "val": 2,
-      "grw": 16,
-      "moat": 13,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 273.16,
-      "upside": 10.1,
-      "pe": 26.2
+      "price": 433.24,
+      "upside": 38.3,
+      "pe": 18.1
     },
     {
       "ticker": "HIG",
@@ -1769,9 +1737,25 @@
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 123.97,
-      "upside": 16.5,
+      "price": 124.31,
+      "upside": 16.1,
       "pe": 8.3
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "score": 72,
+      "fin": 18,
+      "val": 9,
+      "grw": 14,
+      "moat": 9,
+      "inf": 10,
+      "cons": 7,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 455.39,
+      "upside": 3.6,
+      "pe": 18.0
     },
     {
       "ticker": "ROST",
@@ -1785,73 +1769,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 198.21,
-      "upside": 33.6,
-      "pe": 23.3
-    },
-    {
-      "ticker": "STLD",
-      "name": "Steel Dynamics",
-      "score": 72,
-      "fin": 17,
-      "val": 8,
-      "grw": 20,
-      "moat": 11,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 204.81,
-      "upside": 30.7,
-      "pe": 15.1
-    },
-    {
-      "ticker": "TKO",
-      "name": "TKO Group Holdings",
-      "score": 72,
-      "fin": 17,
-      "val": 5,
-      "grw": 20,
-      "moat": 6,
-      "inf": 10,
-      "cons": 10,
-      "tim": 4,
-      "verdict": "매수",
-      "price": 210.54,
-      "upside": 11.0,
-      "pe": 56.0
-    },
-    {
-      "ticker": "URI",
-      "name": "United Rentals",
-      "score": 72,
-      "fin": 12,
-      "val": 10,
-      "grw": 18,
-      "moat": 13,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 1071.95,
-      "upside": 21.0,
-      "pe": 23.8
-    },
-    {
-      "ticker": "VST",
-      "name": "Vistra Corp.",
-      "score": 72,
-      "fin": 11,
-      "val": 11,
-      "grw": 20,
-      "moat": 13,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 135.5,
-      "upside": 46.2,
-      "pe": 18.3
+      "price": 199.29,
+      "upside": 32.9,
+      "pe": 23.4
     },
     {
       "ticker": "AMP",
@@ -1865,9 +1785,25 @@
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 464.43,
-      "upside": 16.9,
-      "pe": 10.5
+      "price": 470.05,
+      "upside": 14.1,
+      "pe": 10.6
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk",
+      "score": 71,
+      "fin": 16,
+      "val": 5,
+      "grw": 18,
+      "moat": 15,
+      "inf": 7,
+      "cons": 10,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 222.76,
+      "upside": 37.8,
+      "pe": 25.3
     },
     {
       "ticker": "DASH",
@@ -1881,9 +1817,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 169.94,
-      "upside": 46.4,
-      "pe": 70.5
+      "price": 171.67,
+      "upside": 44.9,
+      "pe": 71.2
     },
     {
       "ticker": "FIS",
@@ -1897,8 +1833,8 @@
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 23.98,
-      "upside": 41.4,
+      "price": 24.19,
+      "upside": 40.2,
       "pe": 3.6
     },
     {
@@ -1913,9 +1849,25 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 87.2,
-      "upside": 63.4,
-      "pe": 31.4
+      "price": 88.81,
+      "upside": 60.4,
+      "pe": 31.9
+    },
+    {
+      "ticker": "GRMN",
+      "name": "Garmin",
+      "score": 71,
+      "fin": 25,
+      "val": 1,
+      "grw": 16,
+      "moat": 13,
+      "inf": 7,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 274.54,
+      "upside": 9.5,
+      "pe": 26.4
     },
     {
       "ticker": "ODFL",
@@ -1929,9 +1881,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 167.68,
-      "upside": 26.5,
-      "pe": 30.1
+      "price": 168.94,
+      "upside": 25.6,
+      "pe": 30.3
     },
     {
       "ticker": "PANW",
@@ -1945,9 +1897,57 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 465.99,
-      "upside": -8.0,
-      "pe": 817.5
+      "price": 487.45,
+      "upside": -11.5,
+      "pe": 855.2
+    },
+    {
+      "ticker": "STLD",
+      "name": "Steel Dynamics",
+      "score": 71,
+      "fin": 17,
+      "val": 7,
+      "grw": 20,
+      "moat": 11,
+      "inf": 7,
+      "cons": 9,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 214.01,
+      "upside": 25.1,
+      "pe": 15.8
+    },
+    {
+      "ticker": "TKO",
+      "name": "TKO Group Holdings",
+      "score": 71,
+      "fin": 17,
+      "val": 4,
+      "grw": 20,
+      "moat": 6,
+      "inf": 10,
+      "cons": 10,
+      "tim": 4,
+      "verdict": "매수",
+      "price": 212.88,
+      "upside": 9.8,
+      "pe": 56.6
+    },
+    {
+      "ticker": "VEEV",
+      "name": "Veeva Systems",
+      "score": 71,
+      "fin": 25,
+      "val": 1,
+      "grw": 18,
+      "moat": 9,
+      "inf": 7,
+      "cons": 9,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 270.53,
+      "upside": 18.1,
+      "pe": 41.7
     },
     {
       "ticker": "WST",
@@ -1961,9 +1961,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 374.91,
-      "upside": 22.7,
-      "pe": 41.8
+      "price": 376.83,
+      "upside": 22.1,
+      "pe": 42.1
     },
     {
       "ticker": "ADP",
@@ -1977,25 +1977,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 306.51,
-      "upside": 2.5,
-      "pe": 27.2
-    },
-    {
-      "ticker": "CAT",
-      "name": "Caterpillar Inc.",
-      "score": 70,
-      "fin": 11,
-      "val": 12,
-      "grw": 18,
-      "moat": 13,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 569.64,
-      "upside": 36.6,
-      "pe": 22.4
+      "price": 311.02,
+      "upside": 1.0,
+      "pe": 27.6
     },
     {
       "ticker": "CIEN",
@@ -2009,9 +1993,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 297.93,
-      "upside": 25.9,
-      "pe": 51.3
+      "price": 293.31,
+      "upside": 27.9,
+      "pe": 50.5
+    },
+    {
+      "ticker": "CTSH",
+      "name": "Cognizant",
+      "score": 70,
+      "fin": 23,
+      "val": 10,
+      "grw": 12,
+      "moat": 9,
+      "inf": 7,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 59.71,
+      "upside": 17.5,
+      "pe": 11.2
     },
     {
       "ticker": "STZ",
@@ -2025,8 +2025,8 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 135.74,
-      "upside": 14.8,
+      "price": 136.55,
+      "upside": 14.1,
       "pe": 12.2
     },
     {
@@ -2041,9 +2041,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 359.28,
-      "upside": 15.6,
-      "pe": 21.7
+      "price": 367.42,
+      "upside": 13.0,
+      "pe": 22.2
     },
     {
       "ticker": "HPE",
@@ -2057,9 +2057,9 @@
       "cons": 9,
       "tim": 2,
       "verdict": "매수",
-      "price": 47.15,
-      "upside": 36.6,
-      "pe": 15.4
+      "price": 48.32,
+      "upside": 33.3,
+      "pe": 15.7
     },
     {
       "ticker": "IBKR",
@@ -2073,9 +2073,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 80.27,
-      "upside": 26.9,
-      "pe": 30.6
+      "price": 81.37,
+      "upside": 25.2,
+      "pe": 31.1
     },
     {
       "ticker": "MNST",
@@ -2089,25 +2089,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "매수",
-      "price": 43.81,
-      "upside": 14.8,
-      "pe": 39.8
-    },
-    {
-      "ticker": "RJF",
-      "name": "Raymond James Financial",
-      "score": 70,
-      "fin": 15,
-      "val": 12,
-      "grw": 18,
-      "moat": 11,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 149.87,
-      "upside": 20.6,
-      "pe": 12.6
+      "price": 44.3,
+      "upside": 13.5,
+      "pe": 40.3
     },
     {
       "ticker": "SPGI",
@@ -2121,9 +2105,9 @@
       "cons": 8,
       "tim": 5,
       "verdict": "매수",
-      "price": 453.98,
-      "upside": 17.4,
-      "pe": 27.1
+      "price": 461.33,
+      "upside": 15.6,
+      "pe": 27.6
     },
     {
       "ticker": "TDY",
@@ -2137,9 +2121,25 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 658.51,
-      "upside": 17.0,
-      "pe": 29.4
+      "price": 665.99,
+      "upside": 15.7,
+      "pe": 29.7
+    },
+    {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "score": 70,
+      "fin": 15,
+      "val": 5,
+      "grw": 14,
+      "moat": 13,
+      "inf": 10,
+      "cons": 8,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 635.37,
+      "upside": 9.7,
+      "pe": 22.5
     },
     {
       "ticker": "UNP",
@@ -2153,9 +2153,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "매수",
-      "price": 278.78,
-      "upside": 19.4,
-      "pe": 21.7
+      "price": 281.92,
+      "upside": 17.9,
+      "pe": 22.0
     },
     {
       "ticker": "WSM",
@@ -2169,9 +2169,25 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 180.3,
-      "upside": 34.4,
-      "pe": 17.7
+      "price": 182.16,
+      "upside": 33.0,
+      "pe": 17.9
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture",
+      "score": 69,
+      "fin": 21,
+      "val": 7,
+      "grw": 14,
+      "moat": 11,
+      "inf": 7,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 222.15,
+      "upside": 10.4,
+      "pe": 15.8
     },
     {
       "ticker": "AXP",
@@ -2185,25 +2201,41 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 298.12,
-      "upside": 22.2,
-      "pe": 16.8
+      "price": 302.22,
+      "upside": 20.6,
+      "pe": 17.0
     },
     {
-      "ticker": "AIZ",
-      "name": "Assurant",
+      "ticker": "AME",
+      "name": "Ametek",
       "score": 69,
-      "fin": 19,
-      "val": 13,
-      "grw": 11,
-      "moat": 9,
-      "inf": 7,
-      "cons": 8,
-      "tim": 2,
+      "fin": 18,
+      "val": 1,
+      "grw": 18,
+      "moat": 7,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
       "verdict": "매수",
-      "price": 296.31,
-      "upside": 20.8,
-      "pe": 14.0
+      "price": 240.0,
+      "upside": 18.8,
+      "pe": 33.9
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "score": 69,
+      "fin": 11,
+      "val": 11,
+      "grw": 18,
+      "moat": 13,
+      "inf": 7,
+      "cons": 9,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 571.11,
+      "upside": 36.3,
+      "pe": 22.4
     },
     {
       "ticker": "FICO",
@@ -2217,7 +2249,7 @@
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 633.13,
+      "price": 633.16,
       "upside": 28.6,
       "pe": 17.4
     },
@@ -2233,9 +2265,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 50.49,
-      "upside": 45.9,
-      "pe": 21.2
+      "price": 50.89,
+      "upside": 44.8,
+      "pe": 21.4
     },
     {
       "ticker": "GEN",
@@ -2249,9 +2281,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "매수",
-      "price": 30.85,
-      "upside": 6.6,
-      "pe": 15.7
+      "price": 32.0,
+      "upside": 2.7,
+      "pe": 16.2
     },
     {
       "ticker": "GNRC",
@@ -2265,25 +2297,9 @@
       "cons": 10,
       "tim": 4,
       "verdict": "매수",
-      "price": 227.57,
-      "upside": 27.1,
-      "pe": 44.9
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "score": 69,
-      "fin": 16,
-      "val": 1,
-      "grw": 16,
-      "moat": 11,
-      "inf": 10,
-      "cons": 10,
-      "tim": 5,
-      "verdict": "매수",
-      "price": 110.45,
-      "upside": 10.3,
-      "pe": 30.2
+      "price": 232.65,
+      "upside": 24.3,
+      "pe": 45.9
     },
     {
       "ticker": "PWR",
@@ -2297,9 +2313,25 @@
       "cons": 10,
       "tim": 4,
       "verdict": "매수",
-      "price": 652.51,
-      "upside": 16.9,
-      "pe": 59.1
+      "price": 658.01,
+      "upside": 16.0,
+      "pe": 59.5
+    },
+    {
+      "ticker": "RCL",
+      "name": "Royal Caribbean Group",
+      "score": 69,
+      "fin": 7,
+      "val": 10,
+      "grw": 14,
+      "moat": 15,
+      "inf": 10,
+      "cons": 8,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 325.23,
+      "upside": 10.2,
+      "pe": 19.7
     },
     {
       "ticker": "RTX",
@@ -2313,9 +2345,25 @@
       "cons": 9,
       "tim": 5,
       "verdict": "매수",
-      "price": 196.59,
-      "upside": 15.8,
-      "pe": 32.0
+      "price": 201.7,
+      "upside": 12.9,
+      "pe": 32.8
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US",
+      "score": 69,
+      "fin": 9,
+      "val": 13,
+      "grw": 14,
+      "moat": 11,
+      "inf": 10,
+      "cons": 10,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 164.96,
+      "upside": 35.1,
+      "pe": 15.9
     },
     {
       "ticker": "ADBE",
@@ -2329,9 +2377,9 @@
       "cons": 3,
       "tim": 0,
       "verdict": "매수",
-      "price": 202.45,
-      "upside": 14.6,
-      "pe": 11.1
+      "price": 205.09,
+      "upside": 13.1,
+      "pe": 11.2
     },
     {
       "ticker": "A",
@@ -2345,25 +2393,9 @@
       "cons": 8,
       "tim": 5,
       "verdict": "매수",
-      "price": 185.19,
-      "upside": 8.9,
-      "pe": 36.0
-    },
-    {
-      "ticker": "AIG",
-      "name": "American International Group",
-      "score": 68,
-      "fin": 24,
-      "val": 8,
-      "grw": 18,
-      "moat": 4,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 73.76,
-      "upside": 20.6,
-      "pe": 12.0
+      "price": 184.58,
+      "upside": 9.2,
+      "pe": 35.8
     },
     {
       "ticker": "GLW",
@@ -2377,9 +2409,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 111.99,
-      "upside": 51.7,
-      "pe": 44.6
+      "price": 111.62,
+      "upside": 52.3,
+      "pe": 44.5
     },
     {
       "ticker": "EW",
@@ -2393,9 +2425,9 @@
       "cons": 8,
       "tim": 5,
       "verdict": "매수",
-      "price": 106.3,
-      "upside": 11.8,
-      "pe": 61.8
+      "price": 105.9,
+      "upside": 12.2,
+      "pe": 61.6
     },
     {
       "ticker": "FAST",
@@ -2409,9 +2441,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "매수",
-      "price": 51.84,
-      "upside": -0.9,
-      "pe": 42.1
+      "price": 52.16,
+      "upside": -1.5,
+      "pe": 42.4
     },
     {
       "ticker": "GDDY",
@@ -2425,9 +2457,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "매수",
-      "price": 98.83,
-      "upside": 18.8,
-      "pe": 13.6
+      "price": 101.95,
+      "upside": 15.2,
+      "pe": 14.0
     },
     {
       "ticker": "HAL",
@@ -2441,9 +2473,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 28.66,
-      "upside": 50.2,
-      "pe": 12.0
+      "price": 29.4,
+      "upside": 46.4,
+      "pe": 12.4
     },
     {
       "ticker": "IBM",
@@ -2457,9 +2489,57 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 270.82,
-      "upside": 2.0,
-      "pe": 23.4
+      "price": 276.58,
+      "upside": -0.1,
+      "pe": 23.6
+    },
+    {
+      "ticker": "ILMN",
+      "name": "Illumina, Inc.",
+      "score": 68,
+      "fin": 19,
+      "val": 0,
+      "grw": 12,
+      "moat": 15,
+      "inf": 10,
+      "cons": 7,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 233.47,
+      "upside": 5.9,
+      "pe": 40.2
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "score": 68,
+      "fin": 16,
+      "val": 0,
+      "grw": 16,
+      "moat": 11,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 112.26,
+      "upside": 8.6,
+      "pe": 30.7
+    },
+    {
+      "ticker": "RJF",
+      "name": "Raymond James Financial",
+      "score": 68,
+      "fin": 15,
+      "val": 10,
+      "grw": 18,
+      "moat": 11,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 151.6,
+      "upside": 19.3,
+      "pe": 12.7
     },
     {
       "ticker": "VLTO",
@@ -2473,25 +2553,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 115.14,
-      "upside": 9.9,
-      "pe": 28.6
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture",
-      "score": 67,
-      "fin": 21,
-      "val": 5,
-      "grw": 14,
-      "moat": 11,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 213.98,
-      "upside": 15.4,
-      "pe": 15.8
+      "price": 115.45,
+      "upside": 9.6,
+      "pe": 28.7
     },
     {
       "ticker": "AAPL",
@@ -2505,25 +2569,25 @@
       "cons": 9,
       "tim": 2,
       "verdict": "매수",
-      "price": 328.73,
-      "upside": 6.6,
-      "pe": 36.6
+      "price": 337.76,
+      "upside": 3.7,
+      "pe": 37.6
     },
     {
-      "ticker": "CCL",
-      "name": "Carnival Corporation",
+      "ticker": "AIZ",
+      "name": "Assurant",
       "score": 67,
-      "fin": 11,
+      "fin": 19,
       "val": 11,
-      "grw": 9,
-      "moat": 13,
-      "inf": 10,
+      "grw": 11,
+      "moat": 9,
+      "inf": 7,
       "cons": 8,
-      "tim": 5,
+      "tim": 2,
       "verdict": "매수",
-      "price": 29.34,
-      "upside": 16.9,
-      "pe": 12.8
+      "price": 299.92,
+      "upside": 19.3,
+      "pe": 14.1
     },
     {
       "ticker": "CASY",
@@ -2537,9 +2601,9 @@
       "cons": 8,
       "tim": 4,
       "verdict": "매수",
-      "price": 752.97,
-      "upside": 4.6,
-      "pe": 35.6
+      "price": 775.7,
+      "upside": 1.5,
+      "pe": 36.6
     },
     {
       "ticker": "DDOG",
@@ -2553,9 +2617,41 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 201.23,
-      "upside": 32.9,
-      "pe": 279.5
+      "price": 203.12,
+      "upside": 31.7,
+      "pe": 282.1
+    },
+    {
+      "ticker": "EMR",
+      "name": "Emerson Electric",
+      "score": 67,
+      "fin": 19,
+      "val": 1,
+      "grw": 14,
+      "moat": 9,
+      "inf": 10,
+      "cons": 9,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 162.52,
+      "upside": 11.9,
+      "pe": 33.9
+    },
+    {
+      "ticker": "GEHC",
+      "name": "GE HealthCare",
+      "score": 67,
+      "fin": 13,
+      "val": 5,
+      "grw": 14,
+      "moat": 11,
+      "inf": 10,
+      "cons": 9,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 77.92,
+      "upside": 14.9,
+      "pe": 16.5
     },
     {
       "ticker": "ICE",
@@ -2569,9 +2665,57 @@
       "cons": 9,
       "tim": 5,
       "verdict": "매수",
-      "price": 173.97,
-      "upside": 15.8,
-      "pe": 23.7
+      "price": 176.31,
+      "upside": 14.3,
+      "pe": 24.0
+    },
+    {
+      "ticker": "KMI",
+      "name": "Kinder Morgan",
+      "score": 67,
+      "fin": 14,
+      "val": 8,
+      "grw": 14,
+      "moat": 7,
+      "inf": 10,
+      "cons": 9,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 32.53,
+      "upside": 15.0,
+      "pe": 20.1
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "score": 67,
+      "fin": 11,
+      "val": 3,
+      "grw": 16,
+      "moat": 13,
+      "inf": 10,
+      "cons": 9,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 601.16,
+      "upside": 9.8,
+      "pe": 21.3
+    },
+    {
+      "ticker": "PH",
+      "name": "Parker Hannifin",
+      "score": 67,
+      "fin": 15,
+      "val": 3,
+      "grw": 18,
+      "moat": 11,
+      "inf": 10,
+      "cons": 8,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 939.69,
+      "upside": 21.3,
+      "pe": 32.3
     },
     {
       "ticker": "CRM",
@@ -2585,9 +2729,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "매수",
-      "price": 159.24,
-      "upside": 54.2,
-      "pe": 14.2
+      "price": 157.66,
+      "upside": 55.7,
+      "pe": 14.1
     },
     {
       "ticker": "YUM",
@@ -2601,25 +2745,57 @@
       "cons": 9,
       "tim": 5,
       "verdict": "매수",
-      "price": 163.93,
-      "upside": 7.6,
-      "pe": 13.2
+      "price": 165.65,
+      "upside": 6.5,
+      "pe": 13.3
     },
     {
-      "ticker": "ALGN",
-      "name": "Align Technology",
+      "ticker": "AIG",
+      "name": "American International Group",
       "score": 66,
       "fin": 24,
-      "val": 7,
-      "grw": 12,
-      "moat": 9,
+      "val": 6,
+      "grw": 18,
+      "moat": 4,
       "inf": 7,
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 142.1,
-      "upside": 30.2,
-      "pe": 20.7
+      "price": 74.48,
+      "upside": 19.1,
+      "pe": 12.2
+    },
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "score": 66,
+      "fin": 11,
+      "val": 10,
+      "grw": 9,
+      "moat": 13,
+      "inf": 10,
+      "cons": 8,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 31.25,
+      "upside": 9.8,
+      "pe": 13.8
+    },
+    {
+      "ticker": "CLX",
+      "name": "Clorox",
+      "score": 66,
+      "fin": 7,
+      "val": 6,
+      "grw": 20,
+      "moat": 13,
+      "inf": 10,
+      "cons": 5,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 109.17,
+      "upside": -3.0,
+      "pe": 19.6
     },
     {
       "ticker": "LDOS",
@@ -2633,25 +2809,9 @@
       "cons": 7,
       "tim": 4,
       "verdict": "매수",
-      "price": 134.74,
-      "upside": 14.4,
-      "pe": 11.7
-    },
-    {
-      "ticker": "NDSN",
-      "name": "Nordson Corporation",
-      "score": 66,
-      "fin": 20,
-      "val": 1,
-      "grw": 16,
-      "moat": 11,
-      "inf": 7,
-      "cons": 9,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 318.6,
-      "upside": 11.0,
-      "pe": 30.6
+      "price": 139.03,
+      "upside": 10.9,
+      "pe": 12.0
     },
     {
       "ticker": "OMC",
@@ -2665,9 +2825,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "매수",
-      "price": 85.7,
-      "upside": 21.7,
-      "pe": 86.6
+      "price": 86.29,
+      "upside": 20.8,
+      "pe": 87.2
     },
     {
       "ticker": "ON",
@@ -2681,9 +2841,9 @@
       "cons": 9,
       "tim": 2,
       "verdict": "매수",
-      "price": 70.8,
-      "upside": 32.3,
-      "pe": 42.7
+      "price": 71.8,
+      "upside": 30.5,
+      "pe": 43.3
     },
     {
       "ticker": "PNC",
@@ -2697,41 +2857,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 196.01,
-      "upside": 32.8,
-      "pe": 10.4
-    },
-    {
-      "ticker": "ROP",
-      "name": "Roper Technologies",
-      "score": 66,
-      "fin": 18,
-      "val": 9,
-      "grw": 14,
-      "moat": 9,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 445.42,
-      "upside": 5.9,
-      "pe": 17.6
-    },
-    {
-      "ticker": "STT",
-      "name": "State Street Corporation",
-      "score": 66,
-      "fin": 14,
-      "val": 13,
-      "grw": 16,
-      "moat": 7,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 154.72,
-      "upside": 23.9,
-      "pe": 12.6
+      "price": 199.09,
+      "upside": 30.3,
+      "pe": 10.6
     },
     {
       "ticker": "TGT",
@@ -2745,9 +2873,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "매수",
-      "price": 163.19,
-      "upside": 5.5,
-      "pe": 15.2
+      "price": 166.83,
+      "upside": 3.2,
+      "pe": 15.5
     },
     {
       "ticker": "TYL",
@@ -2761,9 +2889,25 @@
       "cons": 10,
       "tim": 5,
       "verdict": "매수",
-      "price": 400.01,
-      "upside": 13.5,
-      "pe": 49.9
+      "price": 407.79,
+      "upside": 11.3,
+      "pe": 50.9
+    },
+    {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings",
+      "score": 66,
+      "fin": 6,
+      "val": 14,
+      "grw": 15,
+      "moat": 11,
+      "inf": 10,
+      "cons": 8,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 106.82,
+      "upside": 41.7,
+      "pe": 9.8
     },
     {
       "ticker": "ZBRA",
@@ -2777,9 +2921,25 @@
       "cons": 9,
       "tim": 2,
       "verdict": "매수",
-      "price": 323.18,
-      "upside": 26.3,
-      "pe": 26.1
+      "price": 328.8,
+      "upside": 24.1,
+      "pe": 26.6
+    },
+    {
+      "ticker": "ALGN",
+      "name": "Align Technology",
+      "score": 65,
+      "fin": 24,
+      "val": 6,
+      "grw": 12,
+      "moat": 9,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 144.48,
+      "upside": 27.9,
+      "pe": 21.1
     },
     {
       "ticker": "MO",
@@ -2793,25 +2953,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "매수",
-      "price": 75.76,
-      "upside": -1.8,
-      "pe": 15.6
-    },
-    {
-      "ticker": "AME",
-      "name": "Ametek",
-      "score": 65,
-      "fin": 18,
-      "val": 3,
-      "grw": 18,
-      "moat": 7,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 236.65,
-      "upside": 20.4,
-      "pe": 33.4
+      "price": 76.39,
+      "upside": -2.6,
+      "pe": 15.8
     },
     {
       "ticker": "COST",
@@ -2825,9 +2969,9 @@
       "cons": 9,
       "tim": 2,
       "verdict": "매수",
-      "price": 1019.7,
-      "upside": 9.6,
-      "pe": 46.5
+      "price": 1041.02,
+      "upside": 7.3,
+      "pe": 47.5
     },
     {
       "ticker": "DXCM",
@@ -2841,9 +2985,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "매수",
-      "price": 79.5,
-      "upside": 22.4,
-      "pe": 31.3
+      "price": 79.15,
+      "upside": 23.0,
+      "pe": 31.2
     },
     {
       "ticker": "DOV",
@@ -2857,9 +3001,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 195.98,
-      "upside": 19.2,
-      "pe": 22.9
+      "price": 198.11,
+      "upside": 17.9,
+      "pe": 23.1
     },
     {
       "ticker": "EXE",
@@ -2873,9 +3017,25 @@
       "cons": 5,
       "tim": 0,
       "verdict": "매수",
-      "price": 81.32,
-      "upside": 43.8,
-      "pe": 7.0
+      "price": 83.0,
+      "upside": 40.9,
+      "pe": 7.2
+    },
+    {
+      "ticker": "LHX",
+      "name": "L3Harris",
+      "score": 65,
+      "fin": 17,
+      "val": 6,
+      "grw": 14,
+      "moat": 7,
+      "inf": 10,
+      "cons": 9,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 264.01,
+      "upside": 22.9,
+      "pe": 24.6
     },
     {
       "ticker": "LYV",
@@ -2889,9 +3049,25 @@
       "cons": 8,
       "tim": 5,
       "verdict": "매수",
-      "price": 188.12,
-      "upside": 8.6,
+      "price": 190.57,
+      "upside": 7.2,
       "pe": null
+    },
+    {
+      "ticker": "MCK",
+      "name": "McKesson",
+      "score": 65,
+      "fin": 15,
+      "val": 6,
+      "grw": 14,
+      "moat": 7,
+      "inf": 10,
+      "cons": 8,
+      "tim": 5,
+      "verdict": "매수",
+      "price": 1058.97,
+      "upside": 10.9,
+      "pe": 27.3
     },
     {
       "ticker": "MCHP",
@@ -2905,9 +3081,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "매수",
-      "price": 63.6,
-      "upside": 33.5,
-      "pe": 47.8
+      "price": 64.51,
+      "upside": 31.6,
+      "pe": 48.5
     },
     {
       "ticker": "MSCI",
@@ -2921,9 +3097,25 @@
       "cons": 8,
       "tim": 5,
       "verdict": "매수",
-      "price": 630.51,
-      "upside": 11.5,
-      "pe": 33.1
+      "price": 635.79,
+      "upside": 10.6,
+      "pe": 33.3
+    },
+    {
+      "ticker": "NDSN",
+      "name": "Nordson Corporation",
+      "score": 65,
+      "fin": 20,
+      "val": 0,
+      "grw": 16,
+      "moat": 11,
+      "inf": 7,
+      "cons": 9,
+      "tim": 2,
+      "verdict": "매수",
+      "price": 324.57,
+      "upside": 9.6,
+      "pe": 31.1
     },
     {
       "ticker": "OKE",
@@ -2937,57 +3129,41 @@
       "cons": 7,
       "tim": 0,
       "verdict": "매수",
-      "price": 88.55,
-      "upside": 15.6,
-      "pe": 13.5
+      "price": 89.74,
+      "upside": 14.1,
+      "pe": 13.7
     },
     {
-      "ticker": "TMUS",
-      "name": "T-Mobile US",
+      "ticker": "STT",
+      "name": "State Street Corporation",
       "score": 65,
-      "fin": 9,
-      "val": 14,
-      "grw": 14,
-      "moat": 11,
+      "fin": 14,
+      "val": 12,
+      "grw": 16,
+      "moat": 7,
       "inf": 7,
-      "cons": 10,
+      "cons": 9,
       "tim": 0,
       "verdict": "매수",
-      "price": 156.48,
-      "upside": 42.4,
-      "pe": 15.1
+      "price": 154.68,
+      "upside": 23.0,
+      "pe": 12.6
     },
     {
-      "ticker": "ULTA",
-      "name": "Ulta Beauty",
+      "ticker": "TJX",
+      "name": "TJX Companies",
       "score": 65,
       "fin": 15,
       "val": 6,
-      "grw": 14,
+      "grw": 11,
       "moat": 13,
-      "inf": 7,
+      "inf": 10,
       "cons": 8,
       "tim": 2,
       "verdict": "매수",
-      "price": 620.21,
-      "upside": 12.3,
-      "pe": 22.0
-    },
-    {
-      "ticker": "NVO",
-      "name": "Novo Nordisk",
-      "score": 65,
-      "fin": 22,
-      "val": 11,
-      "grw": 7,
-      "moat": 15,
-      "inf": 8,
-      "cons": 0,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 40.21,
-      "upside": 11.3,
-      "pe": 10.2
+      "price": 140.01,
+      "upside": 18.0,
+      "pe": 25.4
     },
     {
       "ticker": "ALB",
@@ -3001,9 +3177,9 @@
       "cons": 6,
       "tim": 0,
       "verdict": "관망",
-      "price": 82.16,
-      "upside": 55.8,
-      "pe": 21.0
+      "price": 81.28,
+      "upside": 57.5,
+      "pe": 20.7
     },
     {
       "ticker": "AMGN",
@@ -3017,25 +3193,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 471.95,
-      "upside": -5.7,
-      "pe": 27.4
-    },
-    {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "score": 64,
-      "fin": 17,
-      "val": 1,
-      "grw": 20,
-      "moat": 4,
-      "inf": 10,
-      "cons": 7,
-      "tim": 5,
-      "verdict": "관망",
-      "price": 275.3,
-      "upside": 10.8,
-      "pe": 42.0
+      "price": 475.54,
+      "upside": -6.3,
+      "pe": 27.6
     },
     {
       "ticker": "BE",
@@ -3049,9 +3209,9 @@
       "cons": 6,
       "tim": 2,
       "verdict": "관망",
-      "price": 212.21,
-      "upside": 31.3,
-      "pe": 128.6
+      "price": 212.87,
+      "upside": 30.9,
+      "pe": 129.0
     },
     {
       "ticker": "CDW",
@@ -3065,25 +3225,9 @@
       "cons": 8,
       "tim": 5,
       "verdict": "관망",
-      "price": 180.3,
-      "upside": 3.8,
-      "pe": 21.0
-    },
-    {
-      "ticker": "CLX",
-      "name": "Clorox",
-      "score": 64,
-      "fin": 7,
-      "val": 4,
-      "grw": 20,
-      "moat": 13,
-      "inf": 10,
-      "cons": 5,
-      "tim": 5,
-      "verdict": "관망",
-      "price": 108.75,
-      "upside": -2.6,
-      "pe": 19.6
+      "price": 186.1,
+      "upside": 0.6,
+      "pe": 21.7
     },
     {
       "ticker": "CRWD",
@@ -3097,25 +3241,25 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 241.1,
-      "upside": 6.2,
-      "pe": 2009.2
+      "price": 255.14,
+      "upside": 0.2,
+      "pe": 2126.2
     },
     {
-      "ticker": "HII",
-      "name": "Huntington Ingalls Industries",
+      "ticker": "FTV",
+      "name": "Fortive",
       "score": 64,
-      "fin": 15,
-      "val": 7,
-      "grw": 16,
-      "moat": 7,
+      "fin": 17,
+      "val": 4,
+      "grw": 14,
+      "moat": 9,
       "inf": 10,
-      "cons": 7,
-      "tim": 2,
+      "cons": 5,
+      "tim": 5,
       "verdict": "관망",
-      "price": 297.17,
-      "upside": 20.4,
-      "pe": 16.0
+      "price": 64.46,
+      "upside": 5.4,
+      "pe": 30.5
     },
     {
       "ticker": "TDG",
@@ -3129,9 +3273,41 @@
       "cons": 4,
       "tim": 4,
       "verdict": "관망",
-      "price": 1251.89,
-      "upside": 16.7,
-      "pe": 35.3
+      "price": 1268.5,
+      "upside": 15.2,
+      "pe": 35.7
+    },
+    {
+      "ticker": "WM",
+      "name": "Waste Management",
+      "score": 64,
+      "fin": 11,
+      "val": 1,
+      "grw": 14,
+      "moat": 13,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 236.37,
+      "upside": 10.8,
+      "pe": 31.0
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm",
+      "score": 64,
+      "fin": 24,
+      "val": 4,
+      "grw": 13,
+      "moat": 9,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 195.25,
+      "upside": 37.1,
+      "pe": 224.4
     },
     {
       "ticker": "AMZN",
@@ -3145,9 +3321,25 @@
       "cons": 5,
       "tim": 5,
       "verdict": "관망",
-      "price": 259.43,
-      "upside": 26.1,
-      "pe": 21.0
+      "price": 264.38,
+      "upside": 23.8,
+      "pe": 21.4
+    },
+    {
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "score": 63,
+      "fin": 17,
+      "val": 0,
+      "grw": 20,
+      "moat": 4,
+      "inf": 10,
+      "cons": 7,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 280.49,
+      "upside": 8.5,
+      "pe": 42.8
     },
     {
       "ticker": "BNY",
@@ -3161,9 +3353,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "관망",
-      "price": 139.32,
-      "upside": 17.8,
-      "pe": 15.4
+      "price": 140.61,
+      "upside": 16.7,
+      "pe": 15.6
     },
     {
       "ticker": "COF",
@@ -3177,8 +3369,8 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 169.27,
-      "upside": 48.1,
+      "price": 170.95,
+      "upside": 46.6,
       "pe": 10.5
     },
     {
@@ -3193,9 +3385,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "관망",
-      "price": 234.16,
-      "upside": 12.3,
-      "pe": 38.8
+      "price": 233.17,
+      "upside": 12.8,
+      "pe": 38.6
     },
     {
       "ticker": "DG",
@@ -3209,9 +3401,41 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 140.44,
-      "upside": 4.6,
-      "pe": 17.6
+      "price": 141.21,
+      "upside": 4.0,
+      "pe": 17.7
+    },
+    {
+      "ticker": "ECHO",
+      "name": "EchoStar",
+      "score": 63,
+      "fin": 15,
+      "val": 15,
+      "grw": 3,
+      "moat": 13,
+      "inf": 8,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 102.04,
+      "upside": 40.4,
+      "pe": 3.7
+    },
+    {
+      "ticker": "IT",
+      "name": "Gartner",
+      "score": 63,
+      "fin": 17,
+      "val": 10,
+      "grw": 7,
+      "moat": 15,
+      "inf": 7,
+      "cons": 5,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 174.4,
+      "upside": 13.5,
+      "pe": 12.5
     },
     {
       "ticker": "GS",
@@ -3225,25 +3449,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 814.51,
-      "upside": 24.5,
-      "pe": 11.7
-    },
-    {
-      "ticker": "INCY",
-      "name": "Incyte",
-      "score": 63,
-      "fin": 25,
-      "val": 3,
-      "grw": 12,
-      "moat": 6,
-      "inf": 8,
-      "cons": 4,
-      "tim": 5,
-      "verdict": "관망",
-      "price": 118.36,
-      "upside": 14.0,
-      "pe": 60.4
+      "price": 822.92,
+      "upside": 23.2,
+      "pe": 11.8
     },
     {
       "ticker": "MDT",
@@ -3257,8 +3465,8 @@
       "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 93.39,
-      "upside": 15.7,
+      "price": 93.21,
+      "upside": 15.9,
       "pe": 22.9
     },
     {
@@ -3273,9 +3481,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "관망",
-      "price": 103.26,
-      "upside": 22.0,
-      "pe": 19.7
+      "price": 103.61,
+      "upside": 21.5,
+      "pe": 19.8
     },
     {
       "ticker": "DGX",
@@ -3289,25 +3497,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "관망",
-      "price": 271.33,
-      "upside": -1.1,
-      "pe": 27.0
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Group",
-      "score": 63,
-      "fin": 7,
-      "val": 10,
-      "grw": 14,
-      "moat": 15,
-      "inf": 7,
-      "cons": 8,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 307.08,
-      "upside": 16.7,
-      "pe": 18.6
+      "price": 271.81,
+      "upside": -1.3,
+      "pe": 27.1
     },
     {
       "ticker": "SOFI",
@@ -3321,9 +3513,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 12.61,
-      "upside": 62.3,
-      "pe": 22.9
+      "price": 13.13,
+      "upside": 55.9,
+      "pe": 23.9
     },
     {
       "ticker": "BRK-B",
@@ -3337,9 +3529,9 @@
       "cons": 0,
       "tim": 5,
       "verdict": "관망",
-      "price": 566.62,
-      "upside": -0.3,
-      "pe": 15.9
+      "price": 576.17,
+      "upside": -2.0,
+      "pe": 16.1
     },
     {
       "ticker": "CAH",
@@ -3353,9 +3545,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "관망",
-      "price": 264.35,
-      "upside": 13.9,
-      "pe": 34.2
+      "price": 268.2,
+      "upside": 12.3,
+      "pe": 34.7
     },
     {
       "ticker": "CHD",
@@ -3369,41 +3561,41 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 109.64,
-      "upside": 2.8,
-      "pe": 33.6
+      "price": 110.41,
+      "upside": 2.0,
+      "pe": 33.9
     },
     {
-      "ticker": "KO",
-      "name": "Coca-Cola Company (The)",
+      "ticker": "FDS",
+      "name": "FactSet",
       "score": 62,
       "fin": 18,
-      "val": 1,
-      "grw": 11,
-      "moat": 15,
+      "val": 3,
+      "grw": 14,
+      "moat": 13,
       "inf": 7,
-      "cons": 8,
+      "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 92.79,
-      "upside": 8.6,
-      "pe": 27.2
+      "price": 303.49,
+      "upside": 4.5,
+      "pe": 20.8
     },
     {
-      "ticker": "ILMN",
-      "name": "Illumina, Inc.",
+      "ticker": "HII",
+      "name": "Huntington Ingalls Industries",
       "score": 62,
-      "fin": 19,
-      "val": 0,
-      "grw": 12,
-      "moat": 15,
-      "inf": 7,
+      "fin": 15,
+      "val": 5,
+      "grw": 16,
+      "moat": 7,
+      "inf": 10,
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 231.32,
-      "upside": 6.9,
-      "pe": 39.8
+      "price": 308.5,
+      "upside": 15.9,
+      "pe": 16.6
     },
     {
       "ticker": "JBHT",
@@ -3417,9 +3609,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 219.34,
-      "upside": 26.4,
-      "pe": 30.9
+      "price": 220.74,
+      "upside": 25.6,
+      "pe": 31.1
     },
     {
       "ticker": "JPM",
@@ -3433,9 +3625,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 300.9,
-      "upside": 23.6,
-      "pe": 12.6
+      "price": 304.23,
+      "upside": 22.2,
+      "pe": 12.8
     },
     {
       "ticker": "KEY",
@@ -3449,25 +3641,25 @@
       "cons": 9,
       "tim": 0,
       "verdict": "관망",
-      "price": 17.8,
-      "upside": 39.3,
+      "price": 17.91,
+      "upside": 37.9,
       "pe": 9.8
     },
     {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
+      "ticker": "MCO",
+      "name": "Moody's Corporation",
       "score": 62,
-      "fin": 11,
-      "val": 4,
-      "grw": 16,
-      "moat": 13,
+      "fin": 14,
+      "val": 2,
+      "grw": 12,
+      "moat": 15,
       "inf": 7,
-      "cons": 9,
+      "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 582.65,
-      "upside": 13.3,
-      "pe": 20.7
+      "price": 471.27,
+      "upside": 18.2,
+      "pe": 28.4
     },
     {
       "ticker": "NTRS",
@@ -3481,25 +3673,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 154.21,
-      "upside": 17.1,
-      "pe": 12.1
-    },
-    {
-      "ticker": "PH",
-      "name": "Parker Hannifin",
-      "score": 62,
-      "fin": 15,
-      "val": 3,
-      "grw": 18,
-      "moat": 11,
-      "inf": 7,
-      "cons": 8,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 928.69,
-      "upside": 22.7,
-      "pe": 31.9
+      "price": 155.26,
+      "upside": 16.3,
+      "pe": 12.2
     },
     {
       "ticker": "PAYX",
@@ -3513,9 +3689,25 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 107.84,
-      "upside": 8.9,
-      "pe": 21.4
+      "price": 109.81,
+      "upside": 6.9,
+      "pe": 21.8
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "score": 62,
+      "fin": 21,
+      "val": 9,
+      "grw": 3,
+      "moat": 15,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 168.85,
+      "upside": 9.8,
+      "pe": 13.3
     },
     {
       "ticker": "RF",
@@ -3529,9 +3721,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 23.92,
-      "upside": 29.8,
-      "pe": 9.4
+      "price": 24.13,
+      "upside": 28.7,
+      "pe": 9.5
     },
     {
       "ticker": "TXT",
@@ -3545,9 +3737,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 77.91,
-      "upside": 28.4,
-      "pe": 14.0
+      "price": 78.66,
+      "upside": 27.2,
+      "pe": 14.1
     },
     {
       "ticker": "WAB",
@@ -3561,8 +3753,8 @@
       "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 282.92,
-      "upside": 17.3,
+      "price": 282.62,
+      "upside": 17.4,
       "pe": 35.1
     },
     {
@@ -3577,9 +3769,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "관망",
-      "price": 254.45,
-      "upside": 5.9,
-      "pe": 107.8
+      "price": 253.47,
+      "upside": 6.3,
+      "pe": 107.4
     },
     {
       "ticker": "BABA",
@@ -3593,7 +3785,7 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 83.58,
+      "price": 83.64,
       "upside": 85.4,
       "pe": 12.4
     },
@@ -3609,9 +3801,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 181.65,
-      "upside": 6.7,
-      "pe": 27.1
+      "price": 185.43,
+      "upside": 4.5,
+      "pe": 27.7
     },
     {
       "ticker": "ABBV",
@@ -3625,25 +3817,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 284.88,
-      "upside": 12.4,
-      "pe": 48.9
-    },
-    {
-      "ticker": "ALL",
-      "name": "Allstate",
-      "score": 61,
-      "fin": 23,
-      "val": 11,
-      "grw": 5,
-      "moat": 13,
-      "inf": 5,
-      "cons": 2,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 251.97,
-      "upside": 10.8,
-      "pe": 5.7
+      "price": 285.17,
+      "upside": 11.7,
+      "pe": 49.0
     },
     {
       "ticker": "COR",
@@ -3657,25 +3833,25 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 349.36,
-      "upside": 12.2,
-      "pe": 19.5
+      "price": 351.93,
+      "upside": 11.4,
+      "pe": 19.6
     },
     {
-      "ticker": "CFG",
-      "name": "Citizens Financial Group",
+      "ticker": "KO",
+      "name": "Coca-Cola Company (The)",
       "score": 61,
-      "fin": 14,
-      "val": 10,
-      "grw": 16,
-      "moat": 4,
+      "fin": 18,
+      "val": 1,
+      "grw": 11,
+      "moat": 15,
       "inf": 7,
-      "cons": 10,
-      "tim": 0,
+      "cons": 7,
+      "tim": 2,
       "verdict": "관망",
-      "price": 54.52,
-      "upside": 40.9,
-      "pe": 11.0
+      "price": 93.38,
+      "upside": 7.9,
+      "pe": 27.4
     },
     {
       "ticker": "COHR",
@@ -3689,25 +3865,25 @@
       "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 287.37,
-      "upside": 28.4,
-      "pe": 59.5
+      "price": 293.34,
+      "upside": 25.8,
+      "pe": 60.7
     },
     {
       "ticker": "CSX",
       "name": "CSX Corporation",
       "score": 61,
       "fin": 14,
-      "val": 4,
+      "val": 2,
       "grw": 16,
       "moat": 11,
       "inf": 7,
       "cons": 9,
-      "tim": 0,
+      "tim": 2,
       "verdict": "관망",
-      "price": 47.2,
-      "upside": 13.4,
-      "pe": 24.6
+      "price": 48.13,
+      "upside": 11.0,
+      "pe": 25.1
     },
     {
       "ticker": "DVA",
@@ -3721,9 +3897,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 162.87,
-      "upside": 36.5,
-      "pe": 12.3
+      "price": 161.34,
+      "upside": 37.8,
+      "pe": 12.2
     },
     {
       "ticker": "DLR",
@@ -3737,25 +3913,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 172.14,
-      "upside": 29.2,
-      "pe": 72.6
-    },
-    {
-      "ticker": "EMR",
-      "name": "Emerson Electric",
-      "score": 61,
-      "fin": 19,
-      "val": 1,
-      "grw": 14,
-      "moat": 9,
-      "inf": 7,
-      "cons": 9,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 159.3,
-      "upside": 14.2,
-      "pe": 33.3
+      "price": 172.85,
+      "upside": 28.7,
+      "pe": 72.9
     },
     {
       "ticker": "EFX",
@@ -3769,9 +3929,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 166.37,
-      "upside": 24.2,
-      "pe": 26.9
+      "price": 167.61,
+      "upside": 23.3,
+      "pe": 27.1
     },
     {
       "ticker": "EQIX",
@@ -3785,41 +3945,9 @@
       "cons": 10,
       "tim": 4,
       "verdict": "관망",
-      "price": 1049.55,
-      "upside": 17.2,
-      "pe": 63.0
-    },
-    {
-      "ticker": "IT",
-      "name": "Gartner",
-      "score": 61,
-      "fin": 17,
-      "val": 10,
-      "grw": 7,
-      "moat": 15,
-      "inf": 7,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 169.22,
-      "upside": 17.0,
-      "pe": 12.1
-    },
-    {
-      "ticker": "GEHC",
-      "name": "GE HealthCare",
-      "score": 61,
-      "fin": 13,
-      "val": 5,
-      "grw": 14,
-      "moat": 11,
-      "inf": 7,
-      "cons": 9,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 76.73,
-      "upside": 16.6,
-      "pe": 16.2
+      "price": 1054.31,
+      "upside": 16.7,
+      "pe": 63.3
     },
     {
       "ticker": "HUBB",
@@ -3833,9 +3961,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 428.01,
-      "upside": 22.7,
-      "pe": 25.1
+      "price": 435.4,
+      "upside": 20.6,
+      "pe": 25.5
     },
     {
       "ticker": "INVH",
@@ -3849,25 +3977,9 @@
       "cons": 9,
       "tim": 2,
       "verdict": "관망",
-      "price": 27.13,
-      "upside": 19.3,
+      "price": 27.08,
+      "upside": 19.5,
       "pe": 23.8
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "score": 61,
-      "fin": 13,
-      "val": 3,
-      "grw": 14,
-      "moat": 11,
-      "inf": 10,
-      "cons": 5,
-      "tim": 5,
-      "verdict": "관망",
-      "price": 205.65,
-      "upside": 4.6,
-      "pe": 24.9
     },
     {
       "ticker": "MAS",
@@ -3881,9 +3993,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 77.1,
-      "upside": 7.7,
-      "pe": 16.8
+      "price": 77.47,
+      "upside": 7.1,
+      "pe": 16.9
     },
     {
       "ticker": "NWSA",
@@ -3897,8 +4009,8 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 25.79,
-      "upside": 41.0,
+      "price": 25.81,
+      "upside": 40.9,
       "pe": 23.0
     },
     {
@@ -3913,25 +4025,25 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 546.71,
-      "upside": 15.7,
-      "pe": 17.3
+      "price": 560.67,
+      "upside": 12.9,
+      "pe": 17.7
     },
     {
-      "ticker": "UAL",
-      "name": "United Airlines Holdings",
+      "ticker": "PEP",
+      "name": "PepsiCo",
       "score": 61,
-      "fin": 6,
-      "val": 14,
-      "grw": 15,
-      "moat": 11,
-      "inf": 7,
-      "cons": 8,
-      "tim": 0,
+      "fin": 11,
+      "val": 4,
+      "grw": 14,
+      "moat": 15,
+      "inf": 10,
+      "cons": 5,
+      "tim": 2,
       "verdict": "관망",
-      "price": 105.2,
-      "upside": 43.9,
-      "pe": 9.6
+      "price": 139.37,
+      "upside": 1.3,
+      "pe": 17.5
     },
     {
       "ticker": "WTW",
@@ -3945,9 +4057,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "관망",
-      "price": 342.2,
-      "upside": 12.5,
-      "pe": 21.0
+      "price": 345.12,
+      "upside": 11.5,
+      "pe": 21.2
     },
     {
       "ticker": "ZS",
@@ -3961,25 +4073,25 @@
       "cons": 6,
       "tim": 5,
       "verdict": "관망",
-      "price": 268.91,
-      "upside": -3.7,
+      "price": 284.45,
+      "upside": -8.9,
       "pe": null
     },
     {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
+      "ticker": "ALL",
+      "name": "Allstate",
       "score": 60,
-      "fin": 17,
-      "val": 1,
-      "grw": 14,
-      "moat": 4,
-      "inf": 10,
-      "cons": 9,
-      "tim": 5,
+      "fin": 23,
+      "val": 10,
+      "grw": 5,
+      "moat": 13,
+      "inf": 5,
+      "cons": 2,
+      "tim": 2,
       "verdict": "관망",
-      "price": 207.3,
-      "upside": 10.0,
-      "pe": 41.0
+      "price": 256.24,
+      "upside": 9.0,
+      "pe": 5.8
     },
     {
       "ticker": "CBRE",
@@ -3993,9 +4105,25 @@
       "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 134.5,
-      "upside": 27.0,
+      "price": 134.67,
+      "upside": 26.8,
       "pe": 28.8
+    },
+    {
+      "ticker": "CFG",
+      "name": "Citizens Financial Group",
+      "score": 60,
+      "fin": 14,
+      "val": 9,
+      "grw": 16,
+      "moat": 4,
+      "inf": 7,
+      "cons": 10,
+      "tim": 0,
+      "verdict": "관망",
+      "price": 54.71,
+      "upside": 39.3,
+      "pe": 11.1
     },
     {
       "ticker": "ETN",
@@ -4009,25 +4137,25 @@
       "cons": 8,
       "tim": 0,
       "verdict": "관망",
-      "price": 331.68,
-      "upside": 33.0,
-      "pe": 33.1
+      "price": 335.34,
+      "upside": 31.5,
+      "pe": 33.5
     },
     {
-      "ticker": "ECHO",
-      "name": "EchoStar",
+      "ticker": "GM",
+      "name": "General Motors",
       "score": 60,
-      "fin": 15,
-      "val": 15,
-      "grw": 3,
-      "moat": 13,
-      "inf": 8,
-      "cons": 4,
-      "tim": 2,
+      "fin": 7,
+      "val": 12,
+      "grw": 12,
+      "moat": 4,
+      "inf": 10,
+      "cons": 10,
+      "tim": 5,
       "verdict": "관망",
-      "price": 99.9,
-      "upside": 43.4,
-      "pe": 3.6
+      "price": 85.1,
+      "upside": 21.4,
+      "pe": 18.6
     },
     {
       "ticker": "HSY",
@@ -4041,8 +4169,8 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 168.82,
-      "upside": 7.2,
+      "price": 168.76,
+      "upside": 7.3,
       "pe": 19.1
     },
     {
@@ -4057,57 +4185,25 @@
       "cons": 9,
       "tim": 2,
       "verdict": "관망",
-      "price": 350.51,
+      "price": 350.59,
       "upside": 7.4,
       "pe": 47.3
     },
     {
-      "ticker": "KMI",
-      "name": "Kinder Morgan",
+      "ticker": "KIM",
+      "name": "Kimco Realty",
       "score": 60,
       "fin": 14,
-      "val": 9,
-      "grw": 14,
-      "moat": 7,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 31.79,
-      "upside": 17.7,
-      "pe": 19.6
-    },
-    {
-      "ticker": "LHX",
-      "name": "L3Harris",
-      "score": 60,
-      "fin": 17,
       "val": 6,
-      "grw": 14,
-      "moat": 7,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 257.97,
-      "upside": 25.8,
-      "pe": 24.0
-    },
-    {
-      "ticker": "MCO",
-      "name": "Moody's Corporation",
-      "score": 60,
-      "fin": 14,
-      "val": 2,
       "grw": 12,
-      "moat": 15,
-      "inf": 7,
-      "cons": 10,
-      "tim": 0,
+      "moat": 6,
+      "inf": 10,
+      "cons": 7,
+      "tim": 5,
       "verdict": "관망",
-      "price": 465.82,
-      "upside": 19.6,
-      "pe": 28.0
+      "price": 24.69,
+      "upside": 11.3,
+      "pe": 23.1
     },
     {
       "ticker": "PKG",
@@ -4121,9 +4217,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "관망",
-      "price": 230.88,
-      "upside": 20.3,
-      "pe": 28.5
+      "price": 228.61,
+      "upside": 21.5,
+      "pe": 28.2
     },
     {
       "ticker": "RKT",
@@ -4137,41 +4233,41 @@
       "cons": 6,
       "tim": 4,
       "verdict": "관망",
-      "price": 15.19,
-      "upside": 4.4,
+      "price": 15.59,
+      "upside": 1.7,
       "pe": null
-    },
-    {
-      "ticker": "TJX",
-      "name": "TJX Companies",
-      "score": 60,
-      "fin": 15,
-      "val": 6,
-      "grw": 11,
-      "moat": 13,
-      "inf": 7,
-      "cons": 8,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 138.8,
-      "upside": 19.0,
-      "pe": 25.2
     },
     {
       "ticker": "WFC",
       "name": "Wells Fargo",
       "score": 60,
       "fin": 14,
-      "val": 13,
+      "val": 12,
       "grw": 12,
       "moat": 7,
       "inf": 7,
-      "cons": 7,
+      "cons": 8,
       "tim": 0,
       "verdict": "관망",
-      "price": 76.95,
-      "upside": 25.8,
-      "pe": 10.8
+      "price": 78.4,
+      "upside": 23.5,
+      "pe": 11.0
+    },
+    {
+      "ticker": "NVO",
+      "name": "Novo Nordisk",
+      "score": 60,
+      "fin": 22,
+      "val": 11,
+      "grw": 7,
+      "moat": 15,
+      "inf": 5,
+      "cons": 0,
+      "tim": 0,
+      "verdict": "관망",
+      "price": 38.49,
+      "upside": 15.9,
+      "pe": 9.7
     },
     {
       "ticker": "AZO",
@@ -4185,9 +4281,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 2962.94,
-      "upside": 22.6,
-      "pe": 18.6
+      "price": 2929.2,
+      "upside": 24.0,
+      "pe": 18.4
+    },
+    {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "score": 59,
+      "fin": 17,
+      "val": 0,
+      "grw": 14,
+      "moat": 4,
+      "inf": 10,
+      "cons": 9,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 207.93,
+      "upside": 9.7,
+      "pe": 41.1
     },
     {
       "ticker": "BBY",
@@ -4201,9 +4313,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 93.44,
-      "upside": 7.2,
-      "pe": 13.3
+      "price": 95.92,
+      "upside": 4.5,
+      "pe": 13.7
     },
     {
       "ticker": "CPRT",
@@ -4217,9 +4329,9 @@
       "cons": 4,
       "tim": 4,
       "verdict": "관망",
-      "price": 32.57,
-      "upside": 18.1,
-      "pe": 21.9
+      "price": 32.31,
+      "upside": 19.0,
+      "pe": 21.7
     },
     {
       "ticker": "DD",
@@ -4233,9 +4345,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 152.11,
-      "upside": 15.2,
-      "pe": 53.9
+      "price": 154.17,
+      "upside": 13.6,
+      "pe": 54.7
     },
     {
       "ticker": "ELV",
@@ -4249,9 +4361,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 366.95,
-      "upside": 31.5,
-      "pe": 15.6
+      "price": 370.79,
+      "upside": 30.1,
+      "pe": 15.7
     },
     {
       "ticker": "FFIV",
@@ -4265,9 +4377,9 @@
       "cons": 0,
       "tim": 5,
       "verdict": "관망",
-      "price": 441.85,
-      "upside": -0.5,
-      "pe": 35.3
+      "price": 453.9,
+      "upside": -3.1,
+      "pe": 36.3
     },
     {
       "ticker": "GL",
@@ -4281,25 +4393,9 @@
       "cons": 4,
       "tim": 0,
       "verdict": "관망",
-      "price": 139.28,
-      "upside": 32.7,
+      "price": 138.4,
+      "upside": 33.5,
       "pe": 9.3
-    },
-    {
-      "ticker": "HBAN",
-      "name": "Huntington Bancshares",
-      "score": 59,
-      "fin": 14,
-      "val": 12,
-      "grw": 13,
-      "moat": 4,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 13.07,
-      "upside": 40.3,
-      "pe": 10.7
     },
     {
       "ticker": "IEX",
@@ -4313,9 +4409,25 @@
       "cons": 9,
       "tim": 2,
       "verdict": "관망",
-      "price": 227.03,
-      "upside": 15.3,
-      "pe": 31.5
+      "price": 231.04,
+      "upside": 13.3,
+      "pe": 32.1
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "score": 59,
+      "fin": 13,
+      "val": 1,
+      "grw": 14,
+      "moat": 11,
+      "inf": 10,
+      "cons": 5,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 207.49,
+      "upside": 3.6,
+      "pe": 25.1
     },
     {
       "ticker": "MCD",
@@ -4329,25 +4441,9 @@
       "cons": 7,
       "tim": 4,
       "verdict": "관망",
-      "price": 279.68,
-      "upside": 6.8,
-      "pe": 22.1
-    },
-    {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "score": 59,
-      "fin": 15,
-      "val": 6,
-      "grw": 14,
-      "moat": 7,
-      "inf": 7,
-      "cons": 8,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 1030.89,
-      "upside": 13.9,
-      "pe": 26.6
+      "price": 282.6,
+      "upside": 5.7,
+      "pe": 22.4
     },
     {
       "ticker": "PG",
@@ -4361,9 +4457,9 @@
       "cons": 4,
       "tim": 5,
       "verdict": "관망",
-      "price": 171.9,
-      "upside": 5.1,
-      "pe": 25.9
+      "price": 174.28,
+      "upside": 3.7,
+      "pe": 26.2
     },
     {
       "ticker": "LUV",
@@ -4377,9 +4473,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 41.12,
-      "upside": 23.3,
-      "pe": 21.3
+      "price": 42.18,
+      "upside": 20.2,
+      "pe": 21.9
     },
     {
       "ticker": "USB",
@@ -4393,9 +4489,9 @@
       "cons": 8,
       "tim": 0,
       "verdict": "관망",
-      "price": 51.83,
-      "upside": 32.2,
-      "pe": 10.1
+      "price": 52.4,
+      "upside": 30.2,
+      "pe": 10.2
     },
     {
       "ticker": "UDR",
@@ -4409,8 +4505,8 @@
       "cons": 7,
       "tim": 4,
       "verdict": "관망",
-      "price": 37.2,
-      "upside": 8.2,
+      "price": 37.07,
+      "upside": 8.6,
       "pe": 17.5
     },
     {
@@ -4425,41 +4521,9 @@
       "cons": 8,
       "tim": 2,
       "verdict": "관망",
-      "price": 70.37,
-      "upside": 24.1,
-      "pe": 27.7
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm",
-      "score": 59,
-      "fin": 24,
-      "val": 4,
-      "grw": 13,
-      "moat": 9,
-      "inf": 5,
-      "cons": 4,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 192.6,
-      "upside": 39.0,
-      "pe": 221.4
-    },
-    {
-      "ticker": "IONQ",
-      "name": "IonQ",
-      "score": 59,
-      "fin": 11,
-      "val": 11,
-      "grw": 16,
-      "moat": 4,
-      "inf": 8,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 33.05,
-      "upside": 61.7,
-      "pe": 19.1
+      "price": 72.11,
+      "upside": 21.1,
+      "pe": 28.4
     },
     {
       "ticker": "AON",
@@ -4473,9 +4537,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 316.49,
-      "upside": 16.2,
-      "pe": 17.3
+      "price": 320.01,
+      "upside": 14.9,
+      "pe": 17.5
     },
     {
       "ticker": "CPT",
@@ -4489,8 +4553,8 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 97.54,
-      "upside": 11.2,
+      "price": 96.89,
+      "upside": 11.9,
       "pe": 9.1
     },
     {
@@ -4505,41 +4569,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 108.27,
-      "upside": 36.4,
-      "pe": 10.6
-    },
-    {
-      "ticker": "EQT",
-      "name": "EQT Corporation",
-      "score": 58,
-      "fin": 24,
-      "val": 15,
-      "grw": 0,
-      "moat": 9,
-      "inf": 5,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 45.74,
-      "upside": 43.3,
+      "price": 110.44,
+      "upside": 33.7,
       "pe": 10.8
     },
     {
-      "ticker": "FTV",
-      "name": "Fortive",
+      "ticker": "HBAN",
+      "name": "Huntington Bancshares",
       "score": 58,
-      "fin": 17,
-      "val": 4,
-      "grw": 14,
-      "moat": 9,
+      "fin": 14,
+      "val": 11,
+      "grw": 13,
+      "moat": 4,
       "inf": 7,
-      "cons": 5,
-      "tim": 2,
+      "cons": 9,
+      "tim": 0,
       "verdict": "관망",
-      "price": 63.63,
-      "upside": 6.8,
-      "pe": 30.2
+      "price": 13.23,
+      "upside": 38.2,
+      "pe": 10.8
     },
     {
       "ticker": "IRM",
@@ -4553,25 +4601,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 111.31,
-      "upside": 23.8,
-      "pe": 72.8
-    },
-    {
-      "ticker": "J",
-      "name": "Jacobs Solutions",
-      "score": 58,
-      "fin": 13,
-      "val": 3,
-      "grw": 20,
-      "moat": 4,
-      "inf": 7,
-      "cons": 9,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 144.41,
-      "upside": 20.1,
-      "pe": 42.9
+      "price": 112.06,
+      "upside": 23.0,
+      "pe": 73.2
     },
     {
       "ticker": "MAR",
@@ -4585,9 +4617,25 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 398.22,
-      "upside": 6.9,
-      "pe": 40.7
+      "price": 402.97,
+      "upside": 5.7,
+      "pe": 41.2
+    },
+    {
+      "ticker": "MET",
+      "name": "MetLife",
+      "score": 58,
+      "fin": 4,
+      "val": 8,
+      "grw": 18,
+      "moat": 9,
+      "inf": 7,
+      "cons": 10,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 89.32,
+      "upside": 23.9,
+      "pe": 11.5
     },
     {
       "ticker": "MDLZ",
@@ -4601,9 +4649,9 @@
       "cons": 10,
       "tim": 2,
       "verdict": "관망",
-      "price": 62.62,
-      "upside": 14.4,
-      "pe": 19.8
+      "price": 63.11,
+      "upside": 13.5,
+      "pe": 19.9
     },
     {
       "ticker": "MS",
@@ -4617,8 +4665,8 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 167.8,
-      "upside": 25.0,
+      "price": 168.21,
+      "upside": 24.7,
       "pe": 13.3
     },
     {
@@ -4633,9 +4681,9 @@
       "cons": 7,
       "tim": 4,
       "verdict": "관망",
-      "price": 18.24,
-      "upside": 7.6,
-      "pe": 10.1
+      "price": 19.51,
+      "upside": 0.6,
+      "pe": 10.8
     },
     {
       "ticker": "ORCL",
@@ -4649,9 +4697,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 120.01,
-      "upside": 70.3,
-      "pe": 20.5
+      "price": 120.46,
+      "upside": 69.6,
+      "pe": 20.6
     },
     {
       "ticker": "PGR",
@@ -4665,25 +4713,9 @@
       "cons": 0,
       "tim": 2,
       "verdict": "관망",
-      "price": 225.81,
-      "upside": 3.5,
+      "price": 226.08,
+      "upside": 3.4,
       "pe": 11.4
-    },
-    {
-      "ticker": "QCOM",
-      "name": "Qualcomm",
-      "score": 58,
-      "fin": 21,
-      "val": 10,
-      "grw": 3,
-      "moat": 15,
-      "inf": 5,
-      "cons": 4,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 168.01,
-      "upside": 10.4,
-      "pe": 13.2
     },
     {
       "ticker": "NOW",
@@ -4697,9 +4729,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 79.14,
-      "upside": 87.9,
-      "pe": 56.9
+      "price": 79.49,
+      "upside": 85.8,
+      "pe": 57.2
     },
     {
       "ticker": "SPG",
@@ -4713,9 +4745,9 @@
       "cons": 2,
       "tim": 5,
       "verdict": "관망",
-      "price": 221.94,
+      "price": 221.65,
       "upside": 9.7,
-      "pe": 16.6
+      "pe": 16.0
     },
     {
       "ticker": "TRV",
@@ -4729,25 +4761,25 @@
       "cons": 3,
       "tim": 2,
       "verdict": "관망",
-      "price": 377.51,
-      "upside": -0.0,
-      "pe": 10.0
+      "price": 380.27,
+      "upside": -0.8,
+      "pe": 10.1
     },
     {
-      "ticker": "WM",
-      "name": "Waste Management",
+      "ticker": "VMRK",
+      "name": "Vivmark Residential",
       "score": 58,
-      "fin": 11,
-      "val": 1,
-      "grw": 14,
-      "moat": 13,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
+      "fin": 13,
+      "val": 5,
+      "grw": 16,
+      "moat": 6,
+      "inf": 8,
+      "cons": 6,
+      "tim": 4,
       "verdict": "관망",
-      "price": 235.2,
-      "upside": 11.2,
-      "pe": 30.9
+      "price": 65.72,
+      "upside": 10.5,
+      "pe": null
     },
     {
       "ticker": "WDAY",
@@ -4761,9 +4793,25 @@
       "cons": 2,
       "tim": 2,
       "verdict": "관망",
-      "price": 162.49,
-      "upside": 23.5,
-      "pe": 33.4
+      "price": 164.01,
+      "upside": 22.4,
+      "pe": 33.7
+    },
+    {
+      "ticker": "IONQ",
+      "name": "IonQ",
+      "score": 58,
+      "fin": 11,
+      "val": 10,
+      "grw": 16,
+      "moat": 4,
+      "inf": 8,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 36.72,
+      "upside": 45.6,
+      "pe": 21.2
     },
     {
       "ticker": "AVY",
@@ -4777,9 +4825,9 @@
       "cons": 8,
       "tim": 2,
       "verdict": "관망",
-      "price": 172.52,
-      "upside": 17.6,
-      "pe": 18.7
+      "price": 173.48,
+      "upside": 16.9,
+      "pe": 18.8
     },
     {
       "ticker": "BIIB",
@@ -4793,25 +4841,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 296.52,
-      "upside": 0.1,
-      "pe": 128.4
-    },
-    {
-      "ticker": "BX",
-      "name": "Blackstone Inc.",
-      "score": 57,
-      "fin": 14,
-      "val": 10,
-      "grw": 4,
-      "moat": 15,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 111.69,
-      "upside": 25.1,
-      "pe": 24.9
+      "price": 298.74,
+      "upside": -0.6,
+      "pe": 129.3
     },
     {
       "ticker": "XYZ",
@@ -4825,41 +4857,57 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 73.54,
-      "upside": 37.7,
-      "pe": 96.8
+      "price": 73.85,
+      "upside": 37.1,
+      "pe": 97.2
     },
     {
-      "ticker": "BKNG",
-      "name": "Booking Holdings",
+      "ticker": "EQT",
+      "name": "EQT Corporation",
       "score": 57,
-      "fin": 20,
+      "fin": 24,
       "val": 14,
-      "grw": 4,
+      "grw": 0,
       "moat": 9,
       "inf": 5,
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 148.21,
-      "upside": 44.5,
-      "pe": 16.1
+      "price": 46.93,
+      "upside": 39.7,
+      "pe": 11.1
     },
     {
-      "ticker": "KDP",
-      "name": "Keurig Dr Pepper",
+      "ticker": "HON",
+      "name": "Honeywell Technologies",
       "score": 57,
-      "fin": 13,
-      "val": 2,
-      "grw": 20,
-      "moat": 4,
-      "inf": 7,
-      "cons": 9,
+      "fin": 17,
+      "val": 6,
+      "grw": 5,
+      "moat": 13,
+      "inf": 8,
+      "cons": 4,
+      "tim": 4,
+      "verdict": "관망",
+      "price": 227.5,
+      "upside": 12.3,
+      "pe": 11.3
+    },
+    {
+      "ticker": "INCY",
+      "name": "Incyte",
+      "score": 57,
+      "fin": 25,
+      "val": 3,
+      "grw": 12,
+      "moat": 6,
+      "inf": 5,
+      "cons": 4,
       "tim": 2,
       "verdict": "관망",
-      "price": 32.78,
-      "upside": 18.3,
-      "pe": 29.5
+      "price": 117.35,
+      "upside": 15.0,
+      "pe": 59.9
     },
     {
       "ticker": "KR",
@@ -4873,9 +4921,9 @@
       "cons": 6,
       "tim": 5,
       "verdict": "관망",
-      "price": 67.38,
-      "upside": 8.3,
-      "pe": 13.7
+      "price": 68.76,
+      "upside": 6.1,
+      "pe": 13.9
     },
     {
       "ticker": "MRVL",
@@ -4889,9 +4937,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 176.69,
-      "upside": 44.2,
-      "pe": 54.9
+      "price": 175.2,
+      "upside": 45.5,
+      "pe": 54.4
     },
     {
       "ticker": "ORLY",
@@ -4905,9 +4953,9 @@
       "cons": 8,
       "tim": 0,
       "verdict": "관망",
-      "price": 87.1,
-      "upside": 22.2,
-      "pe": 26.7
+      "price": 86.23,
+      "upside": 23.4,
+      "pe": 26.5
     },
     {
       "ticker": "PLD",
@@ -4921,9 +4969,25 @@
       "cons": 8,
       "tim": 2,
       "verdict": "관망",
-      "price": 129.06,
-      "upside": 17.3,
+      "price": 128.86,
+      "upside": 17.5,
       "pe": 28.4
+    },
+    {
+      "ticker": "RSG",
+      "name": "Republic Services",
+      "score": 57,
+      "fin": 15,
+      "val": 0,
+      "grw": 11,
+      "moat": 9,
+      "inf": 10,
+      "cons": 7,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 242.76,
+      "upside": 7.1,
+      "pe": 33.6
     },
     {
       "ticker": "RVTY",
@@ -4937,9 +5001,9 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 157.59,
-      "upside": 6.9,
-      "pe": 70.0
+      "price": 158.05,
+      "upside": 6.6,
+      "pe": 70.2
     },
     {
       "ticker": "ROK",
@@ -4953,25 +5017,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 389.72,
-      "upside": 13.3,
-      "pe": 31.1
-    },
-    {
-      "ticker": "SYY",
-      "name": "Sysco",
-      "score": 57,
-      "fin": 7,
-      "val": 11,
-      "grw": 12,
-      "moat": 13,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 75.84,
-      "upside": 20.3,
-      "pe": 20.2
+      "price": 398.15,
+      "upside": 10.9,
+      "pe": 31.8
     },
     {
       "ticker": "VRTX",
@@ -4985,25 +5033,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 528.35,
-      "upside": 13.2,
-      "pe": 34.4
-    },
-    {
-      "ticker": "VMRK",
-      "name": "Vivmark Residential",
-      "score": 57,
-      "fin": 13,
-      "val": 4,
-      "grw": 16,
-      "moat": 6,
-      "inf": 8,
-      "cons": 6,
-      "tim": 4,
-      "verdict": "관망",
-      "price": 66.26,
-      "upside": 9.6,
-      "pe": null
+      "price": 524.96,
+      "upside": 13.9,
+      "pe": 34.2
     },
     {
       "ticker": "XYL",
@@ -5017,9 +5049,25 @@
       "cons": 9,
       "tim": 0,
       "verdict": "관망",
-      "price": 94.69,
-      "upside": 32.0,
+      "price": 94.58,
+      "upside": 32.2,
       "pe": 21.0
+    },
+    {
+      "ticker": "BKNG",
+      "name": "Booking Holdings",
+      "score": 56,
+      "fin": 20,
+      "val": 13,
+      "grw": 4,
+      "moat": 9,
+      "inf": 5,
+      "cons": 5,
+      "tim": 0,
+      "verdict": "관망",
+      "price": 153.22,
+      "upside": 39.8,
+      "pe": 16.6
     },
     {
       "ticker": "BR",
@@ -5033,9 +5081,9 @@
       "cons": 2,
       "tim": 5,
       "verdict": "관망",
-      "price": 190.98,
-      "upside": 11.9,
-      "pe": 21.1
+      "price": 191.51,
+      "upside": 11.6,
+      "pe": 21.2
     },
     {
       "ticker": "CB",
@@ -5049,8 +5097,8 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 352.82,
-      "upside": 7.3,
+      "price": 354.56,
+      "upside": 6.8,
       "pe": 12.4
     },
     {
@@ -5065,25 +5113,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 80.11,
-      "upside": 27.5,
-      "pe": 16.0
-    },
-    {
-      "ticker": "DPZ",
-      "name": "Domino's",
-      "score": 56,
-      "fin": 13,
-      "val": 4,
-      "grw": 12,
-      "moat": 7,
-      "inf": 10,
-      "cons": 5,
-      "tim": 5,
-      "verdict": "관망",
-      "price": 361.44,
-      "upside": -0.3,
-      "pe": 19.9
+      "price": 81.65,
+      "upside": 25.1,
+      "pe": 16.3
     },
     {
       "ticker": "DUK",
@@ -5097,8 +5129,8 @@
       "cons": 9,
       "tim": 2,
       "verdict": "관망",
-      "price": 125.28,
-      "upside": 8.1,
+      "price": 125.48,
+      "upside": 7.9,
       "pe": 18.4
     },
     {
@@ -5113,9 +5145,9 @@
       "cons": 2,
       "tim": 2,
       "verdict": "관망",
-      "price": 252.87,
+      "price": 255.04,
       "upside": null,
-      "pe": 23.0
+      "pe": 23.2
     },
     {
       "ticker": "EVRG",
@@ -5129,9 +5161,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 81.97,
-      "upside": 13.1,
-      "pe": 18.3
+      "price": 81.52,
+      "upside": 13.7,
+      "pe": 18.2
     },
     {
       "ticker": "EXR",
@@ -5145,9 +5177,9 @@
       "cons": 9,
       "tim": 5,
       "verdict": "관망",
-      "price": 155.23,
-      "upside": 7.8,
-      "pe": 31.6
+      "price": 155.89,
+      "upside": 7.4,
+      "pe": 31.7
     },
     {
       "ticker": "FITB",
@@ -5161,9 +5193,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 45.97,
-      "upside": 32.4,
-      "pe": 15.4
+      "price": 46.53,
+      "upside": 30.3,
+      "pe": 15.6
     },
     {
       "ticker": "BEN",
@@ -5177,9 +5209,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 31.26,
-      "upside": 19.0,
-      "pe": 15.9
+      "price": 31.12,
+      "upside": 19.6,
+      "pe": 15.8
     },
     {
       "ticker": "HUM",
@@ -5193,9 +5225,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "관망",
-      "price": 429.11,
-      "upside": 23.1,
-      "pe": 41.9
+      "price": 431.75,
+      "upside": 22.3,
+      "pe": 42.1
     },
     {
       "ticker": "ISRG",
@@ -5209,25 +5241,41 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 410.22,
-      "upside": 19.1,
-      "pe": 49.6
+      "price": 417.49,
+      "upside": 16.9,
+      "pe": 50.5
     },
     {
-      "ticker": "MET",
-      "name": "MetLife",
+      "ticker": "J",
+      "name": "Jacobs Solutions",
       "score": 56,
-      "fin": 4,
-      "val": 8,
-      "grw": 18,
-      "moat": 9,
+      "fin": 13,
+      "val": 1,
+      "grw": 20,
+      "moat": 4,
       "inf": 7,
-      "cons": 10,
-      "tim": 0,
+      "cons": 9,
+      "tim": 2,
       "verdict": "관망",
-      "price": 88.86,
-      "upside": 25.0,
-      "pe": 11.5
+      "price": 145.85,
+      "upside": 18.9,
+      "pe": 43.3
+    },
+    {
+      "ticker": "KDP",
+      "name": "Keurig Dr Pepper",
+      "score": 56,
+      "fin": 13,
+      "val": 1,
+      "grw": 20,
+      "moat": 4,
+      "inf": 7,
+      "cons": 9,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 33.32,
+      "upside": 16.7,
+      "pe": 30.0
     },
     {
       "ticker": "NWS",
@@ -5241,41 +5289,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 29.1,
+      "price": 29.19,
       "upside": null,
-      "pe": 26.0
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo",
-      "score": 56,
-      "fin": 11,
-      "val": 4,
-      "grw": 14,
-      "moat": 15,
-      "inf": 7,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 136.47,
-      "upside": 3.5,
-      "pe": 17.2
-    },
-    {
-      "ticker": "Q",
-      "name": "Qnity Electronics",
-      "score": 56,
-      "fin": 17,
-      "val": 7,
-      "grw": 13,
-      "moat": 4,
-      "inf": 8,
-      "cons": 5,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 116.21,
-      "upside": 44.7,
-      "pe": 43.7
+      "pe": 26.1
     },
     {
       "ticker": "TMO",
@@ -5289,8 +5305,8 @@
       "cons": 8,
       "tim": 5,
       "verdict": "관망",
-      "price": 712.05,
-      "upside": 7.3,
+      "price": 712.39,
+      "upside": 7.2,
       "pe": 37.6
     },
     {
@@ -5305,9 +5321,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 349.16,
-      "upside": 33.3,
-      "pe": 19.9
+      "price": 347.28,
+      "upside": 34.0,
+      "pe": 19.8
     },
     {
       "ticker": "BKR",
@@ -5321,9 +5337,57 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 45.74,
-      "upside": 49.9,
-      "pe": 15.7
+      "price": 47.2,
+      "upside": 45.3,
+      "pe": 16.2
+    },
+    {
+      "ticker": "BX",
+      "name": "Blackstone Inc.",
+      "score": 55,
+      "fin": 14,
+      "val": 8,
+      "grw": 4,
+      "moat": 15,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "관망",
+      "price": 113.67,
+      "upside": 22.9,
+      "pe": 25.3
+    },
+    {
+      "ticker": "BSX",
+      "name": "Boston Scientific",
+      "score": 55,
+      "fin": 17,
+      "val": 10,
+      "grw": 5,
+      "moat": 9,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 45.01,
+      "upside": 10.7,
+      "pe": 19.0
+    },
+    {
+      "ticker": "DPZ",
+      "name": "Domino's",
+      "score": 55,
+      "fin": 13,
+      "val": 3,
+      "grw": 12,
+      "moat": 7,
+      "inf": 10,
+      "cons": 5,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 368.28,
+      "upside": -2.2,
+      "pe": 20.3
     },
     {
       "ticker": "DOC",
@@ -5337,9 +5401,9 @@
       "cons": 4,
       "tim": 5,
       "verdict": "관망",
-      "price": 19.92,
-      "upside": 13.0,
-      "pe": 36.9
+      "price": 20.27,
+      "upside": 11.0,
+      "pe": 37.5
     },
     {
       "ticker": "MKC",
@@ -5353,8 +5417,8 @@
       "cons": 2,
       "tim": 0,
       "verdict": "관망",
-      "price": 47.0,
-      "upside": 14.9,
+      "price": 47.18,
+      "upside": 14.5,
       "pe": 8.5
     },
     {
@@ -5369,9 +5433,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "관망",
-      "price": 81.33,
-      "upside": 16.9,
-      "pe": 14.7
+      "price": 82.24,
+      "upside": 15.6,
+      "pe": 14.9
     },
     {
       "ticker": "OTIS",
@@ -5385,9 +5449,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 68.31,
-      "upside": 27.2,
-      "pe": 17.0
+      "price": 68.69,
+      "upside": 26.5,
+      "pe": 17.1
     },
     {
       "ticker": "PPL",
@@ -5401,8 +5465,8 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 32.8,
-      "upside": 23.3,
+      "price": 32.83,
+      "upside": 23.2,
       "pe": 18.9
     },
     {
@@ -5417,9 +5481,25 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 58.62,
-      "upside": 9.0,
-      "pe": 40.4
+      "price": 58.14,
+      "upside": 9.9,
+      "pe": 40.1
+    },
+    {
+      "ticker": "SYY",
+      "name": "Sysco",
+      "score": 55,
+      "fin": 7,
+      "val": 9,
+      "grw": 12,
+      "moat": 13,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "관망",
+      "price": 78.66,
+      "upside": 16.0,
+      "pe": 20.9
     },
     {
       "ticker": "VRSN",
@@ -5433,9 +5513,9 @@
       "cons": 4,
       "tim": 5,
       "verdict": "관망",
-      "price": 323.93,
-      "upside": 7.2,
-      "pe": 34.4
+      "price": 330.67,
+      "upside": 5.1,
+      "pe": 35.1
     },
     {
       "ticker": "VZ",
@@ -5449,9 +5529,9 @@
       "cons": 5,
       "tim": 4,
       "verdict": "관망",
-      "price": 48.47,
-      "upside": 3.1,
-      "pe": 12.4
+      "price": 50.11,
+      "upside": -0.3,
+      "pe": 12.8
     },
     {
       "ticker": "RKLB",
@@ -5465,8 +5545,8 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 56.75,
-      "upside": 59.2,
+      "price": 59.93,
+      "upside": 50.7,
       "pe": null
     },
     {
@@ -5481,8 +5561,8 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 36.2,
-      "upside": 53.5,
+      "price": 36.25,
+      "upside": 53.3,
       "pe": 10.1
     },
     {
@@ -5497,41 +5577,9 @@
       "cons": 2,
       "tim": 2,
       "verdict": "관망",
-      "price": 99.71,
-      "upside": 14.9,
+      "price": 100.19,
+      "upside": 14.3,
       "pe": 8.2
-    },
-    {
-      "ticker": "T",
-      "name": "AT&T",
-      "score": 54,
-      "fin": 11,
-      "val": 13,
-      "grw": 7,
-      "moat": 9,
-      "inf": 8,
-      "cons": 4,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 22.76,
-      "upside": 20.2,
-      "pe": 12.2
-    },
-    {
-      "ticker": "BSX",
-      "name": "Boston Scientific",
-      "score": 54,
-      "fin": 17,
-      "val": 9,
-      "grw": 5,
-      "moat": 9,
-      "inf": 8,
-      "cons": 4,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 45.34,
-      "upside": 9.9,
-      "pe": 18.9
     },
     {
       "ticker": "COIN",
@@ -5545,8 +5593,8 @@
       "cons": 9,
       "tim": 0,
       "verdict": "관망",
-      "price": 92.87,
-      "upside": 88.7,
+      "price": 93.67,
+      "upside": 87.1,
       "pe": null
     },
     {
@@ -5561,9 +5609,9 @@
       "cons": 6,
       "tim": 0,
       "verdict": "관망",
-      "price": 30.42,
-      "upside": 17.2,
-      "pe": 70.7
+      "price": 30.46,
+      "upside": 17.1,
+      "pe": 70.8
     },
     {
       "ticker": "DOW",
@@ -5577,25 +5625,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 25.75,
-      "upside": 30.3,
+      "price": 25.62,
+      "upside": 31.0,
       "pe": null
-    },
-    {
-      "ticker": "GM",
-      "name": "General Motors",
-      "score": 54,
-      "fin": 7,
-      "val": 12,
-      "grw": 12,
-      "moat": 4,
-      "inf": 7,
-      "cons": 10,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 83.37,
-      "upside": 23.9,
-      "pe": 18.2
     },
     {
       "ticker": "JNJ",
@@ -5609,25 +5641,9 @@
       "cons": 4,
       "tim": 2,
       "verdict": "관망",
-      "price": 252.92,
-      "upside": 13.1,
-      "pe": 38.4
-    },
-    {
-      "ticker": "KIM",
-      "name": "Kimco Realty",
-      "score": 54,
-      "fin": 14,
-      "val": 6,
-      "grw": 12,
-      "moat": 6,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 24.52,
-      "upside": 11.6,
-      "pe": 22.9
+      "price": 254.11,
+      "upside": 12.6,
+      "pe": 38.6
     },
     {
       "ticker": "LH",
@@ -5641,9 +5657,9 @@
       "cons": 8,
       "tim": 5,
       "verdict": "관망",
-      "price": 381.89,
-      "upside": 5.0,
-      "pe": 31.3
+      "price": 380.37,
+      "upside": 5.4,
+      "pe": 31.2
     },
     {
       "ticker": "SRE",
@@ -5657,9 +5673,25 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 78.74,
-      "upside": 23.3,
-      "pe": 16.9
+      "price": 78.0,
+      "upside": 24.5,
+      "pe": 16.7
+    },
+    {
+      "ticker": "UHS",
+      "name": "Universal Health Services",
+      "score": 54,
+      "fin": 13,
+      "val": 10,
+      "grw": 7,
+      "moat": 9,
+      "inf": 8,
+      "cons": 2,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 187.34,
+      "upside": 4.7,
+      "pe": 8.1
     },
     {
       "ticker": "VRSK",
@@ -5673,9 +5705,9 @@
       "cons": 4,
       "tim": 5,
       "verdict": "관망",
-      "price": 204.88,
-      "upside": 15.0,
-      "pe": 31.0
+      "price": 206.91,
+      "upside": 13.9,
+      "pe": 31.4
     },
     {
       "ticker": "BG",
@@ -5689,9 +5721,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 87.87,
-      "upside": 56.5,
-      "pe": 15.3
+      "price": 87.03,
+      "upside": 58.1,
+      "pe": 15.1
     },
     {
       "ticker": "CL",
@@ -5705,9 +5737,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 94.25,
-      "upside": 8.3,
-      "pe": 36.7
+      "price": 95.2,
+      "upside": 7.2,
+      "pe": 37.0
     },
     {
       "ticker": "IVZ",
@@ -5721,8 +5753,8 @@
       "cons": 2,
       "tim": 0,
       "verdict": "관망",
-      "price": 27.53,
-      "upside": 27.4,
+      "price": 27.82,
+      "upside": 26.0,
       "pe": null
     },
     {
@@ -5737,7 +5769,7 @@
       "cons": 8,
       "tim": 5,
       "verdict": "관망",
-      "price": 268.89,
+      "price": 268.91,
       "upside": 15.8,
       "pe": 32.7
     },
@@ -5753,9 +5785,25 @@
       "cons": 4,
       "tim": 0,
       "verdict": "관망",
-      "price": 35.47,
-      "upside": 33.4,
+      "price": 35.28,
+      "upside": 34.1,
       "pe": 14.5
+    },
+    {
+      "ticker": "LOW",
+      "name": "Lowe's",
+      "score": 53,
+      "fin": 11,
+      "val": 5,
+      "grw": 11,
+      "moat": 7,
+      "inf": 10,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 218.2,
+      "upside": 14.6,
+      "pe": 18.3
     },
     {
       "ticker": "MTD",
@@ -5769,9 +5817,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 1660.55,
-      "upside": 7.5,
-      "pe": 36.0
+      "price": 1666.55,
+      "upside": 7.1,
+      "pe": 36.2
     },
     {
       "ticker": "PTC",
@@ -5785,9 +5833,9 @@
       "cons": 0,
       "tim": 5,
       "verdict": "관망",
-      "price": 196.69,
-      "upside": 2.6,
-      "pe": 22.0
+      "price": 195.9,
+      "upside": 3.0,
+      "pe": 21.9
     },
     {
       "ticker": "SNPS",
@@ -5801,9 +5849,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "관망",
-      "price": 474.32,
-      "upside": 25.5,
-      "pe": 115.4
+      "price": 480.88,
+      "upside": 23.7,
+      "pe": 117.0
     },
     {
       "ticker": "TROW",
@@ -5817,8 +5865,8 @@
       "cons": 0,
       "tim": 0,
       "verdict": "관망",
-      "price": 93.82,
-      "upside": 8.3,
+      "price": 94.13,
+      "upside": 8.0,
       "pe": 9.5
     },
     {
@@ -5833,7 +5881,7 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 56.38,
+      "price": 56.39,
       "upside": 31.6,
       "pe": null
     },
@@ -5849,9 +5897,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 58.93,
-      "upside": 61.7,
-      "pe": 35.5
+      "price": 59.83,
+      "upside": 59.3,
+      "pe": 36.0
     },
     {
       "ticker": "MSTR",
@@ -5865,9 +5913,41 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 58.8,
-      "upside": 281.4,
+      "price": 59.15,
+      "upside": 263.9,
       "pe": null
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T",
+      "score": 52,
+      "fin": 11,
+      "val": 11,
+      "grw": 7,
+      "moat": 9,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 23.62,
+      "upside": 15.8,
+      "pe": 12.6
+    },
+    {
+      "ticker": "BRO",
+      "name": "Brown & Brown",
+      "score": 52,
+      "fin": 18,
+      "val": 3,
+      "grw": 7,
+      "moat": 4,
+      "inf": 10,
+      "cons": 5,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 72.68,
+      "upside": 5.0,
+      "pe": 23.0
     },
     {
       "ticker": "DLTR",
@@ -5881,9 +5961,9 @@
       "cons": 2,
       "tim": 5,
       "verdict": "관망",
-      "price": 147.5,
-      "upside": 4.3,
-      "pe": 17.9
+      "price": 151.14,
+      "upside": 1.8,
+      "pe": 18.3
     },
     {
       "ticker": "EBAY",
@@ -5897,9 +5977,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "관망",
-      "price": 99.63,
-      "upside": 27.7,
-      "pe": 21.8
+      "price": 101.08,
+      "upside": 25.9,
+      "pe": 22.1
     },
     {
       "ticker": "HCA",
@@ -5913,9 +5993,9 @@
       "cons": 4,
       "tim": 5,
       "verdict": "관망",
-      "price": 483.7,
-      "upside": 1.1,
-      "pe": 16.0
+      "price": 490.26,
+      "upside": -0.2,
+      "pe": 16.3
     },
     {
       "ticker": "KMB",
@@ -5929,9 +6009,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 102.29,
-      "upside": 15.4,
-      "pe": 19.9
+      "price": 102.83,
+      "upside": 14.8,
+      "pe": 19.6
     },
     {
       "ticker": "MSI",
@@ -5945,9 +6025,9 @@
       "cons": 4,
       "tim": 5,
       "verdict": "관망",
-      "price": 552.97,
-      "upside": 1.9,
-      "pe": 44.5
+      "price": 558.38,
+      "upside": 1.0,
+      "pe": 44.9
     },
     {
       "ticker": "NSC",
@@ -5961,9 +6041,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 313.83,
-      "upside": 14.0,
-      "pe": 26.3
+      "price": 317.45,
+      "upside": 12.3,
+      "pe": 26.6
     },
     {
       "ticker": "HOOD",
@@ -5977,9 +6057,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "관망",
-      "price": 72.43,
-      "upside": 63.6,
-      "pe": 33.4
+      "price": 73.14,
+      "upside": 62.0,
+      "pe": 33.7
     },
     {
       "ticker": "WEC",
@@ -5993,8 +6073,8 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 114.16,
-      "upside": 7.1,
+      "price": 114.63,
+      "upside": 6.7,
       "pe": 20.8
     },
     {
@@ -6009,8 +6089,8 @@
       "cons": 7,
       "tim": 5,
       "verdict": "관망",
-      "price": 366.05,
-      "upside": 2.5,
+      "price": 374.83,
+      "upside": 0.3,
       "pe": null
     },
     {
@@ -6025,41 +6105,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 16.98,
-      "upside": 47.9,
+      "price": 17.05,
+      "upside": 50.3,
       "pe": null
-    },
-    {
-      "ticker": "NIO",
-      "name": "NIO",
-      "score": 52,
-      "fin": 11,
-      "val": 10,
-      "grw": 16,
-      "moat": 4,
-      "inf": 5,
-      "cons": 6,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 2.53,
-      "upside": 89.6,
-      "pe": null
-    },
-    {
-      "ticker": "AXON",
-      "name": "Axon Enterprise",
-      "score": 51,
-      "fin": 9,
-      "val": 3,
-      "grw": 16,
-      "moat": 6,
-      "inf": 8,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "관망",
-      "price": 414.61,
-      "upside": 25.9,
-      "pe": 133.3
     },
     {
       "ticker": "BMY",
@@ -6073,9 +6121,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "관망",
-      "price": 53.93,
-      "upside": 19.1,
-      "pe": 12.0
+      "price": 54.98,
+      "upside": 16.8,
+      "pe": 12.2
     },
     {
       "ticker": "CNC",
@@ -6089,8 +6137,8 @@
       "cons": 4,
       "tim": 2,
       "verdict": "관망",
-      "price": 62.23,
-      "upside": 22.3,
+      "price": 62.35,
+      "upside": 22.1,
       "pe": 21.2
     },
     {
@@ -6105,25 +6153,9 @@
       "cons": 10,
       "tim": 5,
       "verdict": "관망",
-      "price": 341.09,
-      "upside": 5.4,
-      "pe": 370.8
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast",
-      "score": 51,
-      "fin": 13,
-      "val": 6,
-      "grw": 4,
-      "moat": 9,
-      "inf": 10,
-      "cons": 5,
-      "tim": 4,
-      "verdict": "관망",
-      "price": 25.54,
-      "upside": 14.6,
-      "pe": 8.1
+      "price": 345.66,
+      "upside": 4.0,
+      "pe": 375.7
     },
     {
       "ticker": "CVS",
@@ -6137,9 +6169,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 78.27,
-      "upside": 39.5,
-      "pe": 9.1
+      "price": 79.01,
+      "upside": 38.2,
+      "pe": 9.2
     },
     {
       "ticker": "ETR",
@@ -6153,9 +6185,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 103.61,
-      "upside": 18.2,
-      "pe": 23.7
+      "price": 103.16,
+      "upside": 18.7,
+      "pe": 23.6
     },
     {
       "ticker": "HD",
@@ -6169,9 +6201,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 330.11,
-      "upside": 13.7,
-      "pe": 22.9
+      "price": 332.2,
+      "upside": 12.9,
+      "pe": 23.1
     },
     {
       "ticker": "HONA",
@@ -6185,9 +6217,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 168.99,
-      "upside": 12.8,
-      "pe": 47.9
+      "price": 171.37,
+      "upside": 11.2,
+      "pe": 48.5
     },
     {
       "ticker": "ITW",
@@ -6201,9 +6233,9 @@
       "cons": 3,
       "tim": 2,
       "verdict": "관망",
-      "price": 271.24,
-      "upside": 6.1,
-      "pe": 24.2
+      "price": 273.67,
+      "upside": 5.2,
+      "pe": 24.4
     },
     {
       "ticker": "INTC",
@@ -6217,25 +6249,25 @@
       "cons": 2,
       "tim": 0,
       "verdict": "관망",
-      "price": 58.59,
-      "upside": 49.4,
+      "price": 58.8,
+      "upside": 48.9,
       "pe": null
     },
     {
-      "ticker": "RSG",
-      "name": "Republic Services",
+      "ticker": "Q",
+      "name": "Qnity Electronics",
       "score": 51,
-      "fin": 15,
-      "val": 0,
-      "grw": 11,
-      "moat": 9,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
+      "fin": 17,
+      "val": 7,
+      "grw": 13,
+      "moat": 4,
+      "inf": 5,
+      "cons": 5,
+      "tim": 0,
       "verdict": "관망",
-      "price": 240.87,
-      "upside": 7.9,
-      "pe": 33.4
+      "price": 115.69,
+      "upside": 45.3,
+      "pe": 43.5
     },
     {
       "ticker": "ROL",
@@ -6249,25 +6281,9 @@
       "cons": 2,
       "tim": 2,
       "verdict": "관망",
-      "price": 36.52,
-      "upside": 7.4,
-      "pe": 33.5
-    },
-    {
-      "ticker": "SLB",
-      "name": "Schlumberger",
-      "score": 51,
-      "fin": 17,
-      "val": 10,
-      "grw": 7,
-      "moat": 7,
-      "inf": 5,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 43.41,
-      "upside": 42.5,
-      "pe": 21.1
+      "price": 37.21,
+      "upside": 5.4,
+      "pe": 34.1
     },
     {
       "ticker": "RBLX",
@@ -6281,8 +6297,8 @@
       "cons": 4,
       "tim": 5,
       "verdict": "관망",
-      "price": 71.48,
-      "upside": -20.7,
+      "price": 71.85,
+      "upside": -21.1,
       "pe": null
     },
     {
@@ -6297,25 +6313,25 @@
       "cons": 7,
       "tim": 2,
       "verdict": "관망",
-      "price": 285.05,
-      "upside": 51.3,
+      "price": 294.88,
+      "upside": 46.2,
       "pe": null
     },
     {
-      "ticker": "AMT",
-      "name": "American Tower",
+      "ticker": "CMCSA",
+      "name": "Comcast",
       "score": 50,
-      "fin": 10,
-      "val": 2,
-      "grw": 5,
-      "moat": 15,
-      "inf": 8,
+      "fin": 13,
+      "val": 5,
+      "grw": 4,
+      "moat": 9,
+      "inf": 10,
       "cons": 5,
-      "tim": 5,
+      "tim": 4,
       "verdict": "관망",
-      "price": 196.13,
-      "upside": 11.0,
-      "pe": 27.6
+      "price": 26.62,
+      "upside": 10.0,
+      "pe": 8.4
     },
     {
       "ticker": "COO",
@@ -6329,9 +6345,41 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 57.89,
-      "upside": 13.5,
+      "price": 58.03,
+      "upside": 13.3,
       "pe": 18.8
+    },
+    {
+      "ticker": "DTE",
+      "name": "DTE Energy",
+      "score": 50,
+      "fin": 2,
+      "val": 6,
+      "grw": 14,
+      "moat": 7,
+      "inf": 10,
+      "cons": 9,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 134.67,
+      "upside": 14.1,
+      "pe": 20.8
+    },
+    {
+      "ticker": "ECL",
+      "name": "Ecolab",
+      "score": 50,
+      "fin": 11,
+      "val": 1,
+      "grw": 9,
+      "moat": 11,
+      "inf": 8,
+      "cons": 5,
+      "tim": 5,
+      "verdict": "관망",
+      "price": 302.02,
+      "upside": 15.1,
+      "pe": 41.1
     },
     {
       "ticker": "FRT",
@@ -6345,41 +6393,9 @@
       "cons": 7,
       "tim": 0,
       "verdict": "관망",
-      "price": 108.92,
-      "upside": 17.2,
+      "price": 108.85,
+      "upside": 17.3,
       "pe": 21.8
-    },
-    {
-      "ticker": "FDX",
-      "name": "FedEx",
-      "score": 50,
-      "fin": 15,
-      "val": 9,
-      "grw": 9,
-      "moat": 7,
-      "inf": 5,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 299.65,
-      "upside": 19.2,
-      "pe": 16.2
-    },
-    {
-      "ticker": "HON",
-      "name": "Honeywell Technologies",
-      "score": 50,
-      "fin": 17,
-      "val": 6,
-      "grw": 5,
-      "moat": 13,
-      "inf": 5,
-      "cons": 4,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 221.11,
-      "upside": 15.5,
-      "pe": 11.0
     },
     {
       "ticker": "LII",
@@ -6393,25 +6409,9 @@
       "cons": 0,
       "tim": 0,
       "verdict": "관망",
-      "price": 343.69,
-      "upside": 9.7,
-      "pe": 15.5
-    },
-    {
-      "ticker": "MTB",
-      "name": "M&T Bank",
-      "score": 50,
-      "fin": 14,
-      "val": 13,
-      "grw": 9,
-      "moat": 7,
-      "inf": 5,
-      "cons": 2,
-      "tim": 0,
-      "verdict": "관망",
-      "price": 187.96,
-      "upside": 30.2,
-      "pe": 9.8
+      "price": 345.82,
+      "upside": 9.0,
+      "pe": 15.6
     },
     {
       "ticker": "NI",
@@ -6425,8 +6425,24 @@
       "cons": 10,
       "tim": 0,
       "verdict": "관망",
-      "price": 42.55,
-      "upside": 14.2,
+      "price": 42.67,
+      "upside": 13.9,
+      "pe": 21.9
+    },
+    {
+      "ticker": "SLB",
+      "name": "Schlumberger",
+      "score": 50,
+      "fin": 17,
+      "val": 9,
+      "grw": 7,
+      "moat": 7,
+      "inf": 5,
+      "cons": 5,
+      "tim": 0,
+      "verdict": "관망",
+      "price": 44.82,
+      "upside": 37.8,
       "pe": 21.8
     },
     {
@@ -6441,9 +6457,41 @@
       "cons": 5,
       "tim": 2,
       "verdict": "관망",
-      "price": 97.67,
-      "upside": 18.5,
-      "pe": 17.5
+      "price": 99.47,
+      "upside": 16.3,
+      "pe": 17.8
+    },
+    {
+      "ticker": "RIVN",
+      "name": "Rivian",
+      "score": 50,
+      "fin": 7,
+      "val": 9,
+      "grw": 16,
+      "moat": 4,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 12.57,
+      "upside": 41.5,
+      "pe": null
+    },
+    {
+      "ticker": "NIO",
+      "name": "NIO",
+      "score": 50,
+      "fin": 11,
+      "val": 8,
+      "grw": 16,
+      "moat": 4,
+      "inf": 5,
+      "cons": 6,
+      "tim": 0,
+      "verdict": "관망",
+      "price": 2.67,
+      "upside": 79.8,
+      "pe": null
     },
     {
       "ticker": "AEP",
@@ -6457,9 +6505,25 @@
       "cons": 9,
       "tim": 0,
       "verdict": "회피",
-      "price": 123.54,
-      "upside": 14.8,
-      "pe": 20.2
+      "price": 124.0,
+      "upside": 14.4,
+      "pe": 20.3
+    },
+    {
+      "ticker": "AMT",
+      "name": "American Tower",
+      "score": 49,
+      "fin": 10,
+      "val": 1,
+      "grw": 5,
+      "moat": 15,
+      "inf": 8,
+      "cons": 5,
+      "tim": 5,
+      "verdict": "회피",
+      "price": 198.26,
+      "upside": 9.8,
+      "pe": 27.9
     },
     {
       "ticker": "ADM",
@@ -6473,9 +6537,25 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 61.72,
-      "upside": 23.5,
-      "pe": 12.1
+      "price": 61.51,
+      "upside": 23.9,
+      "pe": 12.0
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "score": 49,
+      "fin": 9,
+      "val": 1,
+      "grw": 16,
+      "moat": 6,
+      "inf": 8,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 440.81,
+      "upside": 18.4,
+      "pe": 141.7
     },
     {
       "ticker": "BXP",
@@ -6489,25 +6569,25 @@
       "cons": 4,
       "tim": 5,
       "verdict": "회피",
-      "price": 62.83,
+      "price": 62.75,
       "upside": 14.4,
       "pe": 18.8
     },
     {
-      "ticker": "CINF",
-      "name": "Cincinnati Financial",
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill",
       "score": 49,
-      "fin": 25,
-      "val": 6,
-      "grw": 0,
-      "moat": 9,
-      "inf": 5,
-      "cons": 2,
-      "tim": 2,
+      "fin": 9,
+      "val": 3,
+      "grw": 7,
+      "moat": 13,
+      "inf": 8,
+      "cons": 4,
+      "tim": 5,
       "verdict": "회피",
-      "price": 175.12,
-      "upside": 10.1,
-      "pe": 10.3
+      "price": 35.73,
+      "upside": 15.7,
+      "pe": 33.4
     },
     {
       "ticker": "CRH",
@@ -6521,25 +6601,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 85.26,
-      "upside": 41.1,
-      "pe": 16.1
-    },
-    {
-      "ticker": "D",
-      "name": "Dominion Energy",
-      "score": 49,
-      "fin": 7,
-      "val": 4,
-      "grw": 20,
-      "moat": 4,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 64.58,
-      "upside": 10.2,
-      "pe": 21.3
+      "price": 85.83,
+      "upside": 40.1,
+      "pe": 16.2
     },
     {
       "ticker": "EG",
@@ -6553,9 +6617,25 @@
       "cons": 2,
       "tim": 2,
       "verdict": "회피",
-      "price": 386.66,
-      "upside": 13.9,
+      "price": 389.61,
+      "upside": 13.0,
       "pe": 8.2
+    },
+    {
+      "ticker": "JCI",
+      "name": "Johnson Controls",
+      "score": 49,
+      "fin": 15,
+      "val": 3,
+      "grw": 9,
+      "moat": 11,
+      "inf": 5,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 142.39,
+      "upside": 18.4,
+      "pe": 30.2
     },
     {
       "ticker": "LIN",
@@ -6569,9 +6649,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 492.24,
-      "upside": 13.4,
-      "pe": 32.7
+      "price": 494.15,
+      "upside": 12.9,
+      "pe": 32.8
     },
     {
       "ticker": "LYB",
@@ -6585,9 +6665,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 46.5,
-      "upside": 47.4,
-      "pe": 11.3
+      "price": 46.99,
+      "upside": 45.9,
+      "pe": 11.4
     },
     {
       "ticker": "PPG",
@@ -6601,9 +6681,9 @@
       "cons": 4,
       "tim": 2,
       "verdict": "회피",
-      "price": 113.99,
-      "upside": 14.8,
-      "pe": 16.0
+      "price": 115.92,
+      "upside": 12.9,
+      "pe": 16.3
     },
     {
       "ticker": "PSA",
@@ -6617,25 +6697,9 @@
       "cons": 2,
       "tim": 5,
       "verdict": "회피",
-      "price": 323.3,
-      "upside": 7.9,
-      "pe": 34.0
-    },
-    {
-      "ticker": "SBAC",
-      "name": "SBA Communications",
-      "score": 49,
-      "fin": 14,
-      "val": 12,
-      "grw": 0,
-      "moat": 9,
-      "inf": 8,
-      "cons": 4,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 184.0,
-      "upside": 20.7,
-      "pe": 19.9
+      "price": 324.05,
+      "upside": 7.6,
+      "pe": 34.1
     },
     {
       "ticker": "WAT",
@@ -6649,9 +6713,9 @@
       "cons": 5,
       "tim": 5,
       "verdict": "회피",
-      "price": 484.42,
-      "upside": 6.6,
-      "pe": 202.7
+      "price": 483.29,
+      "upside": 7.0,
+      "pe": 202.2
     },
     {
       "ticker": "XEL",
@@ -6665,9 +6729,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "회피",
-      "price": 77.56,
-      "upside": 17.2,
-      "pe": 18.1
+      "price": 77.96,
+      "upside": 16.6,
+      "pe": 18.2
     },
     {
       "ticker": "LNT",
@@ -6681,9 +6745,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "회피",
-      "price": 69.49,
-      "upside": 11.7,
-      "pe": 19.4
+      "price": 69.33,
+      "upside": 12.0,
+      "pe": 19.3
     },
     {
       "ticker": "CARR",
@@ -6697,8 +6761,8 @@
       "cons": 6,
       "tim": 0,
       "verdict": "회피",
-      "price": 49.14,
-      "upside": 33.1,
+      "price": 49.19,
+      "upside": 32.9,
       "pe": null
     },
     {
@@ -6713,57 +6777,57 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 253.76,
-      "upside": 34.9,
+      "price": 254.72,
+      "upside": 34.4,
       "pe": 11.2
     },
     {
-      "ticker": "EL",
-      "name": "Estée Lauder Companies (The)",
+      "ticker": "CINF",
+      "name": "Cincinnati Financial",
       "score": 48,
-      "fin": 9,
+      "fin": 25,
+      "val": 5,
+      "grw": 0,
+      "moat": 9,
+      "inf": 5,
+      "cons": 2,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 176.57,
+      "upside": 9.2,
+      "pe": 10.4
+    },
+    {
+      "ticker": "D",
+      "name": "Dominion Energy",
+      "score": 48,
+      "fin": 7,
       "val": 3,
-      "grw": 14,
-      "moat": 6,
+      "grw": 20,
+      "moat": 4,
       "inf": 7,
       "cons": 7,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 105.07,
-      "upside": 12.0,
-      "pe": 105.1
-    },
-    {
-      "ticker": "FDS",
-      "name": "FactSet",
-      "score": 48,
-      "fin": 18,
-      "val": 3,
-      "grw": 7,
-      "moat": 13,
-      "inf": 5,
-      "cons": 0,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 295.31,
-      "upside": 6.8,
-      "pe": 20.3
-    },
-    {
-      "ticker": "JCI",
-      "name": "Johnson Controls",
-      "score": 48,
-      "fin": 15,
-      "val": 4,
-      "grw": 9,
-      "moat": 11,
-      "inf": 5,
-      "cons": 4,
       "tim": 0,
       "verdict": "회피",
-      "price": 140.51,
-      "upside": 19.9,
-      "pe": 29.2
+      "price": 65.38,
+      "upside": 8.9,
+      "pe": 21.6
+    },
+    {
+      "ticker": "FDX",
+      "name": "FedEx",
+      "score": 48,
+      "fin": 15,
+      "val": 7,
+      "grw": 9,
+      "moat": 7,
+      "inf": 5,
+      "cons": 5,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 301.16,
+      "upside": 18.6,
+      "pe": 16.2
     },
     {
       "ticker": "KKR",
@@ -6777,25 +6841,9 @@
       "cons": 10,
       "tim": 0,
       "verdict": "회피",
-      "price": 89.44,
-      "upside": 35.6,
-      "pe": 26.2
-    },
-    {
-      "ticker": "LOW",
-      "name": "Lowe's",
-      "score": 48,
-      "fin": 11,
-      "val": 5,
-      "grw": 11,
-      "moat": 7,
-      "inf": 7,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 215.64,
-      "upside": 16.0,
-      "pe": 18.1
+      "price": 92.24,
+      "upside": 31.5,
+      "pe": 27.0
     },
     {
       "ticker": "MRNA",
@@ -6809,8 +6857,8 @@
       "cons": 2,
       "tim": 5,
       "verdict": "회피",
-      "price": 242.05,
-      "upside": -34.6,
+      "price": 240.76,
+      "upside": -31.0,
       "pe": null
     },
     {
@@ -6825,57 +6873,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 339.24,
-      "upside": 17.6,
-      "pe": 17.5
-    },
-    {
-      "ticker": "TSCO",
-      "name": "Tractor Supply",
-      "score": 48,
-      "fin": 7,
-      "val": 4,
-      "grw": 7,
-      "moat": 13,
-      "inf": 8,
-      "cons": 4,
-      "tim": 5,
-      "verdict": "회피",
-      "price": 35.7,
-      "upside": 4.7,
-      "pe": 19.2
-    },
-    {
-      "ticker": "UHS",
-      "name": "Universal Health Services",
-      "score": 48,
-      "fin": 13,
-      "val": 10,
-      "grw": 7,
-      "moat": 9,
-      "inf": 5,
-      "cons": 2,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 182.51,
-      "upside": 7.5,
-      "pe": 7.9
-    },
-    {
-      "ticker": "APD",
-      "name": "Air Products",
-      "score": 47,
-      "fin": 8,
-      "val": 3,
-      "grw": 16,
-      "moat": 4,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 288.83,
-      "upside": 20.1,
-      "pe": 120.8
+      "price": 340.58,
+      "upside": 17.2,
+      "pe": 17.6
     },
     {
       "ticker": "CNP",
@@ -6889,9 +6889,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "회피",
-      "price": 39.38,
-      "upside": 12.5,
-      "pe": 22.6
+      "price": 39.77,
+      "upside": 11.4,
+      "pe": 22.9
     },
     {
       "ticker": "CHTR",
@@ -6905,25 +6905,9 @@
       "cons": 2,
       "tim": 4,
       "verdict": "회피",
-      "price": 173.14,
-      "upside": -5.8,
-      "pe": 16.3
-    },
-    {
-      "ticker": "CMG",
-      "name": "Chipotle Mexican Grill",
-      "score": 47,
-      "fin": 9,
-      "val": 1,
-      "grw": 7,
-      "moat": 13,
-      "inf": 8,
-      "cons": 4,
-      "tim": 5,
-      "verdict": "회피",
-      "price": 34.59,
-      "upside": 19.5,
-      "pe": 32.3
+      "price": 183.91,
+      "upside": -9.4,
+      "pe": 17.3
     },
     {
       "ticker": "ED",
@@ -6937,9 +6921,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "회피",
-      "price": 113.86,
-      "upside": 0.4,
-      "pe": 18.3
+      "price": 114.96,
+      "upside": -0.6,
+      "pe": 18.5
     },
     {
       "ticker": "DRI",
@@ -6953,9 +6937,25 @@
       "cons": 4,
       "tim": 5,
       "verdict": "회피",
-      "price": 231.51,
-      "upside": 5.5,
-      "pe": 22.5
+      "price": 245.37,
+      "upside": -0.4,
+      "pe": 23.8
+    },
+    {
+      "ticker": "EL",
+      "name": "Estée Lauder Companies (The)",
+      "score": 47,
+      "fin": 9,
+      "val": 2,
+      "grw": 14,
+      "moat": 6,
+      "inf": 7,
+      "cons": 7,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 107.63,
+      "upside": 9.4,
+      "pe": 107.6
     },
     {
       "ticker": "FE",
@@ -6969,9 +6969,9 @@
       "cons": 9,
       "tim": 0,
       "verdict": "회피",
-      "price": 44.49,
-      "upside": 15.8,
-      "pe": 21.7
+      "price": 44.68,
+      "upside": 15.3,
+      "pe": 21.6
     },
     {
       "ticker": "HSIC",
@@ -6985,9 +6985,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "회피",
-      "price": 84.25,
-      "upside": 15.5,
-      "pe": 23.1
+      "price": 85.19,
+      "upside": 14.1,
+      "pe": 23.3
     },
     {
       "ticker": "HPQ",
@@ -7001,9 +7001,9 @@
       "cons": 0,
       "tim": 2,
       "verdict": "회피",
-      "price": 28.98,
-      "upside": -3.9,
-      "pe": 11.1
+      "price": 29.85,
+      "upside": -6.7,
+      "pe": 11.4
     },
     {
       "ticker": "LULU",
@@ -7017,9 +7017,25 @@
       "cons": 0,
       "tim": 0,
       "verdict": "회피",
-      "price": 92.37,
-      "upside": 2.8,
-      "pe": 8.2
+      "price": 90.66,
+      "upside": 4.8,
+      "pe": 8.0
+    },
+    {
+      "ticker": "MTB",
+      "name": "M&T Bank",
+      "score": 47,
+      "fin": 14,
+      "val": 10,
+      "grw": 9,
+      "moat": 7,
+      "inf": 5,
+      "cons": 2,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 188.84,
+      "upside": 29.6,
+      "pe": 9.9
     },
     {
       "ticker": "PYPL",
@@ -7033,25 +7049,9 @@
       "cons": 0,
       "tim": 2,
       "verdict": "회피",
-      "price": 54.24,
-      "upside": 5.2,
-      "pe": 10.4
-    },
-    {
-      "ticker": "PNR",
-      "name": "Pentair",
-      "score": 47,
-      "fin": 19,
-      "val": 5,
-      "grw": 0,
-      "moat": 9,
-      "inf": 8,
-      "cons": 4,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 65.39,
-      "upside": 15.6,
-      "pe": 17.8
+      "price": 55.37,
+      "upside": 3.1,
+      "pe": 10.6
     },
     {
       "ticker": "PHM",
@@ -7065,9 +7065,9 @@
       "cons": 4,
       "tim": 0,
       "verdict": "회피",
-      "price": 115.14,
-      "upside": 17.2,
-      "pe": 12.8
+      "price": 113.96,
+      "upside": 18.5,
+      "pe": 12.7
     },
     {
       "ticker": "SO",
@@ -7081,9 +7081,25 @@
       "cons": 7,
       "tim": 0,
       "verdict": "회피",
-      "price": 91.7,
-      "upside": 7.7,
-      "pe": 20.9
+      "price": 91.78,
+      "upside": 7.6,
+      "pe": 21.0
+    },
+    {
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "score": 47,
+      "fin": 11,
+      "val": 0,
+      "grw": 7,
+      "moat": 7,
+      "inf": 10,
+      "cons": 7,
+      "tim": 5,
+      "verdict": "회피",
+      "price": 104.88,
+      "upside": 6.4,
+      "pe": 47.5
     },
     {
       "ticker": "SYK",
@@ -7097,8 +7113,8 @@
       "cons": 4,
       "tim": 0,
       "verdict": "회피",
-      "price": 290.88,
-      "upside": 16.4,
+      "price": 290.35,
+      "upside": 16.7,
       "pe": 30.9
     },
     {
@@ -7113,8 +7129,8 @@
       "cons": 2,
       "tim": 5,
       "verdict": "회피",
-      "price": 109.16,
-      "upside": 6.2,
+      "price": 109.9,
+      "upside": 5.5,
       "pe": 21.2
     },
     {
@@ -7129,8 +7145,8 @@
       "cons": 6,
       "tim": 5,
       "verdict": "회피",
-      "price": 19.6,
-      "upside": 12.7,
+      "price": 19.74,
+      "upside": 11.9,
       "pe": null
     },
     {
@@ -7145,9 +7161,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "회피",
-      "price": 82.15,
-      "upside": 38.4,
-      "pe": 23.2
+      "price": 81.77,
+      "upside": 38.6,
+      "pe": 23.1
     },
     {
       "ticker": "AEE",
@@ -7161,25 +7177,25 @@
       "cons": 7,
       "tim": 0,
       "verdict": "회피",
-      "price": 106.76,
+      "price": 106.72,
       "upside": 12.4,
       "pe": 18.6
     },
     {
-      "ticker": "BRO",
-      "name": "Brown & Brown",
+      "ticker": "BF-B",
+      "name": "Brown–Forman",
       "score": 46,
-      "fin": 18,
-      "val": 3,
-      "grw": 7,
-      "moat": 4,
-      "inf": 7,
-      "cons": 5,
+      "fin": 20,
+      "val": 4,
+      "grw": 4,
+      "moat": 11,
+      "inf": 5,
+      "cons": 0,
       "tim": 2,
       "verdict": "회피",
-      "price": 71.37,
-      "upside": 6.9,
-      "pe": 22.6
+      "price": 27.36,
+      "upside": 5.9,
+      "pe": 17.9
     },
     {
       "ticker": "GILD",
@@ -7193,8 +7209,8 @@
       "cons": 5,
       "tim": 2,
       "verdict": "회피",
-      "price": 154.56,
-      "upside": 15.3,
+      "price": 156.56,
+      "upside": 13.8,
       "pe": null
     },
     {
@@ -7209,9 +7225,9 @@
       "cons": 4,
       "tim": 2,
       "verdict": "회피",
-      "price": 85.68,
-      "upside": 27.9,
-      "pe": 153.0
+      "price": 87.83,
+      "upside": 24.8,
+      "pe": 156.8
     },
     {
       "ticker": "HST",
@@ -7225,8 +7241,8 @@
       "cons": 4,
       "tim": 2,
       "verdict": "회피",
-      "price": 24.01,
-      "upside": 12.2,
+      "price": 24.03,
+      "upside": 12.1,
       "pe": 17.8
     },
     {
@@ -7241,9 +7257,41 @@
       "cons": 5,
       "tim": 2,
       "verdict": "회피",
-      "price": 537.23,
-      "upside": 17.4,
-      "pe": 40.4
+      "price": 545.24,
+      "upside": 15.7,
+      "pe": 41.0
+    },
+    {
+      "ticker": "MGM",
+      "name": "MGM Resorts",
+      "score": 46,
+      "fin": 7,
+      "val": 11,
+      "grw": 3,
+      "moat": 11,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 33.56,
+      "upside": 10.7,
+      "pe": 12.9
+    },
+    {
+      "ticker": "SBAC",
+      "name": "SBA Communications",
+      "score": 46,
+      "fin": 14,
+      "val": 9,
+      "grw": 0,
+      "moat": 9,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 188.19,
+      "upside": 18.0,
+      "pe": 20.3
     },
     {
       "ticker": "VTR",
@@ -7257,9 +7305,9 @@
       "cons": 5,
       "tim": 4,
       "verdict": "회피",
-      "price": 89.64,
-      "upside": 12.1,
-      "pe": 172.4
+      "price": 89.71,
+      "upside": 12.0,
+      "pe": 172.5
     },
     {
       "ticker": "VICI",
@@ -7273,8 +7321,8 @@
       "cons": 4,
       "tim": 0,
       "verdict": "회피",
-      "price": 23.6,
-      "upside": 24.1,
+      "price": 23.48,
+      "upside": 24.7,
       "pe": 10.9
     },
     {
@@ -7289,9 +7337,9 @@
       "cons": 0,
       "tim": 2,
       "verdict": "회피",
-      "price": 71.68,
-      "upside": -1.1,
-      "pe": 15.2
+      "price": 72.42,
+      "upside": -2.1,
+      "pe": 15.3
     },
     {
       "ticker": "ABT",
@@ -7305,9 +7353,25 @@
       "cons": 5,
       "tim": 2,
       "verdict": "회피",
-      "price": 103.69,
-      "upside": 15.0,
-      "pe": 38.7
+      "price": 104.93,
+      "upside": 13.7,
+      "pe": 39.2
+    },
+    {
+      "ticker": "APD",
+      "name": "Air Products",
+      "score": 45,
+      "fin": 8,
+      "val": 1,
+      "grw": 16,
+      "moat": 4,
+      "inf": 7,
+      "cons": 9,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 289.32,
+      "upside": 19.9,
+      "pe": 121.1
     },
     {
       "ticker": "ATO",
@@ -7321,9 +7385,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 162.72,
-      "upside": 13.2,
-      "pe": 19.3
+      "price": 162.99,
+      "upside": 13.1,
+      "pe": 19.4
     },
     {
       "ticker": "BAC",
@@ -7337,25 +7401,25 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 46.11,
-      "upside": 33.2,
-      "pe": 10.9
+      "price": 46.56,
+      "upside": 31.9,
+      "pe": 11.1
     },
     {
-      "ticker": "DTE",
-      "name": "DTE Energy",
+      "ticker": "BAX",
+      "name": "Baxter International",
       "score": 45,
-      "fin": 2,
-      "val": 6,
-      "grw": 14,
-      "moat": 7,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
+      "fin": 9,
+      "val": 7,
+      "grw": 10,
+      "moat": 4,
+      "inf": 8,
+      "cons": 2,
+      "tim": 5,
       "verdict": "회피",
-      "price": 133.87,
-      "upside": 14.8,
-      "pe": 20.6
+      "price": 25.75,
+      "upside": 6.9,
+      "pe": null
     },
     {
       "ticker": "FISV",
@@ -7369,25 +7433,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 48.84,
-      "upside": 34.1,
+      "price": 48.97,
+      "upside": 33.7,
       "pe": null
-    },
-    {
-      "ticker": "MGM",
-      "name": "MGM Resorts",
-      "score": 45,
-      "fin": 7,
-      "val": 10,
-      "grw": 3,
-      "moat": 11,
-      "inf": 8,
-      "cons": 4,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 34.1,
-      "upside": 9.0,
-      "pe": 13.1
     },
     {
       "ticker": "NVR",
@@ -7401,9 +7449,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 5015.57,
-      "upside": 24.2,
-      "pe": 13.9
+      "price": 4857.2,
+      "upside": 28.3,
+      "pe": 13.4
     },
     {
       "ticker": "SHW",
@@ -7417,9 +7465,9 @@
       "cons": 4,
       "tim": 2,
       "verdict": "회피",
-      "price": 336.5,
-      "upside": 11.6,
-      "pe": 31.0
+      "price": 340.77,
+      "upside": 10.2,
+      "pe": 31.3
     },
     {
       "ticker": "SYF",
@@ -7433,25 +7481,9 @@
       "cons": 4,
       "tim": 0,
       "verdict": "회피",
-      "price": 61.82,
-      "upside": 38.1,
+      "price": 62.54,
+      "upside": 36.5,
       "pe": 6.5
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive",
-      "score": 45,
-      "fin": 13,
-      "val": 11,
-      "grw": 3,
-      "moat": 6,
-      "inf": 5,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 205.49,
-      "upside": 41.2,
-      "pe": null
     },
     {
       "ticker": "TSN",
@@ -7465,25 +7497,9 @@
       "cons": 4,
       "tim": 5,
       "verdict": "회피",
-      "price": 62.32,
-      "upside": 10.5,
-      "pe": 48.7
-    },
-    {
-      "ticker": "VYLR",
-      "name": "Vylor",
-      "score": 45,
-      "fin": 21,
-      "val": 5,
-      "grw": 3,
-      "moat": 4,
-      "inf": 5,
-      "cons": 7,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 67.33,
-      "upside": 26.2,
-      "pe": 336.6
+      "price": 62.48,
+      "upside": 10.2,
+      "pe": 48.8
     },
     {
       "ticker": "ZBH",
@@ -7497,25 +7513,9 @@
       "cons": 2,
       "tim": 5,
       "verdict": "회피",
-      "price": 104.14,
-      "upside": 13.4,
-      "pe": 26.8
-    },
-    {
-      "ticker": "RIVN",
-      "name": "Rivian",
-      "score": 45,
-      "fin": 7,
-      "val": 9,
-      "grw": 16,
-      "moat": 4,
-      "inf": 5,
-      "cons": 4,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 11.82,
-      "upside": 50.5,
-      "pe": null
+      "price": 103.7,
+      "upside": 13.8,
+      "pe": 26.7
     },
     {
       "ticker": "BALL",
@@ -7529,41 +7529,9 @@
       "cons": 7,
       "tim": 2,
       "verdict": "회피",
-      "price": 61.98,
-      "upside": 19.5,
-      "pe": 31.1
-    },
-    {
-      "ticker": "BF-B",
-      "name": "Brown–Forman",
-      "score": 44,
-      "fin": 20,
-      "val": 4,
-      "grw": 4,
-      "moat": 11,
-      "inf": 5,
-      "cons": 0,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 27.14,
-      "upside": 6.7,
-      "pe": 17.7
-    },
-    {
-      "ticker": "ECL",
-      "name": "Ecolab",
-      "score": 44,
-      "fin": 11,
-      "val": 1,
-      "grw": 9,
-      "moat": 11,
-      "inf": 5,
-      "cons": 5,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 298.8,
-      "upside": 16.3,
-      "pe": 40.7
+      "price": 62.34,
+      "upside": 18.8,
+      "pe": 31.3
     },
     {
       "ticker": "FERG",
@@ -7577,8 +7545,8 @@
       "cons": 5,
       "tim": 2,
       "verdict": "회피",
-      "price": 239.01,
-      "upside": 22.2,
+      "price": 239.33,
+      "upside": 22.0,
       "pe": 22.6
     },
     {
@@ -7593,9 +7561,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 178.92,
-      "upside": 18.5,
-      "pe": 26.1
+      "price": 180.94,
+      "upside": 17.2,
+      "pe": 26.4
     },
     {
       "ticker": "WMT",
@@ -7609,9 +7577,9 @@
       "cons": 5,
       "tim": 2,
       "verdict": "회피",
-      "price": 120.12,
-      "upside": 13.9,
-      "pe": 45.7
+      "price": 121.78,
+      "upside": 12.3,
+      "pe": 46.3
     },
     {
       "ticker": "ZTS",
@@ -7625,9 +7593,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 78.7,
-      "upside": 14.5,
-      "pe": 13.4
+      "price": 80.33,
+      "upside": 12.1,
+      "pe": 13.7
     },
     {
       "ticker": "HIMS",
@@ -7641,8 +7609,8 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 12.99,
-      "upside": 73.2,
+      "price": 13.31,
+      "upside": 69.0,
       "pe": null
     },
     {
@@ -7657,9 +7625,25 @@
       "cons": 7,
       "tim": 0,
       "verdict": "회피",
-      "price": 152.2,
-      "upside": 52.9,
-      "pe": 15.7
+      "price": 156.34,
+      "upside": 48.8,
+      "pe": 16.1
+    },
+    {
+      "ticker": "FDXF",
+      "name": "FedEx Freight",
+      "score": 43,
+      "fin": 6,
+      "val": 3,
+      "grw": 7,
+      "moat": 13,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 121.02,
+      "upside": 19.2,
+      "pe": 35.5
     },
     {
       "ticker": "SJM",
@@ -7673,25 +7657,25 @@
       "cons": 7,
       "tim": 2,
       "verdict": "회피",
-      "price": 123.8,
-      "upside": 15.7,
-      "pe": 56.3
+      "price": 125.51,
+      "upside": 14.2,
+      "pe": 57.0
     },
     {
-      "ticker": "AOS",
-      "name": "A. O. Smith",
-      "score": 42,
-      "fin": 21,
-      "val": 5,
-      "grw": 0,
-      "moat": 11,
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive",
+      "score": 43,
+      "fin": 13,
+      "val": 9,
+      "grw": 3,
+      "moat": 6,
       "inf": 5,
-      "cons": 0,
+      "cons": 7,
       "tim": 0,
       "verdict": "회피",
-      "price": 60.52,
-      "upside": 10.2,
-      "pe": 16.9
+      "price": 210.01,
+      "upside": 38.2,
+      "pe": null
     },
     {
       "ticker": "L",
@@ -7705,9 +7689,41 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 102.53,
+      "price": 103.13,
       "upside": null,
-      "pe": 14.2
+      "pe": 14.3
+    },
+    {
+      "ticker": "PNR",
+      "name": "Pentair",
+      "score": 42,
+      "fin": 19,
+      "val": 5,
+      "grw": 0,
+      "moat": 9,
+      "inf": 5,
+      "cons": 4,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 64.69,
+      "upside": 16.9,
+      "pe": 17.6
+    },
+    {
+      "ticker": "TSCO",
+      "name": "Tractor Supply",
+      "score": 42,
+      "fin": 7,
+      "val": 4,
+      "grw": 7,
+      "moat": 13,
+      "inf": 5,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 35.46,
+      "upside": 5.5,
+      "pe": 19.1
     },
     {
       "ticker": "VMC",
@@ -7721,9 +7737,57 @@
       "cons": 5,
       "tim": 4,
       "verdict": "회피",
-      "price": 277.35,
-      "upside": 15.6,
-      "pe": 32.0
+      "price": 276.44,
+      "upside": 16.0,
+      "pe": 31.9
+    },
+    {
+      "ticker": "VYLR",
+      "name": "Vylor",
+      "score": 42,
+      "fin": 21,
+      "val": 5,
+      "grw": 3,
+      "moat": 4,
+      "inf": 5,
+      "cons": 4,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 66.88,
+      "upside": 27.0,
+      "pe": 334.4
+    },
+    {
+      "ticker": "WY",
+      "name": "Weyerhaeuser",
+      "score": 42,
+      "fin": 11,
+      "val": 10,
+      "grw": 7,
+      "moat": 4,
+      "inf": 5,
+      "cons": 5,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 18.98,
+      "upside": 40.3,
+      "pe": 30.1
+    },
+    {
+      "ticker": "AOS",
+      "name": "A. O. Smith",
+      "score": 41,
+      "fin": 21,
+      "val": 4,
+      "grw": 0,
+      "moat": 11,
+      "inf": 5,
+      "cons": 0,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 60.86,
+      "upside": 9.6,
+      "pe": 17.0
     },
     {
       "ticker": "AMCR",
@@ -7737,8 +7801,8 @@
       "cons": 4,
       "tim": 0,
       "verdict": "회피",
-      "price": 40.48,
-      "upside": 21.6,
+      "price": 40.55,
+      "upside": 21.4,
       "pe": 17.4
     },
     {
@@ -7753,8 +7817,8 @@
       "cons": 3,
       "tim": 5,
       "verdict": "회피",
-      "price": 153.58,
-      "upside": -7.0,
+      "price": 153.86,
+      "upside": -7.2,
       "pe": 26.6
     },
     {
@@ -7769,57 +7833,9 @@
       "cons": 4,
       "tim": 2,
       "verdict": "회피",
-      "price": 137.89,
-      "upside": 17.0,
-      "pe": 139.3
-    },
-    {
-      "ticker": "SW",
-      "name": "Smurfit Westrock",
-      "score": 41,
-      "fin": 13,
-      "val": 9,
-      "grw": 5,
-      "moat": 4,
-      "inf": 5,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 37.58,
-      "upside": 42.3,
-      "pe": 43.7
-    },
-    {
-      "ticker": "SBUX",
-      "name": "Starbucks",
-      "score": 41,
-      "fin": 11,
-      "val": 0,
-      "grw": 7,
-      "moat": 7,
-      "inf": 7,
-      "cons": 7,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 102.78,
-      "upside": 8.6,
-      "pe": 46.5
-    },
-    {
-      "ticker": "WY",
-      "name": "Weyerhaeuser",
-      "score": 41,
-      "fin": 11,
-      "val": 9,
-      "grw": 7,
-      "moat": 4,
-      "inf": 5,
-      "cons": 5,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 19.13,
-      "upside": 39.2,
-      "pe": 30.4
+      "price": 136.02,
+      "upside": 18.7,
+      "pe": 137.4
     },
     {
       "ticker": "CCI",
@@ -7833,25 +7849,25 @@
       "cons": 4,
       "tim": 5,
       "verdict": "회피",
-      "price": 88.11,
-      "upside": 7.4,
-      "pe": 35.4
+      "price": 90.03,
+      "upside": 5.1,
+      "pe": 36.2
     },
     {
-      "ticker": "FDXF",
-      "name": "FedEx Freight",
+      "ticker": "GIS",
+      "name": "General Mills",
       "score": 40,
-      "fin": 6,
-      "val": 5,
+      "fin": 9,
+      "val": 8,
       "grw": 7,
-      "moat": 13,
-      "inf": 5,
-      "cons": 4,
+      "moat": 4,
+      "inf": 7,
+      "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 119.96,
-      "upside": 20.3,
-      "pe": 35.2
+      "price": 29.93,
+      "upside": 14.3,
+      "pe": null
     },
     {
       "ticker": "IP",
@@ -7865,9 +7881,25 @@
       "cons": 7,
       "tim": 0,
       "verdict": "회피",
-      "price": 29.35,
-      "upside": 28.8,
+      "price": 29.15,
+      "upside": 28.0,
       "pe": null
+    },
+    {
+      "ticker": "SW",
+      "name": "Smurfit Westrock",
+      "score": 40,
+      "fin": 13,
+      "val": 8,
+      "grw": 5,
+      "moat": 4,
+      "inf": 5,
+      "cons": 5,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 38.15,
+      "upside": 39.4,
+      "pe": 44.4
     },
     {
       "ticker": "SOLV",
@@ -7881,41 +7913,57 @@
       "cons": 6,
       "tim": 5,
       "verdict": "회피",
-      "price": 86.62,
-      "upside": 14.7,
-      "pe": 97.3
+      "price": 88.56,
+      "upside": 12.2,
+      "pe": 99.5
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "score": 39,
+      "fin": 20,
+      "val": 0,
+      "grw": 0,
+      "moat": 4,
+      "inf": 8,
+      "cons": 2,
+      "tim": 5,
+      "verdict": "회피",
+      "price": 393.33,
+      "upside": 3.4,
+      "pe": 437.0
     },
     {
       "ticker": "AKAM",
       "name": "Akamai Technologies",
-      "score": 39,
+      "score": 38,
       "fin": 9,
-      "val": 1,
+      "val": 0,
       "grw": 7,
       "moat": 6,
       "inf": 8,
       "cons": 4,
       "tim": 4,
       "verdict": "회피",
-      "price": 112.42,
-      "upside": 14.2,
-      "pe": 43.7
+      "price": 119.17,
+      "upside": 7.7,
+      "pe": 46.4
     },
     {
-      "ticker": "BAX",
-      "name": "Baxter International",
-      "score": 39,
-      "fin": 9,
-      "val": 7,
-      "grw": 10,
-      "moat": 4,
+      "ticker": "NKE",
+      "name": "Nike, Inc.",
+      "score": 38,
+      "fin": 17,
+      "val": 5,
+      "grw": 0,
+      "moat": 11,
       "inf": 5,
-      "cons": 2,
-      "tim": 2,
+      "cons": 0,
+      "tim": 0,
       "verdict": "회피",
-      "price": 25.5,
-      "upside": 8.0,
-      "pe": null
+      "price": 31.75,
+      "upside": 13.7,
+      "pe": 15.3
     },
     {
       "ticker": "REG",
@@ -7929,9 +7977,9 @@
       "cons": 4,
       "tim": 0,
       "verdict": "회피",
-      "price": 73.01,
-      "upside": 15.3,
-      "pe": 26.2
+      "price": 72.72,
+      "upside": 15.7,
+      "pe": 26.1
     },
     {
       "ticker": "APO",
@@ -7945,8 +7993,8 @@
       "cons": 6,
       "tim": 0,
       "verdict": "회피",
-      "price": 113.34,
-      "upside": 28.7,
+      "price": 114.12,
+      "upside": 27.9,
       "pe": null
     },
     {
@@ -7961,41 +8009,9 @@
       "cons": 0,
       "tim": 0,
       "verdict": "회피",
-      "price": 132.35,
-      "upside": 10.9,
-      "pe": 13.5
-    },
-    {
-      "ticker": "MAA",
-      "name": "Mid-America Apartment Communities",
-      "score": 37,
-      "fin": 14,
-      "val": 0,
-      "grw": 5,
-      "moat": 6,
-      "inf": 8,
-      "cons": 2,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 117.86,
-      "upside": 9.9,
-      "pe": 35.7
-    },
-    {
-      "ticker": "NKE",
-      "name": "Nike, Inc.",
-      "score": 37,
-      "fin": 17,
-      "val": 4,
-      "grw": 0,
-      "moat": 11,
-      "inf": 5,
-      "cons": 0,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 34.01,
-      "upside": 6.9,
-      "pe": 16.4
+      "price": 130.6,
+      "upside": 12.3,
+      "pe": 13.3
     },
     {
       "ticker": "PCG",
@@ -8009,8 +8025,8 @@
       "cons": 4,
       "tim": 2,
       "verdict": "회피",
-      "price": 14.74,
-      "upside": 22.3,
+      "price": 14.72,
+      "upside": 22.5,
       "pe": 10.9
     },
     {
@@ -8025,9 +8041,25 @@
       "cons": 0,
       "tim": 0,
       "verdict": "회피",
-      "price": 113.31,
-      "upside": 7.4,
-      "pe": 16.5
+      "price": 113.63,
+      "upside": 7.1,
+      "pe": 16.6
+    },
+    {
+      "ticker": "ARES",
+      "name": "Ares Management",
+      "score": 36,
+      "fin": 9,
+      "val": 1,
+      "grw": 0,
+      "moat": 9,
+      "inf": 8,
+      "cons": 4,
+      "tim": 5,
+      "verdict": "회피",
+      "price": 128.29,
+      "upside": 16.3,
+      "pe": 105.2
     },
     {
       "ticker": "EIX",
@@ -8041,25 +8073,9 @@
       "cons": 0,
       "tim": 2,
       "verdict": "회피",
-      "price": 63.33,
-      "upside": 0.8,
-      "pe": 6.7
-    },
-    {
-      "ticker": "MOS",
-      "name": "Mosaic Company (The)",
-      "score": 36,
-      "fin": 6,
-      "val": 9,
-      "grw": 3,
-      "moat": 4,
-      "inf": 8,
-      "cons": 4,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 20.62,
-      "upside": 20.7,
-      "pe": null
+      "price": 63.7,
+      "upside": 0.2,
+      "pe": 6.8
     },
     {
       "ticker": "PNW",
@@ -8073,9 +8089,9 @@
       "cons": 5,
       "tim": 0,
       "verdict": "회피",
-      "price": 98.76,
-      "upside": 9.6,
-      "pe": 18.6
+      "price": 98.59,
+      "upside": 9.8,
+      "pe": 18.5
     },
     {
       "ticker": "SKYD",
@@ -8089,8 +8105,8 @@
       "cons": 2,
       "tim": 2,
       "verdict": "회피",
-      "price": 8.45,
-      "upside": 4.0,
+      "price": 8.35,
+      "upside": 5.3,
       "pe": null
     },
     {
@@ -8105,8 +8121,8 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 38.49,
-      "upside": 13.2,
+      "price": 38.42,
+      "upside": 10.2,
       "pe": null
     },
     {
@@ -8121,25 +8137,25 @@
       "cons": 6,
       "tim": 0,
       "verdict": "회피",
-      "price": 79.23,
-      "upside": 24.5,
-      "pe": 226.4
+      "price": 79.3,
+      "upside": 24.8,
+      "pe": 226.6
     },
     {
-      "ticker": "LEN",
-      "name": "Lennar",
+      "ticker": "MOS",
+      "name": "Mosaic Company (The)",
       "score": 34,
-      "fin": 17,
-      "val": 6,
-      "grw": 0,
-      "moat": 6,
-      "inf": 5,
-      "cons": 0,
-      "tim": 0,
+      "fin": 6,
+      "val": 7,
+      "grw": 3,
+      "moat": 4,
+      "inf": 8,
+      "cons": 4,
+      "tim": 2,
       "verdict": "회피",
-      "price": 66.09,
-      "upside": 15.3,
-      "pe": 12.6
+      "price": 21.41,
+      "upside": 16.2,
+      "pe": null
     },
     {
       "ticker": "HRL",
@@ -8153,9 +8169,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 18.48,
-      "upside": 14.0,
-      "pe": 29.8
+      "price": 18.31,
+      "upside": 15.0,
+      "pe": 29.5
     },
     {
       "ticker": "KHC",
@@ -8169,9 +8185,25 @@
       "cons": 0,
       "tim": 0,
       "verdict": "회피",
-      "price": 23.5,
+      "price": 23.49,
       "upside": 7.1,
       "pe": null
+    },
+    {
+      "ticker": "MAA",
+      "name": "Mid-America Apartment Communities",
+      "score": 33,
+      "fin": 14,
+      "val": 1,
+      "grw": 5,
+      "moat": 6,
+      "inf": 5,
+      "cons": 2,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 117.0,
+      "upside": 10.6,
+      "pe": 35.5
     },
     {
       "ticker": "TFC",
@@ -8185,9 +8217,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 41.88,
-      "upside": 26.0,
-      "pe": 10.8
+      "price": 42.1,
+      "upside": 24.8,
+      "pe": 10.9
     },
     {
       "ticker": "PFE",
@@ -8201,9 +8233,9 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 26.01,
-      "upside": 15.3,
-      "pe": 37.2
+      "price": 25.79,
+      "upside": 16.0,
+      "pe": 36.8
     },
     {
       "ticker": "SWKS",
@@ -8217,41 +8249,9 @@
       "cons": 0,
       "tim": 2,
       "verdict": "회피",
-      "price": 78.69,
-      "upside": 1.6,
-      "pe": 69.0
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "score": 31,
-      "fin": 20,
-      "val": 0,
-      "grw": 0,
-      "moat": 4,
-      "inf": 5,
-      "cons": 2,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 376.03,
-      "upside": 8.2,
-      "pe": 417.8
-    },
-    {
-      "ticker": "ARES",
-      "name": "Ares Management",
-      "score": 30,
-      "fin": 9,
-      "val": 1,
-      "grw": 0,
-      "moat": 9,
-      "inf": 5,
-      "cons": 4,
-      "tim": 2,
-      "verdict": "회피",
-      "price": 125.67,
-      "upside": 18.7,
-      "pe": 103.0
+      "price": 81.02,
+      "upside": -1.3,
+      "pe": 71.1
     },
     {
       "ticker": "ESS",
@@ -8265,9 +8265,25 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 270.56,
-      "upside": 9.4,
+      "price": 270.35,
+      "upside": 9.5,
       "pe": 50.2
+    },
+    {
+      "ticker": "GPC",
+      "name": "Genuine Parts Company",
+      "score": 30,
+      "fin": 11,
+      "val": 3,
+      "grw": 5,
+      "moat": 4,
+      "inf": 5,
+      "cons": 2,
+      "tim": 0,
+      "verdict": "회피",
+      "price": 115.2,
+      "upside": 20.3,
+      "pe": 443.1
     },
     {
       "ticker": "PRU",
@@ -8281,57 +8297,41 @@
       "cons": 0,
       "tim": 0,
       "verdict": "회피",
-      "price": 106.56,
-      "upside": 8.7,
-      "pe": 9.7
+      "price": 107.65,
+      "upside": 6.5,
+      "pe": 9.8
+    },
+    {
+      "ticker": "DE",
+      "name": "Deere & Company",
+      "score": 28,
+      "fin": 7,
+      "val": 1,
+      "grw": 0,
+      "moat": 9,
+      "inf": 5,
+      "cons": 4,
+      "tim": 2,
+      "verdict": "회피",
+      "price": 622.73,
+      "upside": 13.1,
+      "pe": 34.2
     },
     {
       "ticker": "EXC",
       "name": "Exelon",
-      "score": 29,
+      "score": 28,
       "fin": 6,
-      "val": 7,
+      "val": 6,
       "grw": 7,
       "moat": 4,
       "inf": 5,
       "cons": 0,
       "tim": 0,
       "verdict": "회피",
-      "price": 43.28,
-      "upside": 11.7,
-      "pe": 16.9
-    },
-    {
-      "ticker": "GIS",
-      "name": "General Mills",
-      "score": 28,
-      "fin": 11,
-      "val": 8,
-      "grw": 0,
-      "moat": 4,
-      "inf": 5,
-      "cons": 0,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 30.8,
-      "upside": 14.5,
-      "pe": null
-    },
-    {
-      "ticker": "GPC",
-      "name": "Genuine Parts Company",
-      "score": 28,
-      "fin": 11,
-      "val": 1,
-      "grw": 5,
-      "moat": 4,
-      "inf": 5,
-      "cons": 2,
-      "tim": 0,
-      "verdict": "회피",
-      "price": 115.74,
-      "upside": 19.8,
-      "pe": 445.2
+      "price": 43.43,
+      "upside": 10.0,
+      "pe": 17.0
     },
     {
       "ticker": "CMS",
@@ -8345,25 +8345,25 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 68.73,
-      "upside": 9.1,
-      "pe": 24.5
+      "price": 68.92,
+      "upside": 8.8,
+      "pe": 24.6
     },
     {
-      "ticker": "DE",
-      "name": "Deere & Company",
+      "ticker": "ES",
+      "name": "Eversource Energy",
       "score": 26,
-      "fin": 7,
-      "val": 1,
+      "fin": 6,
+      "val": 4,
       "grw": 0,
-      "moat": 9,
-      "inf": 5,
-      "cons": 4,
-      "tim": 0,
+      "moat": 6,
+      "inf": 8,
+      "cons": 0,
+      "tim": 2,
       "verdict": "회피",
-      "price": 613.52,
-      "upside": 14.8,
-      "pe": 34.6
+      "price": 69.81,
+      "upside": 4.9,
+      "pe": 18.4
     },
     {
       "ticker": "PEG",
@@ -8377,25 +8377,25 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 72.73,
-      "upside": 11.8,
-      "pe": 20.5
+      "price": 73.47,
+      "upside": 10.7,
+      "pe": 20.8
     },
     {
-      "ticker": "ES",
-      "name": "Eversource Energy",
-      "score": 21,
-      "fin": 6,
+      "ticker": "LEN",
+      "name": "Lennar",
+      "score": 23,
+      "fin": 10,
       "val": 4,
       "grw": 0,
-      "moat": 6,
+      "moat": 4,
       "inf": 5,
       "cons": 0,
       "tim": 0,
       "verdict": "회피",
-      "price": 69.04,
-      "upside": 6.0,
-      "pe": 18.2
+      "price": 64.02,
+      "upside": 9.4,
+      "pe": 18.6
     },
     {
       "ticker": "F",
@@ -8409,8 +8409,8 @@
       "cons": 2,
       "tim": 0,
       "verdict": "회피",
-      "price": 11.61,
-      "upside": 29.3,
+      "price": 11.86,
+      "upside": 26.6,
       "pe": null
     }
   ]

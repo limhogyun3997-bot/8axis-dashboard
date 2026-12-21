@@ -1,5 +1,5 @@
 {
-  "last_updated_kst": "2026-12-14 19:32 KST",
+  "last_updated_kst": "2026-12-21 10:53 KST",
   "version": "score-bt-1.0",
   "universe_size": 94,
   "n_observations": 4324,
@@ -8,67 +8,67 @@
     "buckets": [
       {
         "range": "0-2 (약)",
-        "n": 229,
-        "mean_ret": 1.27,
-        "win_rate": 46.3
+        "n": 231,
+        "mean_ret": 2.79,
+        "win_rate": 61.0
       },
       {
         "range": "3-4 (중하)",
-        "n": 1833,
-        "mean_ret": 2.29,
-        "win_rate": 56.9
+        "n": 1838,
+        "mean_ret": 2.53,
+        "win_rate": 57.9
       },
       {
         "range": "5-6 (중상)",
-        "n": 2090,
-        "mean_ret": 2.49,
-        "win_rate": 56.7
+        "n": 2060,
+        "mean_ret": 1.95,
+        "win_rate": 55.0
       },
       {
         "range": "7-8 (강)",
-        "n": 172,
-        "mean_ret": 2.78,
-        "win_rate": 62.2
+        "n": 195,
+        "mean_ret": 2.44,
+        "win_rate": 62.1
       }
     ],
-    "ic": 0.037,
-    "spread": 1.51
+    "ic": -0.015,
+    "spread": -0.35
   },
   "forward_3m": {
     "buckets": [
       {
         "range": "0-2 (약)",
-        "n": 229,
-        "mean_ret": 5.28,
-        "win_rate": 61.6
+        "n": 231,
+        "mean_ret": 6.16,
+        "win_rate": 64.1
       },
       {
         "range": "3-4 (중하)",
-        "n": 1833,
-        "mean_ret": 6.27,
-        "win_rate": 61.3
+        "n": 1838,
+        "mean_ret": 7.2,
+        "win_rate": 64.6
       },
       {
         "range": "5-6 (중상)",
-        "n": 2090,
-        "mean_ret": 6.49,
-        "win_rate": 61.6
+        "n": 2060,
+        "mean_ret": 6.01,
+        "win_rate": 58.9
       },
       {
         "range": "7-8 (강)",
-        "n": 172,
-        "mean_ret": 7.68,
-        "win_rate": 57.6
+        "n": 195,
+        "mean_ret": 7.05,
+        "win_rate": 60.5
       }
     ],
-    "ic": 0.022,
-    "spread": 2.39
+    "ic": -0.01,
+    "spread": 0.89
   },
   "axis_ic_1m": {
-    "구조": -0.064,
-    "가격": 0.094,
-    "시간": 0.014,
-    "유동성": 0.032
+    "구조": -0.044,
+    "가격": 0.068,
+    "시간": -0.038,
+    "유동성": -0.015
   },
   "note": "기술 4축만 검증(펀더는 과거 데이터 불가). 현재 구성종목 기반이라 생존편향 있음 — 절대수익보다 점수 버킷 간 상대 비교로 해석."
 }

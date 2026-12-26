@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T03:01:47.802254+00:00",
-  "last_updated_kst": "2026-12-25 12:01 KST",
+  "last_updated": "2026-12-26T02:54:11.888132+00:00",
+  "last_updated_kst": "2026-12-26 11:54 KST",
   "version": "tech-2.0",
   "universe": "S&P 500",
   "basis": "yfinance 일봉(1년) · 기술적 분석 2강 4대 축 · 유동성은 캔들 프록시(★)",
@@ -4621,24 +4621,6 @@
       "sector": "MidCap"
     },
     {
-      "struct": 0,
-      "price": 2,
-      "time": 2,
-      "liq": 2,
-      "score": 6,
-      "verdict": "분할 진입",
-      "d_struct": "하락추세(역배열)",
-      "d_price": "범위 하단(1%)·싸다",
-      "d_time": "과매도(RSI 32)·에너지 축적",
-      "d_liq": "긴 아래꼬리+회복(사냥 완료 가능)",
-      "close": 21.15,
-      "rsi": 32.2,
-      "range_pct": 1,
-      "ticker": "WHR",
-      "name": "Whirlpool Corporation",
-      "sector": "MidCap"
-    },
-    {
       "struct": 2,
       "price": 1,
       "time": 1,
@@ -9046,6 +9028,24 @@
       "range_pct": 38,
       "ticker": "CDRE",
       "name": "Cadre Holdings Inc. Common Stock",
+      "sector": "Russell2K"
+    },
+    {
+      "struct": 0,
+      "price": 2,
+      "time": 2,
+      "liq": 2,
+      "score": 6,
+      "verdict": "분할 진입",
+      "d_struct": "하락추세(역배열)",
+      "d_price": "범위 하단(1%)·싸다",
+      "d_time": "과매도(RSI 32)·에너지 축적",
+      "d_liq": "긴 아래꼬리+회복(사냥 완료 가능)",
+      "close": 21.15,
+      "rsi": 32.2,
+      "range_pct": 1,
+      "ticker": "WHR",
+      "name": "Whirlpool Corporation Common Stock",
       "sector": "Russell2K"
     },
     {
@@ -17311,6 +17311,24 @@
       "sector": "MidCap"
     },
     {
+      "struct": 2,
+      "price": 0,
+      "time": 2,
+      "liq": 1,
+      "score": 5,
+      "verdict": "분할 진입",
+      "d_struct": "상승추세(고점·저점 상승)",
+      "d_price": "범위 상단(77%)·비싸다",
+      "d_time": "과매도(RSI 21)·에너지 축적",
+      "d_liq": "중립",
+      "close": 43.95,
+      "rsi": 20.7,
+      "range_pct": 77,
+      "ticker": "LTH",
+      "name": "Life Time, Inc.",
+      "sector": "MidCap"
+    },
+    {
       "struct": 0,
       "price": 2,
       "time": 2,
@@ -18334,6 +18352,24 @@
       "range_pct": 63,
       "ticker": "SYNA",
       "name": "Synaptics",
+      "sector": "MidCap"
+    },
+    {
+      "struct": 2,
+      "price": 0,
+      "time": 1,
+      "liq": 2,
+      "score": 5,
+      "verdict": "분할 진입",
+      "d_struct": "상승추세(정배열)",
+      "d_price": "범위 상단(90%)·비싸다",
+      "d_time": "중립(RSI 39)",
+      "d_liq": "긴 아래꼬리+회복(사냥 완료 가능)",
+      "close": 65.91,
+      "rsi": 38.6,
+      "range_pct": 90,
+      "ticker": "TGTX",
+      "name": "Morrisville, North Carolina",
       "sector": "MidCap"
     },
     {
@@ -20857,24 +20893,6 @@
       "sector": "SmallCap"
     },
     {
-      "struct": 2,
-      "price": 0,
-      "time": 2,
-      "liq": 1,
-      "score": 5,
-      "verdict": "분할 진입",
-      "d_struct": "상승추세(고점·저점 상승)",
-      "d_price": "범위 상단(77%)·비싸다",
-      "d_time": "과매도(RSI 21)·에너지 축적",
-      "d_liq": "중립",
-      "close": 43.95,
-      "rsi": 20.7,
-      "range_pct": 77,
-      "ticker": "LTH",
-      "name": "Chanhassen, Minnesota",
-      "sector": "SmallCap"
-    },
-    {
       "struct": 1,
       "price": 1,
       "time": 1,
@@ -22420,24 +22438,6 @@
       "range_pct": 9,
       "ticker": "TFIN",
       "name": "Dallas",
-      "sector": "SmallCap"
-    },
-    {
-      "struct": 2,
-      "price": 0,
-      "time": 1,
-      "liq": 2,
-      "score": 5,
-      "verdict": "분할 진입",
-      "d_struct": "상승추세(정배열)",
-      "d_price": "범위 상단(90%)·비싸다",
-      "d_time": "중립(RSI 39)",
-      "d_liq": "긴 아래꼬리+회복(사냥 완료 가능)",
-      "close": 65.91,
-      "rsi": 38.6,
-      "range_pct": 90,
-      "ticker": "TGTX",
-      "name": "Morrisville, North Carolina",
       "sector": "SmallCap"
     },
     {

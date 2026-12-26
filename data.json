@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T02:55:18.591256+00:00",
-  "last_updated_kst": "2026-12-25 11:55 KST",
+  "last_updated": "2026-12-26T02:47:51.501658+00:00",
+  "last_updated_kst": "2026-12-26 11:47 KST",
   "version": "v3.0",
   "prices": {
     "sp500": {
@@ -20,7 +20,7 @@
       "change_pct": 0.63,
       "change_5d_pct": 3.14,
       "change_1m_pct": 6.79,
-      "high_1m": 25258.4141,
+      "high_1m": 25258.4102,
       "low_1m": 22632.4004,
       "trade_date": "2026-12-24",
       "source": "Yahoo"
@@ -37,7 +37,7 @@
       "source": "Yahoo"
     },
     "rut": {
-      "value": 2701.3967,
+      "value": 2701.3999,
       "prev": 2688.78,
       "change_pct": 0.47,
       "change_5d_pct": 1.26,
@@ -52,7 +52,7 @@
       "prev": 15.68,
       "change_pct": -5.48,
       "change_5d_pct": -27.28,
-      "change_1m_pct": -43.78,
+      "change_1m_pct": -47.61,
       "high_1m": 34.95,
       "low_1m": 14.69,
       "trade_date": "2026-12-24",
@@ -92,7 +92,7 @@
       "source": "Yahoo"
     },
     "dxy": {
-      "value": 106.064,
+      "value": 106.06,
       "prev": 106.37,
       "change_pct": -0.29,
       "change_5d_pct": 0.01,
@@ -114,22 +114,22 @@
       "source": "Yahoo"
     },
     "brent": {
-      "value": 88.22,
+      "value": 90.8,
       "prev": 90.65,
-      "change_pct": -2.68,
-      "change_5d_pct": -1.61,
-      "change_1m_pct": -6.75,
+      "change_pct": 0.17,
+      "change_5d_pct": 1.27,
+      "change_1m_pct": -4.03,
       "high_1m": 98.0,
       "low_1m": 82.6,
       "trade_date": "2026-12-24",
       "source": "Yahoo"
     },
     "copper": {
-      "value": 5.5135,
+      "value": 5.455,
       "prev": 5.411,
-      "change_pct": 1.89,
-      "change_5d_pct": 1.88,
-      "change_1m_pct": 3.39,
+      "change_pct": 0.81,
+      "change_5d_pct": 0.8,
+      "change_1m_pct": 2.3,
       "high_1m": 5.6675,
       "low_1m": 5.191,
       "trade_date": "2026-12-24",
@@ -147,25 +147,25 @@
       "source": "Yahoo"
     },
     "silver": {
-      "value": 42.753,
+      "value": 42.424,
       "prev": 41.461,
-      "change_pct": 3.12,
-      "change_5d_pct": -1.31,
-      "change_1m_pct": 6.74,
+      "change_pct": 2.32,
+      "change_5d_pct": -2.07,
+      "change_1m_pct": 5.92,
       "high_1m": 46.415,
       "low_1m": 40.052,
       "trade_date": "2026-12-24",
       "source": "Yahoo"
     },
     "btc": {
-      "value": 49346.1016,
-      "prev": 46998.7852,
-      "change_pct": 4.99,
-      "change_5d_pct": 4.89,
-      "change_1m_pct": -18.27,
+      "value": 49692.9102,
+      "prev": 49187.4961,
+      "change_pct": 1.03,
+      "change_5d_pct": 7.08,
+      "change_1m_pct": -17.86,
       "high_1m": 62104.9023,
       "low_1m": 40863.9297,
-      "trade_date": "2026-12-25",
+      "trade_date": "2026-12-26",
       "source": "Yahoo"
     },
     "qqq": {
@@ -1132,12 +1132,12 @@
         },
         {
           "k": "구리",
-          "v": "$5.51/lb",
+          "v": "$5.46/lb",
           "tone": "pos",
           "source": "Yahoo:HG=F"
         }
       ],
-      "summary": "DXY 106.1, WTI $81, 구리 $5.51 — 양호",
+      "summary": "DXY 106.1, WTI $81, 구리 $5.46 — 양호",
       "pdfTip": "유가 $100+ 지속 시 Fed 매파 회귀. 구리=닥터 코퍼.",
       "as_of": "2026-12-24",
       "freq": "매일"
@@ -1189,8 +1189,8 @@
       ],
       "summary": "대형주 30곳 중 이익 증가 67%, 애널리스트 매수우위(평균 1.7)",
       "pdfTip": "실적보다 가이던스. 대형주 표본 집계로 매일 자동 갱신.",
-      "last_manual": "2026-12-25",
-      "as_of": "2026-12-25",
+      "last_manual": "2026-12-26",
+      "as_of": "2026-12-26",
       "freq": "매일(집계)"
     },
     "margin": {
@@ -1211,8 +1211,8 @@
       ],
       "summary": "대형주 영업이익률 중앙값 32.6%, 마진 확대 종목 50%",
       "pdfTip": "이익성장 > 매출성장 = 마진 확대(영업레버리지).",
-      "last_manual": "2026-12-25",
-      "as_of": "2026-12-25",
+      "last_manual": "2026-12-26",
+      "as_of": "2026-12-26",
       "freq": "매일(집계)"
     }
   },

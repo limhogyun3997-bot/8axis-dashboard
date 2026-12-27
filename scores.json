@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T02:51:22.508898+00:00",
-  "last_updated_kst": "2026-12-26 11:51 KST",
+  "last_updated": "2026-12-27T02:23:38.552948+00:00",
+  "last_updated_kst": "2026-12-27 11:23 KST",
   "version": "scores-1.0",
   "basis": "yfinance 펀더멘털 · 자산네제곱 2·3·6단계 채점 · 해자/변곡점은 프록시(★)",
   "scoring": {
@@ -1211,7 +1211,7 @@
       "verdict": "매수",
       "price": 160.16,
       "upside": 14.6,
-      "pe": 16.2
+      "pe": 16.5
     },
     {
       "ticker": "JKHY",
@@ -1918,22 +1918,6 @@
       "pe": 31.1
     },
     {
-      "ticker": "ODFL",
-      "name": "Old Dominion",
-      "score": 71,
-      "fin": 25,
-      "val": 3,
-      "grw": 16,
-      "moat": 11,
-      "inf": 7,
-      "cons": 9,
-      "tim": 0,
-      "verdict": "매수",
-      "price": 172.2,
-      "upside": 23.2,
-      "pe": 30.9
-    },
-    {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "score": 71,
@@ -2270,6 +2254,22 @@
       "pe": 48.8
     },
     {
+      "ticker": "ODFL",
+      "name": "Old Dominion",
+      "score": 69,
+      "fin": 25,
+      "val": 3,
+      "grw": 16,
+      "moat": 11,
+      "inf": 7,
+      "cons": 7,
+      "tim": 0,
+      "verdict": "매수",
+      "price": 172.2,
+      "upside": 23.2,
+      "pe": 30.9
+    },
+    {
       "ticker": "PWR",
       "name": "Quanta Services",
       "score": 69,
@@ -2572,22 +2572,6 @@
       "price": 345.67,
       "upside": 1.3,
       "pe": 38.5
-    },
-    {
-      "ticker": "AIZ",
-      "name": "Assurant",
-      "score": 67,
-      "fin": 19,
-      "val": 11,
-      "grw": 11,
-      "moat": 9,
-      "inf": 7,
-      "cons": 8,
-      "tim": 2,
-      "verdict": "매수",
-      "price": 305.41,
-      "upside": 17.2,
-      "pe": 14.4
     },
     {
       "ticker": "CASY",
@@ -3228,6 +3212,22 @@
       "price": 476.44,
       "upside": -6.4,
       "pe": 27.6
+    },
+    {
+      "ticker": "AIZ",
+      "name": "Assurant",
+      "score": 64,
+      "fin": 19,
+      "val": 11,
+      "grw": 11,
+      "moat": 9,
+      "inf": 7,
+      "cons": 5,
+      "tim": 2,
+      "verdict": "관망",
+      "price": 305.41,
+      "upside": 17.2,
+      "pe": 14.4
     },
     {
       "ticker": "BRK-B",
@@ -5771,7 +5771,7 @@
       "verdict": "관망",
       "price": 48.82,
       "upside": 40.0,
-      "pe": 16.3
+      "pe": 16.8
     },
     {
       "ticker": "BSX",
@@ -6107,7 +6107,7 @@
       "verdict": "관망",
       "price": 74.2,
       "upside": 3.1,
-      "pe": 23.6
+      "pe": 23.5
     },
     {
       "ticker": "DLTR",
@@ -6123,7 +6123,7 @@
       "verdict": "관망",
       "price": 147.31,
       "upside": 4.1,
-      "pe": 17.9
+      "pe": 17.8
     },
     {
       "ticker": "EBAY",
@@ -6267,7 +6267,7 @@
       "verdict": "관망",
       "price": 223.62,
       "upside": 8.9,
-      "pe": 16.0
+      "pe": 16.1
     },
     {
       "ticker": "WEC",
@@ -6571,7 +6571,7 @@
       "verdict": "관망",
       "price": 59.07,
       "upside": 11.3,
-      "pe": 18.9
+      "pe": 19.2
     },
     {
       "ticker": "DTE",
@@ -6811,7 +6811,7 @@
       "verdict": "회피",
       "price": 440.53,
       "upside": 18.2,
-      "pe": 146.4
+      "pe": 141.6
     },
     {
       "ticker": "BXP",
@@ -7036,22 +7036,6 @@
       "price": 250.86,
       "upside": -32.3,
       "pe": null
-    },
-    {
-      "ticker": "SBAC",
-      "name": "SBA Communications",
-      "score": 48,
-      "fin": 14,
-      "val": 9,
-      "grw": 0,
-      "moat": 9,
-      "inf": 8,
-      "cons": 4,
-      "tim": 4,
-      "verdict": "회피",
-      "price": 192.57,
-      "upside": 15.3,
-      "pe": 20.8
     },
     {
       "ticker": "SNA",
@@ -7323,7 +7307,7 @@
       "verdict": "회피",
       "price": 115.13,
       "upside": 0.7,
-      "pe": 22.0
+      "pe": 22.2
     },
     {
       "ticker": "VTRS",
@@ -7404,6 +7388,22 @@
       "price": 184.37,
       "upside": 15.3,
       "pe": 27.1
+    },
+    {
+      "ticker": "SBAC",
+      "name": "SBA Communications",
+      "score": 46,
+      "fin": 14,
+      "val": 9,
+      "grw": 0,
+      "moat": 9,
+      "inf": 8,
+      "cons": 2,
+      "tim": 4,
+      "verdict": "회피",
+      "price": 192.57,
+      "upside": 15.3,
+      "pe": 20.8
     },
     {
       "ticker": "SNPS",
@@ -8363,7 +8363,7 @@
       "verdict": "회피",
       "price": 641.24,
       "upside": 9.8,
-      "pe": 35.2
+      "pe": 35.7
     },
     {
       "ticker": "EXC",
